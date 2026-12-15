@@ -309,6 +309,22 @@ body[data-v=music] .hp{top:42%}
 .tbar{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:6px}.tbar button{min-width:32px;height:30px;border:1px solid #2c3648;background:#12202b;color:var(--tx);border-radius:8px;cursor:pointer;font:inherit;font-size:14px;padding:0 8px}.tbar button[data-k=c]{width:26px;min-width:26px;padding:0}
 .pem{display:flex;flex-wrap:wrap;gap:8px}.pem button{width:40px;height:40px;border-radius:50%;border:2px solid #2c3648;background:#12202b;color:var(--tx);font-size:20px;cursor:pointer}.pem button.on{border-color:var(--cy);box-shadow:0 0 10px var(--cy)}
 .fp p a{color:var(--cy)}
+
+.plg{color:#ff6adf;text-shadow:0 0 14px #ff3fa4,0 0 30px #b13cff}
+.slider{overflow:visible;flex-wrap:wrap;justify-content:center;gap:26px;padding:34px 22px 28px;margin:6px auto 0;max-width:1100px;background:#ffffff14}
+.slider .ring{transition:transform .35s cubic-bezier(.2,.9,.3,1.5),box-shadow .35s;cursor:pointer}
+.slider .ring:hover{transform:translateY(-14px) scale(1.16);box-shadow:0 18px 30px #000a,0 0 28px #ff6adf}
+.pcats{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px;max-width:1100px;margin:28px auto 0}
+.pcat{position:relative;display:flex;align-items:center;gap:12px;padding:14px 16px;border-radius:20px;background:linear-gradient(135deg,var(--a),var(--b));color:#fff;text-decoration:none;font-weight:700;cursor:pointer;overflow:hidden;box-shadow:0 0 16px color-mix(in srgb,var(--a) 55%,transparent);transition:transform .2s,box-shadow .2s}
+.pcat::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 30%,#ffffff40 50%,transparent 70%);transform:translateX(-120%);transition:transform .6s}
+.pcat:hover::after{transform:translateX(120%)}
+.pcat i{width:48px;height:48px;border-radius:50%;background:#ffffff30;display:grid;place-items:center;font-style:normal;font-size:24px;flex-shrink:0;box-shadow:inset 0 0 10px #0004}
+.pcat small{display:block;font-weight:400;opacity:.85;font-size:12px;margin-top:2px}
+.pcat:hover{transform:translateY(-5px);box-shadow:0 0 30px var(--a),0 12px 24px #0008}
+.pcat.on{outline:3px solid #fff;box-shadow:0 0 34px var(--a)}
+.pw2{max-width:1100px;margin:28px auto 0}.pw2 .pill{box-shadow:0 0 18px #18a0ff66}
+.post{box-shadow:0 0 22px #ff3fa455;transition:transform .2s,box-shadow .2s}.post:hover{transform:translateY(-4px);box-shadow:0 0 34px #ff3fa4aa,0 10px 24px #0007}
+@media(max-width:820px){.slider{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start}.pcats{grid-template-columns:1fr 1fr;gap:10px}.pcat{padding:10px;gap:8px;font-size:13px}.pcat i{width:38px;height:38px;font-size:19px}}
 </style>
 </head>
 <body data-v="home">
@@ -349,11 +365,11 @@ body[data-v=music] .hp{top:42%}
 </section>
 
 <section class="view" id="poetry">
-<div class="pw"><div style="grid-column:1/-1"><div class="slider" id="sl"></div></div>
-<div><span class="pill">კატეგორიები</span><div id="cl"></div></div>
-<div><span class="pill">♥ პოეზიის სამყარო</span><div id="ps"></div>
+<div class="mtop"><div class="mlogo plg">BEQAOFFICIAL.POETRY</div></div>
+<div class="slider" id="sl"></div>
+<div class="pcats" id="cl"></div>
+<div class="pw2"><span class="pill">♥ პოეზიის სამყარო</span><div id="ps"></div>
 <div class="pg"><b>1</b><b>2</b><b>3</b></div></div>
-<div class="pfoot" style="grid-column:1/-1">Poetry World</div></div>
 </section>
 
 <section class="view" id="forum"><div class="mtop"><div class="mlogo">BEQAOFFICIAL.FORUM</div></div><div class="mcols"><div><div class="menu" id="fc"></div></div><div id="fb"></div></div></section>
@@ -448,7 +464,8 @@ const C=[["ლექსები","✒️"],["სტატუსები","💬
 const P=[["ფიქრებისა და ნაბიჯების ექო!","სასიყვარულო","ქალაქში წვიმდა, ადამიანებს სახლებში რომ მალავს...",40,1,"#3a6ea5,#c46a8a","🌧️"],["სიყვარული არ კვდება!","სასიყვარულო","ამბობდნენ, რომ მათი სიყვარული გვაჩვენებს შემოდგომას...",39,0,"#2fa6c4,#e0558a","💞"],["თუ გიყვარს, გაუშვი","ისტორიები","ტრაგიკული ისტორია იმის შესახებ, რომ საჭიროა ადამიანის გაშვება...",27,1,"#6b5a4a,#9a6a8a","☂️"],["ნახე თუ რამდენად საოცარია ბუნება","ბუნების საოცრებები","ტექსტი აქ ჩაემატება...",12,0,"#2a7a4a,#c4c43a","🌿"]];
 let pc="";
 function rp(){
- $("cl").innerHTML=`<a class="pill cat${pc?"":" on"}" data-c="">ყველა</a>`+getC().map(c=>`<a class="pill cat${pc===c[0]?" on":""}" data-c="${esc(c[0])}"><i>${c[1]}</i>${esc(c[0])}</a>`).join("");
+ const PG=[["#ff3fa4","#7a35e8"],["#18e6ff","#1f5bff"],["#22e07a","#1f9a5b"],["#ffd23a","#ff7a1a"],["#ff8a1a","#c0245a"]];
+ $("cl").innerHTML=`<a class="pcat${pc?"":" on"}" data-c="" style="--a:#b13cff;--b:#ff3fa4"><i>📋</i><span>ყველა<small>${P.length} ნაწარმოები</small></span></a>`+getC().map((c,i)=>`<a class="pcat${pc===c[0]?" on":""}" data-c="${esc(c[0])}" style="--a:${PG[i%5][0]};--b:${PG[i%5][1]}"><i>${c[1]}</i><span>${esc(c[0])}<small>${P.filter(p=>p[1]===c[0]).length} ნაწარმოები</small></span></a>`).join("");
  $("ps").innerHTML=P.filter(p=>!pc||p[1]===pc).map(p=>`<article class="post"><div class="ring"><div style="background:linear-gradient(135deg,${p[5]})">${p[6]}</div></div><div class="pb"><h3>${p[0]}</h3><div class="pm">👁 ${p[3]} &nbsp; 💬 ${p[4]}</div><p>${p[2]}</p></div><div class="pf"><span>📂 ${p[1]}</span><span>♥♥♥♥♥</span></div></article>`).join("")||"<div class='pill'>ამ კატეგორიაში ჯერ არაფერია</div>";
  document.querySelectorAll("#cl a").forEach(a=>a.onclick=()=>{pc=a.dataset.c;rp()});
 }
