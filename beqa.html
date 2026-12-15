@@ -486,8 +486,8 @@ $("pb").onclick=e=>{const r=$("pb").getBoundingClientRect();if(au.duration)au.cu
 $("vl").oninput=()=>{au.volume=+$("vl").value;au.muted=false;$("vi").textContent=au.volume===0?"🔇":"🔊"};
 $("vi").onclick=()=>{au.muted=!au.muted;$("vi").textContent=au.muted?"🔇":"🔊"};
 const loadImg=(l,cb)=>{if(!l.length)return;const i=new Image();i.onload=()=>cb(l[0]);i.onerror=()=>loadImg(l.slice(1),cb);i.src=l[0]};
-loadImg(["/vinn.png","https://barbaqa.my1.ru/images/vinn.png"],u=>{const d=document.querySelector(".dv");d.style.background="url('"+u+"') center/cover no-repeat";d.style.boxShadow="none"});
-loadImg(["/muscover.webp","https://barbaqa.my1.ru/images/muscover.webp"],u=>{const k=$("deck");k.style.setProperty("--poster","url('"+u+"')");k.classList.add("hasposter")});$("bn").onclick=()=>play((cur+1)%T.length);$("bp").onclick=()=>play((cur+T.length-1)%T.length);
+loadImg(["/vinn.png","vinn.png"],u=>{const d=document.querySelector(".dv");d.style.background="url('"+u+"') center/cover no-repeat";d.style.boxShadow="none"});
+loadImg(["/muscover.webp","muscover.webp"],u=>{const k=$("deck");k.style.setProperty("--poster","url('"+u+"')");k.classList.add("hasposter")});$("bn").onclick=()=>play((cur+1)%T.length);$("bp").onclick=()=>play((cur+T.length-1)%T.length);
 $("gs").oninput=e=>{const v=e.target.value.trim().toLowerCase(),c=document.body.dataset.v;if(c==="music"){q=v;rend()}else if(c==="forum"){fq=v;rf()}else{const m={"მუსიკ":"music","პოეზ":"poetry","ფილმ":"movies","თამაშ":"games","ფორუმ":"forum"};for(const k in m)if(v&&(v.includes(k)||k.includes(v))){location.hash=m[k];break}}};
 $("fi").onchange=e=>{[...e.target.files].forEach(f=>{T.push({t:f.name.replace(/\.[^.]+$/,""),a:"ჩემი ფაილი",e:"🎵",c:mcat,src:URL.createObjectURL(f)})});rend()};
 rend();
