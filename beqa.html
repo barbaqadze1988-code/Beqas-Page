@@ -344,7 +344,7 @@ body[data-v=poetry] .pl{top:50%;transform:translateY(-62%);font-size:84px}body[d
 body[data-v=poetry] .q1{left:22%;top:16%;font-size:26px}body[data-v=poetry] .q3{right:22%;top:18%;font-size:26px}body[data-v=poetry] .q2{left:30%;top:60%;font-size:20px;color:#ffd23a}body[data-v=poetry] .q4{right:30%;top:58%;font-size:20px;color:#ffd23a}body[data-v=poetry] .q5{left:50%;top:10%;font-size:24px;color:#ff9bd0;transform:translateX(-50%)}
 body[data-v=poetry] .ban{background:radial-gradient(ellipse at 50% 120%,#7a1f6a,transparent 60%),linear-gradient(90deg,#2a0a3a,#4a1250 50%,#2a0a3a);box-shadow:0 0 30px #ff3fa455,inset 0 0 40px #000}
 body[data-v=poetry] .ban .ln{background:linear-gradient(90deg,transparent,#ffd23a,#ff3fa4,#ffd23a,transparent);box-shadow:0 0 22px 4px #ff3fa4aa;height:4px;top:50%}
-body[data-v=poetry] .ban h2{bottom:auto;top:50%;transform:translate(-50%,-50%);font-size:60px;filter:drop-shadow(0 0 12px #ff3fa4cc) drop-shadow(0 2px 0 #5a0a3a)}
+body[data-v=poetry] .ban h2{color:#fff;-webkit-text-fill-color:#fff;background:none;text-shadow:0 0 14px #ff3fa4,0 0 28px #b13cff;bottom:auto;top:50%;transform:translate(-50%,-50%);font-size:60px;filter:none}
 @media(max-width:820px){body[data-v=poetry] .pl{font-size:46px}body[data-v=poetry] .ban h2{font-size:34px}body[data-v=poetry] .q1,body[data-v=poetry] .q3{display:none}}
 .pcats{grid-auto-rows:1fr}.pcat,.pcat.big{padding:14px 16px;font-size:inherit;min-height:92px}.pcat.big{box-shadow:0 0 16px color-mix(in srgb,var(--a) 55%,transparent)}.pcat.big i{width:48px;height:48px;font-size:24px}.pcat.big small{font-size:12px}.pcat.on,.pcat.big.on{box-shadow:0 0 34px var(--a)}
 @media(max-width:820px){.slider{flex-wrap:nowrap;overflow-x:auto;justify-content:flex-start}.pcats{grid-template-columns:1fr 1fr;gap:10px}.pcat{padding:10px;gap:8px;font-size:13px}.pcat i{width:38px;height:38px;font-size:19px}}
@@ -412,7 +412,7 @@ body[data-v=poetry] .ban h2{bottom:auto;top:50%;transform:translate(-50%,-50%);f
 <div class="card neon" style="--c:var(--gr)"><div class="thumb">🃏</div><b>ჯოკერი <span class="soon">მალე</span></b></div>
 <div class="card neon" style="--c:var(--ye)"><div class="thumb">👥</div><b>ორკაციანი <span class="soon">მალე</span></b></div>
 <div class="card neon" style="--c:var(--or)"><div class="thumb">👨‍👩‍👧‍👦</div><b>ოთხკაციანი <span class="soon">მალე</span></b></div></div></section>
-<footer class="fb"><div class="ban"><span class="pq pl l">🪶</span><span class="pq pl r">📜</span><span class="pq q1">🌹</span><span class="pq q2">✦</span><span class="pq q3">🌹</span><span class="pq q4">✦</span><span class="pq q5">❦</span><span class="hp l">🎧</span><span class="hp r">🎧</span><span class="nt n1">🎶</span><span class="nt n2">🎵</span><span class="nt n3">🎶</span><span class="nt n4">🎵</span><span class="st s1">★</span><span class="st s2">★</span><span class="st s3">★</span><span class="st s4">★</span><i class="ln"></i><h2 id="ftt">Beqa's Page ✣</h2></div>
+<footer class="fb"><div class="ban"><span class="pq pl l">✒️</span><span class="pq pl r">📜</span><span class="pq q1">🕊️</span><span class="pq q2">✦</span><span class="pq q3">✨</span><span class="pq q4">✦</span><span class="pq q5">❦</span><span class="hp l">🎧</span><span class="hp r">🎧</span><span class="nt n1">🎶</span><span class="nt n2">🎵</span><span class="nt n3">🎶</span><span class="nt n4">🎵</span><span class="st s1">★</span><span class="st s2">★</span><span class="st s3">★</span><span class="st s4">★</span><i class="ln"></i><h2 id="ftt">Beqa's Page ✣</h2></div>
 </footer>
 </main>
 <div class="mpl" id="mini"><span class="mc" id="mcv">♫</span><div class="mt"><b id="mtt"></b><small id="mta"></small></div><div class="mb"><button id="mp" aria-label="წინა">⏮</button><button id="mq" class="pl" aria-label="დაკვრა">▶</button><button id="mn" aria-label="შემდეგი">⏭</button></div><span class="mtm" id="mtm">00:00 / 00:00</span></div>
@@ -441,7 +441,7 @@ function sfx(k){if(!sfxOn)return;try{sac=sac||new(window.AudioContext||window.we
  else if(k==="disc"){crackle(t,.7,.5);tone(70,t,.3,.25);tone(523.25,t+.22,.5,.08,"triangle");tone(783.99,t+.3,.5,.06,"triangle")}
  else{crackle(t,.35,.4);tone(70,t,.2,.2);tone(587.33,t,.35,.07,"triangle");tone(392,t+.1,.4,.06,"triangle")}}catch(e){}}
 const ids=["home","music","poetry","movies","games","forum","church"],$=i=>document.getElementById(i);
-function show(){let h=location.hash.slice(1);if(!ids.includes(h))h="home";document.body.dataset.v=h;try{$("ftt").textContent=h==="poetry"?"Poetry ✒":(localStorage.getItem("ftx")||"Beqa's Page ✣")}catch(e){}$("gs").placeholder=h==="music"?"მუსიკის ძებნა...":h==="forum"?"თემის ძებნა...":"ძებნა...";
+function show(){let h=location.hash.slice(1);if(!ids.includes(h))h="home";document.body.dataset.v=h;try{$("ftt").textContent=h==="poetry"?"Poetry World":(localStorage.getItem("ftx")||"Beqa's Page ✣")}catch(e){}$("gs").placeholder=h==="music"?"მუსიკის ძებნა...":h==="forum"?"თემის ძებნა...":"ძებნა...";
 ids.forEach(i=>$(i).classList.toggle("on",i===h));document.querySelectorAll("nav a").forEach(a=>a.classList.toggle("on",a.dataset.v===h));document.querySelectorAll(".tnav a").forEach(a=>a.classList.toggle("on",a.dataset.v===h));try{renderSubs()}catch(e){}scrollTo(0,0)}
 addEventListener("hashchange",show);show();
 /* music */
@@ -580,7 +580,7 @@ $("psv").onclick=()=>{let lg=[];try{lg=JSON.parse(localStorage.getItem("ren")||"
  try{localStorage.setItem("cats",JSON.stringify(CATS));localStorage.setItem("ren",JSON.stringify(lg))}catch(e){}
  {const t=$("ftin").value.trim()||"Beqa's Page ✣";$("ftt").textContent=t;try{localStorage.setItem("ftx",t)}catch(e){}}
  sv();renderAll();$("mdl").hidden=true};
-try{const t=localStorage.getItem("ftx");if(t)$("ftt").textContent=t}catch(e){}
+try{const t=localStorage.getItem("ftx");if(t&&document.body.dataset.v!=="poetry")$("ftt").textContent=t}catch(e){}
 function renderAll(){rmm();rend();rp();rf();rch();renderSubs()}
 {const a=rp,b=rf,c=rmm;rp=()=>{a();renderSubs()};rf=()=>{b();renderSubs()};rmm=()=>{c();renderSubs()}}
 try{JSON.parse(localStorage.getItem("ren")||"[]").forEach(r=>ren(r[0],r[1],r[2]))}catch(e){}
