@@ -361,6 +361,11 @@ body[data-v=poetry] .ban h2::before{content:"";display:inline-block;width:.95em;
 @keyframes rg{50%{box-shadow:0 0 38px #ff3fa4,0 0 18px #18e6ff,0 0 60px #b13cff88}}
 .post .ring:hover{transform:scale(1.18);animation:none;box-shadow:0 0 46px #ff6adf,0 0 22px #18e6ff,0 0 80px #b13cffaa,0 14px 26px #000a}
 
+#home .bp p{display:none!important}
+.jdec{display:none;position:fixed;top:0;bottom:0;width:max(0px,calc((100vw - 1120px)/2 - 6px));pointer-events:none;z-index:1;overflow:hidden;flex-direction:column;justify-content:space-around;align-items:center}.jdec.l{left:0;border-right:2px solid transparent;border-image:linear-gradient(180deg,#18e6ff,#a24bff,#ff3bd4,#ffb02e) 1;box-shadow:inset -24px 0 40px -28px #a24bff;background:linear-gradient(90deg,#0a0420,#130633)}.jdec.r{right:0;border-left:2px solid transparent;border-image:linear-gradient(180deg,#ffb02e,#ff3bd4,#a24bff,#18e6ff) 1;box-shadow:inset 24px 0 40px -28px #18e6ff;background:linear-gradient(270deg,#0a0420,#130633)}
+.jdec i{font-style:normal;font-size:clamp(34px,4.2vw,64px);color:var(--c,#18e6ff);text-shadow:0 0 14px var(--c,#18e6ff),0 0 34px var(--c,#18e6ff);animation:jdp 3.6s ease-in-out infinite}.jdec i:nth-child(4n+1){--c:#18e6ff}.jdec i:nth-child(4n+2){--c:#ff3bd4;animation-delay:-.9s}.jdec i:nth-child(4n+3){--c:#ffd23a;animation-delay:-1.8s}.jdec i:nth-child(4n){--c:#22e07a;animation-delay:-2.7s}
+@keyframes jdp{0%,100%{opacity:.35;transform:translateY(0) scale(.92)}50%{opacity:1;transform:translateY(-10px) scale(1.06)}}
+body:has(#gjk:not([hidden])) .jdec{display:flex}@media(max-width:1200px){.jdec{display:none!important}}@media(prefers-reduced-motion:reduce){.jdec i{animation:none}}
 .gonly aside,.gonly .gtop,.gonly .tnav,.gonly footer,.gonly .fb,.gonly #deck,.gonly #mdl{display:none!important}.gonly{display:block!important}.gonly main{padding:12px 14px 24px;background:none!important}
 body.g2 #ghub,body.g2 #gdom,body.g2 #gjk{display:none!important}
 /* games */
@@ -560,7 +565,7 @@ html:not(.ow) #adm,html:not(.ow) #adm2{display:none!important}
 </head>
 <body data-v="games" class="gonly g2"><script>try{history.replaceState(null,"",location.pathname+location.search+"#games")}catch(e){}</script>
 <aside><div class="logo">ჩემი სივრცე</div>
-<nav><a href="#home" data-v="home">მთავარი</a><a href="#music" data-v="music">მუსიკა</a><div class="sub" id="sub-music"></div><a href="#poetry" data-v="poetry">პოეზია</a><div class="sub" id="sub-poetry"></div><a href="#movies" data-v="movies">ფილმები</a><a href="#games" data-v="games">თამაშები</a><a href="#forum" data-v="forum">ფორუმი</a><div class="sub" id="sub-forum"></div><a href="#church" data-v="church">საეკლესიო</a><div class="sub" id="sub-church"></div></nav><button class="adm" id="adm">⚙ საადმინო</button><div class="ownver">ვერსია v44</div></aside>
+<nav><a href="#home" data-v="home">მთავარი</a><a href="#music" data-v="music">მუსიკა</a><div class="sub" id="sub-music"></div><a href="#poetry" data-v="poetry">პოეზია</a><div class="sub" id="sub-poetry"></div><a href="#movies" data-v="movies">ფილმები</a><a href="#games" data-v="games">თამაშები</a><a href="#forum" data-v="forum">ფორუმი</a><div class="sub" id="sub-forum"></div><a href="#church" data-v="church">საეკლესიო</a><div class="sub" id="sub-church"></div></nav><button class="adm" id="adm">⚙ საადმინო</button><div class="ownver">ვერსია v45</div></aside>
 <main>
 <div class="gtop"><input id="gs" type="search" placeholder="ძებნა..." aria-label="ძებნა"><button class="sfxb" id="adm2" aria-label="პანელი" title="პანელი">⚙</button>
 <button id="sfxb" class="sfxb" aria-label="ხმოვანი ეფექტები">🔔</button><div class="pr"><button id="pbtn" aria-expanded="false"><span class="av" id="pav">ს</span><span class="nm"><span id="pnm">სტუმარი</span><small><span id="rk">ახალბედა</span>, <span id="pt">0</span> ქულა</small></span></button>
@@ -616,8 +621,9 @@ html:not(.ow) #adm,html:not(.ow) #adm2{display:none!important}
 <section class="view" id="movies"><div id="mv"></div><h2 style="display:none">ფილმები</h2><div class="grid"><div class="card"><div class="thumb">🎞️</div><b>პირველი ფილმი</b></div><div class="card"><div class="thumb">🖼️</div><b>ფოტოები</b></div></div></section>
 
 <section class="view" id="games">
-<div id="ghub"><div class="ghd"><h2>თამაშები</h2><p>აირჩიე თამაში და დაიწყე</p></div><div class="gcards" id="gc"></div><div class="gonl" id="gonl"></div><p class="gnote">🎮 აირჩიე თამაში და ითამაშე კომპიუტერთან. სხვა ადამიანებთან ონლაინ თამაში რეგისტრაციის შემდეგ დაემატება. <small style="opacity:.5">· ვერსია v44 (17.12)</small></p></div>
+<div id="ghub"><div class="ghd"><h2>თამაშები</h2><p>აირჩიე თამაში და დაიწყე</p></div><div class="gcards" id="gc"></div><div class="gonl" id="gonl"></div><p class="gnote">🎮 აირჩიე თამაში და ითამაშე კომპიუტერთან. სხვა ადამიანებთან ონლაინ თამაში რეგისტრაციის შემდეგ დაემატება. <small style="opacity:.5">· ვერსია v45 (17.12)</small></p></div>
 <div id="gjk" hidden></div>
+<div class="jdec l" aria-hidden="true"><i>♠</i><i>♥</i><i>♦</i><i>♣</i><i>♠</i><i>♥</i></div><div class="jdec r" aria-hidden="true"><i>♦</i><i>♣</i><i>♠</i><i>♥</i><i>♦</i><i>♣</i></div>
 <div id="gdom" hidden>
  <div class="dbar"><button class="dbtn" id="dback" type="button">← თამაშები</button><b class="dttl">🁣 დომინო</b><span class="dchips" id="dchips"></span></div>
  <div id="dlob" hidden></div>
@@ -1091,8 +1097,7 @@ function bUi(){if(!B)return;const g=B.g,left=n=>g[n]?B.balls.filter(b=>bG(b.id)=
 function bLobby(){$("gbil").classList.remove("ing");clearInterval(bTi);cancelAnimationFrame(bRaf);clearTimeout(bAiT);B=null;$("blgm").hidden=true;const L=$("bllob");L.hidden=false;const lt=JK.lt==="rate"?"rate":"fun",df=JK.bdf==null?1:JK.bdf;
  $("blchips").innerHTML=`${jAv(" sm")}<span>🪙 ${JK.coins}</span><span>🏅 ${JR[jRank()][0]}</span>`;
  L.innerHTML=`<div class="dlobx"><div class="jlt" style="margin:0 0 14px">${[["fun","🟡 გასართობი"],["rate","🔴 რეიტინგული"]].map(x=>`<button type="button" data-blt="${x[0]}" class="${lt===x[0]?"on":""}">${x[1]}</button>`).join("")}</div>
- <h3>🎱 აირჩიე თამაში</h3><div class="blgames">${[["8 Ball","8",1],["Snooker","🔴",0],["Pool","9",0],["Piramida","▲",0]].map(g=>`<button type="button" class="blg${g[2]?" on":" soon"}" ${g[2]?"":"disabled"}><i>${g[1]}</i><b>${g[0]}</b><small>${g[2]?"კომპიუტერთან":"მალე"}</small></button>`).join("")}</div>
- <h3 style="margin-top:18px">🎯 ტაკი</h3><div class="blcues">${BCUE.map((k,i)=>`<button type="button" data-bcue="${i}" class="blck${(JK.bcue||0)===i?" on":""}" style="--g:linear-gradient(90deg,${k[3]},${k[4]},${k[3]} 45%,${k[2]} 60%,${k[1]})"><i></i><small>${k[0]}</small></button>`).join("")}</div>
+ <h3>🎱 აირჩიე თამაში</h3><div class="blgames">${[["8 Ball","8",1],["Snooker","🔴",0],["Pool","🔵",0],["Piramida","▲",0]].map(g=>`<button type="button" class="blg${g[2]?" on":" soon"}" ${g[2]?"":"disabled"}><i>${g[1]}</i><b>${g[0]}</b><small>${g[2]?"":"მალე"}</small></button>`).join("")}</div>
  <h3 style="margin-top:14px">🟩 მაგიდის ფერი</h3><div class="jlt" style="margin:8px 0 0">${BCL.map((c,i)=>`<button type="button" data-bcl="${i}" class="${(JK.bcl||0)===i?"on":""}" style="background:linear-gradient(135deg,${c[1]},${c[2]})">${c[0]}</button>`).join("")}</div>
  <h3 style="margin-top:14px">🪵 მაგიდის ჩარჩო</h3><div class="jlt" style="margin:8px 0 0">${BRL.map((c,i)=>`<button type="button" data-brl="${i}" class="${(JK.brl||0)===i?"on":""}" style="background:linear-gradient(135deg,${c[1]},${c[2]})">${c[0]}</button>`).join("")}</div>
  <h3 style="margin-top:18px">🤖 კომპიუტერის დონე</h3><div class="jlt" style="margin:8px 0 0">${BDF.map((d,i)=>`<button type="button" data-bdf="${i}" class="${df===i?"on":""}">${d[0]}</button>`).join("")}</div>
@@ -1394,7 +1399,7 @@ try{if(window.top!==window){let _l=-1;const _f=()=>{const v=$("ghub").hidden?1:0
 if(window.top===window){const a=document.createElement("a");a.href="beqa.html#home";a.textContent="🏠 მთავარ გვერდზე";a.style.cssText="position:fixed;top:10px;left:10px;z-index:99;background:#1a0836;color:#fff;border:2px solid #b13cff;border-radius:20px;padding:8px 16px;font-weight:700;text-decoration:none;box-shadow:0 0 14px #b13cff88";document.body.appendChild(a);document.querySelector("main").style.paddingTop="56px"}
 /* games2.html: opens billiards directly; back goes to games.html */
 (function(){$("ghub").hidden=true;$("gbil").hidden=false;bLobby();const back=()=>{location.href="games.html?t="+Date.now()+"#games"};$("blback").onclick=$("blback2").onclick=back;
-document.body.insertAdjacentHTML("beforeend",'<p style="text-align:center;opacity:.5;font-size:12px;margin:8px 0">ბილიარდი · ვერსია '+"v44"+' (17.12)</p>');try{if(window.top!==window)parent.postMessage({gfs:1},"*")}catch(e){}})();
+document.body.insertAdjacentHTML("beforeend",'<p style="text-align:center;opacity:.5;font-size:12px;margin:8px 0">ბილიარდი · ვერსია '+"v45"+' (17.12)</p>');try{if(window.top!==window)parent.postMessage({gfs:1},"*")}catch(e){}})();
 </script>
 </body>
 </html>
