@@ -560,7 +560,7 @@ html:not(.ow) #adm,html:not(.ow) #adm2{display:none!important}
 </head>
 <body data-v="games" class="gonly g2"><script>try{history.replaceState(null,"",location.pathname+location.search+"#games")}catch(e){}</script>
 <aside><div class="logo">ჩემი სივრცე</div>
-<nav><a href="#home" data-v="home">მთავარი</a><a href="#music" data-v="music">მუსიკა</a><div class="sub" id="sub-music"></div><a href="#poetry" data-v="poetry">პოეზია</a><div class="sub" id="sub-poetry"></div><a href="#movies" data-v="movies">ფილმები</a><a href="#games" data-v="games">თამაშები</a><a href="#forum" data-v="forum">ფორუმი</a><div class="sub" id="sub-forum"></div><a href="#church" data-v="church">საეკლესიო</a><div class="sub" id="sub-church"></div></nav><button class="adm" id="adm">⚙ საადმინო</button><div class="ownver">ვერსია v42</div></aside>
+<nav><a href="#home" data-v="home">მთავარი</a><a href="#music" data-v="music">მუსიკა</a><div class="sub" id="sub-music"></div><a href="#poetry" data-v="poetry">პოეზია</a><div class="sub" id="sub-poetry"></div><a href="#movies" data-v="movies">ფილმები</a><a href="#games" data-v="games">თამაშები</a><a href="#forum" data-v="forum">ფორუმი</a><div class="sub" id="sub-forum"></div><a href="#church" data-v="church">საეკლესიო</a><div class="sub" id="sub-church"></div></nav><button class="adm" id="adm">⚙ საადმინო</button><div class="ownver">ვერსია v44</div></aside>
 <main>
 <div class="gtop"><input id="gs" type="search" placeholder="ძებნა..." aria-label="ძებნა"><button class="sfxb" id="adm2" aria-label="პანელი" title="პანელი">⚙</button>
 <button id="sfxb" class="sfxb" aria-label="ხმოვანი ეფექტები">🔔</button><div class="pr"><button id="pbtn" aria-expanded="false"><span class="av" id="pav">ს</span><span class="nm"><span id="pnm">სტუმარი</span><small><span id="rk">ახალბედა</span>, <span id="pt">0</span> ქულა</small></span></button>
@@ -616,7 +616,7 @@ html:not(.ow) #adm,html:not(.ow) #adm2{display:none!important}
 <section class="view" id="movies"><div id="mv"></div><h2 style="display:none">ფილმები</h2><div class="grid"><div class="card"><div class="thumb">🎞️</div><b>პირველი ფილმი</b></div><div class="card"><div class="thumb">🖼️</div><b>ფოტოები</b></div></div></section>
 
 <section class="view" id="games">
-<div id="ghub"><div class="ghd"><h2>თამაშები</h2><p>აირჩიე თამაში და დაიწყე</p></div><div class="gcards" id="gc"></div><div class="gonl" id="gonl"></div><p class="gnote">🎮 აირჩიე თამაში და ითამაშე კომპიუტერთან. სხვა ადამიანებთან ონლაინ თამაში რეგისტრაციის შემდეგ დაემატება. <small style="opacity:.5">· ვერსია v42 (17.12)</small></p></div>
+<div id="ghub"><div class="ghd"><h2>თამაშები</h2><p>აირჩიე თამაში და დაიწყე</p></div><div class="gcards" id="gc"></div><div class="gonl" id="gonl"></div><p class="gnote">🎮 აირჩიე თამაში და ითამაშე კომპიუტერთან. სხვა ადამიანებთან ონლაინ თამაში რეგისტრაციის შემდეგ დაემატება. <small style="opacity:.5">· ვერსია v44 (17.12)</small></p></div>
 <div id="gjk" hidden></div>
 <div id="gdom" hidden>
  <div class="dbar"><button class="dbtn" id="dback" type="button">← თამაშები</button><b class="dttl">🁣 დომინო</b><span class="dchips" id="dchips"></span></div>
@@ -938,10 +938,10 @@ $("dback").onclick=()=>{clearTimeout(dTm);$("gdom").hidden=true;$("ghub").hidden
 /*BIL*/
 /* billiards */
 const BW=1100,BH=600,BR=15,BPW=1000,BPH=500,BDT=1/360,BVMAX=2300,BDEC=250,BREST=.985,BWALL=.86,BTM=40;
-const BPK=[[0,0,38],[1000,0,38],[0,500,38],[1000,500,38],[500,-6,31],[500,506,31]];
-const BCOL=["#f4f4ee","#f5d90a","#1f4fd8","#e02020","#7a2fb8","#f2821b","#138a3a","#8a1f1f","#15151b"];
-const BCUE=[["ცეცხლი","#f6e2b0","#d2ae6a","#0d0d10","#ff6a1a","flame"],["კლასიკური","#f6e2b0","#d2ae6a","#4a2410","#d9a24a","rings"],["ნეონი","#e6f6ff","#9fd8ff","#0a1030","#18e6ff","stripes"],["ყინული","#ffffff","#cfe9ff","#1d4f7a","#bfe9ff","stripes"],["ოქრო","#fff1b8","#e2bf4a","#1a1405","#ffcf3a","rings"],["კარბონი","#dcdce4","#9a9aa8","#0b0b0e","#ff3fa4","weave"]],BCL=[["მწვანე","#26b06a","#0b5a34"],["ლურჯი","#2a6fd8","#0b2f6b"],["წითელი","#d83a4a","#6b0f1c"],["მეწამული","#8a4ae0","#3a1470"]];
-const BRL=[["წითელი ხე","#7a2a1a","#4a160c"],["შავი","#34343c","#0d0d12"],["ლურჯი","#27408a","#0a1238"],["ოქროსფერი","#a8842c","#5c4410"]];
+const BPK=[[0,0,34],[1000,0,34],[0,500,34],[1000,500,34],[500,-6,28],[500,506,28]];
+const BCOL=["#f4f4ee","#efcb12","#1b4fe0","#d8232a","#8d2cb8","#c4600f","#12883a","#a8262f","#17171c"];
+const BCUE=[["ცეცხლი","#f6e2b0","#d2ae6a","#0d0d10","#ff6a1a","flame"],["კლასიკური","#f6e2b0","#d2ae6a","#4a2410","#d9a24a","rings"],["ნეონი","#e6f6ff","#9fd8ff","#0a1030","#18e6ff","stripes"],["ყინული","#ffffff","#cfe9ff","#1d4f7a","#bfe9ff","stripes"],["ოქრო","#fff1b8","#e2bf4a","#1a1405","#ffcf3a","rings"],["კარბონი","#dcdce4","#9a9aa8","#0b0b0e","#ff3fa4","weave"]],BCL=[["მწვანე","#2f9a6a","#17583f"],["ლურჯი","#2a6fd8","#0b2f6b"],["წითელი","#d83a4a","#6b0f1c"],["მეწამული","#8a4ae0","#3a1470"]];
+const BRL=[["წითელი ხე","#8a2a22","#4d1210"],["შავი","#34343c","#0d0d12"],["ლურჯი","#27408a","#0a1238"],["ოქროსფერი","#a8842c","#5c4410"]];
 const BDF=[["მარტივი",4.5,8],["საშუალო",1.6,16],["რთული",.45,26]];
 const bG=id=>id===8?"8":id<8?"s":"t";
 let B=null,bRaf=0,bLast=0,bTi=0,bAiT=0,bSnd={};
@@ -1031,7 +1031,7 @@ function bSpr(b){const hasM=!!b.M;if(hasM&&b.spr)return b.spr;if(!hasM&&BSP[b.id
   const bx=M[0]*nx+M[3]*ny+M[6]*nz,by=M[1]*nx+M[4]*ny+M[7]*nz,bz=M[2]*nx+M[5]*ny+M[8]*nz;let col=base;
   if(band){const t=Math.max(0,Math.min(1,(Math.abs(by)-.46)/.06+.5));col=[band[0]+(base[0]-band[0])*t,band[1]+(base[1]-band[1])*t,band[2]+(base[2]-band[2])*t]}
   if(id>0){const c=Math.abs(bz),e=Math.max(0,Math.min(1,(c-.875)/.014));if(e>0){let u=bx/.484,v=by/.484;if(bz<0)u=-u;const X=Math.floor((u*.5+.5)*32),Y=Math.floor((v*.5+.5)*32);let a=0;if(X>=0&&X<32&&Y>=0&&Y<32)a=tx[(Y*32+X)*4+3]/255;const w=248*(1-a)+10*a;col=[col[0]+(w-col[0])*e,col[1]+(w-col[1])*e,col[2]+(w-col[2])*e]}}
-  const df=Math.max(0,nx*L[0]+ny*L[1]+nz*L[2]),sh=(.34+.78*df)*(.64+.36*Math.pow(nz,.55)),sp=Math.pow(Math.max(0,nx*H[0]+ny*H[1]+nz*H[2]),70)*.95+Math.pow(Math.max(0,nx*H[0]+ny*H[1]+nz*H[2]),9)*.1;
+  const df=Math.max(0,nx*L[0]+ny*L[1]+nz*L[2]),sh=(.34+.78*df)*(.64+.36*Math.pow(nz,.55)),sp=Math.pow(Math.max(0,nx*H[0]+ny*H[1]+nz*H[2]),48)*.7+Math.pow(Math.max(0,nx*H[0]+ny*H[1]+nz*H[2]),8)*.12;
   const o=(py*S+px)*4;d[o]=Math.min(255,col[0]*sh+sp*255);d[o+1]=Math.min(255,col[1]*sh+sp*255);d[o+2]=Math.min(255,col[2]*sh+sp*255);d[o+3]=al*255}
  x.putImageData(im,0,0);if(hasM)b.spr=cv;else BSP[id]=cv;return cv}
 function bBall(ctx,b,r){const x=b.x,y=b.y;ctx.save();ctx.translate(x+2.5,y+3.5);ctx.fillStyle="rgba(0,0,0,.36)";ctx.beginPath();ctx.ellipse(0,0,r*1.02,r*.9,0,0,7);ctx.fill();ctx.restore();
@@ -1052,21 +1052,22 @@ function bCue(ctx,K,L){const tw=2.5,sw=4.4,bw=8,sj=L*.27;ctx.save();ctx.shadowCo
  ctx.restore();ctx.fillStyle="rgba(255,255,255,.28)";ctx.fillRect(-L,-bw+1.6,L-14,1.3);ctx.fillStyle="#bbb";ctx.fillRect(-sj-1.5,-sw,3,2*sw);ctx.restore()}
 function bDraw(){const cv=$("blcv");if(!cv||!B)return;const ctx=cv.getContext("2d");ctx.setTransform(1,0,0,1,0,0);ctx.clearRect(0,0,BW,BH);
  const RL=BRL[JK.brl||0],rw=ctx.createLinearGradient(0,0,0,BH);rw.addColorStop(0,RL[1]);rw.addColorStop(.5,RL[2]);rw.addColorStop(1,RL[1]);
- ctx.fillStyle="#07040f";ctx.fillRect(0,0,BW,BH);ctx.shadowColor="#18a8ff";ctx.shadowBlur=22;ctx.fillStyle=rw;ctx.beginPath();ctx.roundRect(6,6,BW-12,BH-12,34);ctx.fill();ctx.shadowBlur=0;
- ctx.save();ctx.beginPath();ctx.roundRect(6,6,BW-12,BH-12,34);ctx.clip();ctx.strokeStyle="rgba(0,0,0,.16)";ctx.lineWidth=1;for(let i=0;i<70;i++){const y=8+i*8.4;ctx.beginPath();ctx.moveTo(0,y);ctx.bezierCurveTo(300,y+3*Math.sin(i),700,y-3*Math.cos(i),BW,y+1);ctx.stroke()}
+ ctx.fillStyle="#08070c";ctx.fillRect(0,0,BW,BH);ctx.shadowColor="rgba(0,0,0,.6)";ctx.shadowBlur=14;ctx.fillStyle=rw;ctx.beginPath();ctx.roundRect(6,6,BW-12,BH-12,30);ctx.fill();ctx.shadowBlur=0;
+ ctx.save();ctx.beginPath();ctx.roundRect(6,6,BW-12,BH-12,30);ctx.clip();ctx.strokeStyle="rgba(0,0,0,.16)";ctx.lineWidth=1;for(let i=0;i<70;i++){const y=8+i*8.4;ctx.beginPath();ctx.moveTo(0,y);ctx.bezierCurveTo(300,y+3*Math.sin(i),700,y-3*Math.cos(i),BW,y+1);ctx.stroke()}
  const gl=ctx.createLinearGradient(0,6,0,60);gl.addColorStop(0,"rgba(255,255,255,.28)");gl.addColorStop(1,"rgba(255,255,255,0)");ctx.fillStyle=gl;ctx.fillRect(0,6,BW,54);ctx.restore();
- ctx.strokeStyle="#18a8ff";ctx.lineWidth=3;ctx.beginPath();ctx.roundRect(6,6,BW-12,BH-12,34);ctx.stroke();
+ {const ng=ctx.createLinearGradient(0,0,BW,BH);ng.addColorStop(0,"#18e6ff");ng.addColorStop(.35,"#7a5cff");ng.addColorStop(.65,"#ff3bd4");ng.addColorStop(1,"#ffb02e");ctx.save();ctx.shadowColor="#a24bff";ctx.shadowBlur=16;ctx.strokeStyle=ng;ctx.lineWidth=3.5;ctx.beginPath();ctx.roundRect(6,6,BW-12,BH-12,30);ctx.stroke();ctx.restore()}
  ctx.translate(50+(B.shake?(Math.random()-.5)*B.shake:0),50+(B.shake?(Math.random()-.5)*B.shake:0));const TC=BCL[JK.bcl||0],cl=ctx.createRadialGradient(500,250,60,500,250,620);cl.addColorStop(0,TC[1]);cl.addColorStop(1,TC[2]);ctx.fillStyle="#000";ctx.fillRect(-20,-20,BPW+40,BPH+40);ctx.fillStyle=cl;ctx.fillRect(0,0,BPW,BPH);
  ctx.fillStyle="rgba(0,0,0,.28)";ctx.fillRect(0,0,BPW,6);ctx.fillRect(0,0,6,BPH);
  const cg=(x0,y0,x1,y1)=>{const g=ctx.createLinearGradient(x0,y0,x1,y1);g.addColorStop(0,TC[2]);g.addColorStop(.55,TC[1]);g.addColorStop(1,TC[2]);return g};
  const cush=(pts,g)=>{ctx.fillStyle=g;ctx.beginPath();pts.forEach((q,i)=>i?ctx.lineTo(q[0],q[1]):ctx.moveTo(q[0],q[1]));ctx.closePath();ctx.fill();ctx.strokeStyle="rgba(0,0,0,.45)";ctx.lineWidth=2;ctx.stroke()};
  for(const [x0,x1] of [[44,462],[538,956]]){cush([[x0-16,-20],[x1+16,-20],[x1,0],[x0,0]],cg(0,-20,0,0));cush([[x0,BPH],[x1,BPH],[x1+16,BPH+20],[x0-16,BPH+20]],cg(0,BPH+20,0,BPH))}
  cush([[-20,44-16],[0,44],[0,BPH-44],[-20,BPH-44+16]],cg(-20,0,0,0));cush([[BPW,44],[BPW+20,44-16],[BPW+20,BPH-44+16],[BPW,BPH-44]],cg(BPW+20,0,BPW,0));
- ctx.strokeStyle="rgba(255,255,255,.16)";ctx.lineWidth=2;ctx.strokeRect(0,0,BPW,BPH);
- ctx.strokeStyle="rgba(255,255,255,.18)";ctx.beginPath();ctx.moveTo(250,0);ctx.lineTo(250,BPH);ctx.stroke();ctx.fillStyle="rgba(255,255,255,.3)";ctx.beginPath();ctx.arc(700,250,3,0,7);ctx.fill();
- ctx.fillStyle="#f1ead6";ctx.shadowColor="rgba(0,0,0,.5)";ctx.shadowBlur=3;for(let i=1;i<8;i++){if(i===4)continue;const x=i*125;[-36,BPH+36].forEach(y=>{ctx.beginPath();ctx.save();ctx.translate(x,y);ctx.rotate(Math.PI/4);ctx.fillRect(-4,-4,8,8);ctx.restore()})}for(let i=1;i<4;i++){[-36,BPW+36].forEach(x=>{ctx.save();ctx.translate(x,i*125);ctx.rotate(Math.PI/4);ctx.fillRect(-4,-4,8,8);ctx.restore()})}ctx.shadowBlur=0;
- for(const p of BPK){const big=p[2]>34,pr=big?44:36,pg=ctx.createRadialGradient(p[0]-8,p[1]-8,4,p[0],p[1],pr);pg.addColorStop(0,"#f3e6bd");pg.addColorStop(.7,"#c9ab62");pg.addColorStop(1,"#7a5f26");ctx.fillStyle=pg;ctx.beginPath();ctx.arc(p[0],p[1],pr,0,7);ctx.fill();ctx.strokeStyle="rgba(0,0,0,.5)";ctx.lineWidth=2;ctx.stroke();
-  ctx.fillStyle="#000";ctx.shadowColor="#000";ctx.shadowBlur=10;ctx.beginPath();ctx.arc(p[0],p[1],p[2]-3,0,7);ctx.fill();ctx.shadowBlur=0}
+ {const fg=ctx.createLinearGradient(0,0,BPW,BPH);fg.addColorStop(0,"rgba(24,230,255,.20)");fg.addColorStop(.5,"rgba(122,92,255,.06)");fg.addColorStop(1,"rgba(255,59,212,.20)");ctx.fillStyle=fg;ctx.fillRect(0,0,BPW,BPH);ctx.save();ctx.shadowColor="#18e6ff";ctx.shadowBlur=10;const eg=ctx.createLinearGradient(0,0,BPW,0);eg.addColorStop(0,"#18e6ff");eg.addColorStop(.5,"#a24bff");eg.addColorStop(1,"#ff3bd4");ctx.strokeStyle=eg;ctx.lineWidth=2;ctx.strokeRect(0,0,BPW,BPH);ctx.restore()}
+  ctx.fillStyle="#e9dfc0";ctx.shadowColor="rgba(0,0,0,.6)";ctx.shadowBlur=2;for(const f of [.17,.34,.66,.83])[-27,BPH+27].forEach(y=>{ctx.beginPath();ctx.arc(f*BPW,y,3.2,0,7);ctx.fill()});for(const f of [.24,.5,.76])[-27,BPW+27].forEach(x=>{ctx.beginPath();ctx.arc(x,f*BPH,3.2,0,7);ctx.fill()});ctx.shadowBlur=0;
+ for(const p of BPK){const corner=Math.abs(p[1]-250)>240&&(p[0]<5||p[0]>995);
+  if(corner){const sx=p[0]<5?1:-1,sy=p[1]<5?1:-1;ctx.save();ctx.beginPath();ctx.rect(-50,-50,BPW+100,BPH+100);ctx.clip();const pg=ctx.createRadialGradient(p[0]+sx*6,p[1]+sy*6,4,p[0],p[1],42);pg.addColorStop(0,"#efe6c4");pg.addColorStop(.75,"#c9bc8a");pg.addColorStop(1,"#8c7d4e");ctx.fillStyle=pg;ctx.beginPath();ctx.arc(p[0]-sx*4,p[1]-sy*4,33,0,7);ctx.fill();ctx.strokeStyle="rgba(0,0,0,.45)";ctx.lineWidth=2;ctx.stroke();ctx.restore()}
+  else{ctx.fillStyle="#d4c89a";ctx.fillRect(p[0]-32,p[1]<0?-18:BPH,5,18);ctx.fillRect(p[0]+27,p[1]<0?-18:BPH,5,18)}
+  ctx.fillStyle="#000";ctx.shadowColor="#000";ctx.shadowBlur=8;ctx.beginPath();ctx.arc(p[0]-(corner?(p[0]<5?-4:4):0),p[1]-(corner?(p[1]<5?-4:4):0),corner?21:20,0,7);ctx.fill();ctx.shadowBlur=0}
  const c=B.balls[0];
  for(const b of B.balls){if(b.on&&!(b.id===0&&B.phase==="place"))bBall(ctx,b,BR)}
  for(const f of (B.fall||[])){const k=f.t/.4,x=f.x+(f.px-f.x)*k,y=f.y+(f.py-f.y)*k;ctx.globalAlpha=1-k;bBall(ctx,{id:f.id,x,y},BR*(1-k*.6));ctx.globalAlpha=1}
@@ -1393,7 +1394,7 @@ try{if(window.top!==window){let _l=-1;const _f=()=>{const v=$("ghub").hidden?1:0
 if(window.top===window){const a=document.createElement("a");a.href="beqa.html#home";a.textContent="🏠 მთავარ გვერდზე";a.style.cssText="position:fixed;top:10px;left:10px;z-index:99;background:#1a0836;color:#fff;border:2px solid #b13cff;border-radius:20px;padding:8px 16px;font-weight:700;text-decoration:none;box-shadow:0 0 14px #b13cff88";document.body.appendChild(a);document.querySelector("main").style.paddingTop="56px"}
 /* games2.html: opens billiards directly; back goes to games.html */
 (function(){$("ghub").hidden=true;$("gbil").hidden=false;bLobby();const back=()=>{location.href="games.html?t="+Date.now()+"#games"};$("blback").onclick=$("blback2").onclick=back;
-document.body.insertAdjacentHTML("beforeend",'<p style="text-align:center;opacity:.5;font-size:12px;margin:8px 0">ბილიარდი · ვერსია '+"v42"+' (17.12)</p>');try{if(window.top!==window)parent.postMessage({gfs:1},"*")}catch(e){}})();
+document.body.insertAdjacentHTML("beforeend",'<p style="text-align:center;opacity:.5;font-size:12px;margin:8px 0">ბილიარდი · ვერსია '+"v44"+' (17.12)</p>');try{if(window.top!==window)parent.postMessage({gfs:1},"*")}catch(e){}})();
 </script>
 </body>
 </html>
