@@ -372,19 +372,20 @@ body[data-v=poetry] .ban h2::before{content:"";display:inline-block;width:.95em;
 .gcard.soon{filter:saturate(.7) brightness(.85);cursor:default}.gcard.soon:hover{transform:none;box-shadow:0 0 20px color-mix(in srgb,var(--a) 40%,transparent)}
 .gcard em{position:absolute;top:10px;right:12px;font-style:normal;font-size:12px;font-weight:700;padding:3px 10px;border-radius:12px;background:#0007}
 .gnote{max-width:1100px;margin:22px auto 0;color:#d9c8f5;font-size:14px;line-height:1.6;text-align:center}
-.dbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;max-width:1100px;margin:20px auto 12px}.dttl{font-size:22px;color:#ffd1f0;text-shadow:0 0 12px #ff3fa4}.dsc{margin-left:auto;font-weight:700;color:#22e07a;text-shadow:0 0 10px #22e07a88}
+.dbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;max-width:1100px;margin:20px auto 12px}.dttl{font-size:22px;color:#ffd1f0;text-shadow:0 0 12px #ff3fa4}.dpr{max-width:1100px;margin:0 auto 12px;display:grid;grid-template-columns:1fr 1fr;gap:10px}.dpr>div{background:#150a2a;border:1px solid #4b2a8a;border-radius:14px;padding:8px 12px;font-size:13px;color:#e9dcff}.dpr b{font-size:20px;color:#fff}.dpr .bar{height:8px;border-radius:6px;background:#2a1a4a;margin-top:6px;overflow:hidden}.dpr .bar i{display:block;height:100%;background:linear-gradient(90deg,#22e07a,#ffd23a);transition:width .4s}.dpr .c .bar i{background:linear-gradient(90deg,#ff3fa4,#b13cff)}.dchips{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.dchips span{border:2px solid #ffd23a88;border-radius:20px;padding:4px 12px;font-weight:700;color:#ffe9a8;background:#1a0b30}.dchips button{border:2px solid #b13cff;background:#1a0b30;color:#fff;border-radius:18px;padding:5px 12px;font:inherit;font-weight:700;cursor:pointer}.dsc{margin-left:auto;font-weight:700;color:#22e07a;text-shadow:0 0 10px #22e07a88}
 .dbtn{border:2px solid #b13cff;background:#1a0836;color:#fff;border-radius:22px;padding:9px 18px;font:inherit;font-weight:700;cursor:pointer;box-shadow:0 0 12px #b13cff88;transition:transform .15s,box-shadow .15s}.dbtn:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 0 22px #ff3fa4}.dbtn:disabled{opacity:.35;cursor:default;box-shadow:none}.dnew{border-color:#22e07a;box-shadow:0 0 12px #22e07a88}
 .dcomp{max-width:1100px;margin:0 auto 10px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}#dch{display:flex;gap:4px;flex-wrap:wrap}.dinfo{font-size:13px;color:#c9b4ee}
 .dback{width:22px;height:44px;border-radius:5px;background:repeating-linear-gradient(45deg,#4b0f7a,#4b0f7a 4px,#7a35e8 4px,#7a35e8 8px);border:1px solid #ff6adf}
-.dboard{max-width:1100px;margin:0 auto;min-height:150px;padding:18px 14px;border-radius:24px;background:radial-gradient(ellipse at 50% 40%,#13513a,#0a2a24 70%);border:2px solid #22e07a;box-shadow:0 0 26px #22e07a66,inset 0 0 40px #000a;display:flex;flex-wrap:wrap;justify-content:center;align-content:flex-start;gap:6px}
+.dboard{max-width:1100px;margin:0 auto;min-height:150px;padding:18px 14px;border-radius:24px;background:var(--tbg,radial-gradient(#1f9a5b,#0b4a2e));border:2px solid var(--tg,#22e07a);box-shadow:0 0 26px color-mix(in srgb,var(--tg,#22e07a) 55%,transparent),inset 0 0 40px #000a;display:flex;flex-wrap:wrap;justify-content:center;align-content:flex-start;gap:6px}
 .dboard .hint{margin:auto;color:#9fe8c8;font-size:15px}
-.dt{display:flex;background:linear-gradient(#fffdf4,#e8e0c8);border-radius:7px;box-shadow:0 2px 0 #9a8f6a,0 4px 8px #0008;border:1px solid #bdb48f;position:relative;flex-shrink:0}
+.dt{display:flex;background:var(--tf,linear-gradient(#fffdf4,#e8e0c8));border-radius:7px;box-shadow:0 2px 0 var(--tsh,#9a8f6a),0 4px 8px #0008,0 0 10px var(--tgl,#0000);border:1px solid var(--tbd,#bdb48f);position:relative;flex-shrink:0}
+[data-tile=k1]{--tf:linear-gradient(#0b2a4a,#06152b);--tdc:#18e6ff;--tbd:#18e6ff;--tgl:#18e6ff99;--tdv:#18e6ff;--tsh:#06304a}[data-tile=k2]{--tf:linear-gradient(#3a0a2a,#1a0412);--tdc:#ff7ac8;--tbd:#ff3fa4;--tgl:#ff3fa499;--tdv:#ff3fa4;--tsh:#4a0a30}[data-tile=k3]{--tf:linear-gradient(#262626,#070707);--tdc:#ffd23a;--tbd:#ffd23a;--tgl:#ffd23a55;--tdv:#ffd23a;--tsh:#5a4300}[data-tile=k4]{--tf:linear-gradient(#05604a,#02281d);--tdc:#b8ffd8;--tbd:#19e68f;--tgl:#19e68f88;--tdv:#19e68f;--tsh:#023a2a}[data-tile=k5]{--tf:linear-gradient(135deg,#f2fdff,#a9ddff 50%,#f2fdff);--tdc:#0a4a8a;--tbd:#fff;--tgl:#9fe0ff99;--tdv:#5aa8e0;--tsh:#5a88b0}[data-tile=k6]{--tf:linear-gradient(#6a0f05,#1a0300);--tdc:#ffb347;--tbd:#ff7a1a;--tgl:#ff5a1aaa;--tdv:#ff7a1a;--tsh:#4a0a00}
 .dt.h{width:64px;height:32px;flex-direction:row}.dt.h.dbl,.dt.v.dblx{}
 .dt.h.dbl{flex-direction:column;width:32px;height:64px}
 .dt.v{width:36px;height:72px;flex-direction:column}
 .dt .dh{flex:1;display:grid;grid-template:repeat(3,1fr)/repeat(3,1fr);padding:3px;place-items:center}
-.dt.h:not(.dbl) .dh:first-child{border-right:2px solid #8a8160}.dt.h.dbl .dh:first-child,.dt.v .dh:first-child{border-bottom:2px solid #8a8160}
-.dt .dh i{width:5px;height:5px;border-radius:50%;background:transparent}.dt .dh i.p{background:#1b1230;box-shadow:inset 0 -1px 1px #0008}
+.dt.h:not(.dbl) .dh:first-child{border-right:2px solid var(--tdv,#8a8160)}.dt.h.dbl .dh:first-child,.dt.v .dh:first-child{border-bottom:2px solid var(--tdv,#8a8160)}
+.dt .dh i{width:5px;height:5px;border-radius:50%;background:transparent}.dt .dh i.p{background:var(--tdc,#1b1230);box-shadow:inset 0 -1px 1px #0008}
 .dhand{max-width:1100px;margin:14px auto 0;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;padding:16px 10px;border-radius:24px;background:#1a0836;border:2px solid #ff3fa4;box-shadow:0 0 22px #ff3fa466,inset 0 0 24px #b13cff33;min-height:104px}
 .dhand button.dt{cursor:pointer;padding:0;transition:transform .15s,box-shadow .15s,opacity .15s}
 .dhand button.dt.ok{box-shadow:0 0 0 2px #22e07a,0 0 16px #22e07a,0 4px 8px #0008}.dhand button.dt.ok:hover{transform:translateY(-8px)}
@@ -403,7 +404,7 @@ body[data-v=poetry] .ban h2::before{content:"";display:inline-block;width:.95em;
 .jpan h3{margin:0 0 12px;color:#ffd1f0;text-shadow:0 0 10px #ff3fa4}
 .jhero{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:center}
 .jfan{position:relative;height:210px}.jfan .cb{position:absolute;left:50%;top:20px;width:104px;height:150px;margin-left:-52px;border-radius:12px;transform-origin:50% 120%;box-shadow:0 6px 14px #000a}
-.cb{border:3px solid #fff;background-size:cover}
+.cb{border:2px solid var(--cf,#fff);background-size:cover;position:relative;filter:drop-shadow(0 0 5px var(--cg,#8a4bff));border-radius:9px}.cb::after{content:"";position:absolute;inset:4px;border:1.5px solid var(--cf,#fffa);border-radius:6px;opacity:.8;pointer-events:none}
 .jav{position:relative;width:96px;height:96px;border-radius:50%;background:linear-gradient(135deg,#7a35e8,#ff3fa4);display:grid;place-items:center;font-size:48px;border:3px solid #ffd23a;box-shadow:0 0 18px #ffd23a88;flex-shrink:0}
 .jav .jhat{position:absolute;top:-22px;left:50%;transform:translateX(-50%);font-size:40px}.jav .jbd{position:absolute;bottom:-8px;right:-6px;font-size:26px}
 .jav.sm{width:56px;height:56px;font-size:28px}.jav.sm .jhat{font-size:24px;top:-14px}
@@ -411,13 +412,13 @@ body[data-v=poetry] .ban h2::before{content:"";display:inline-block;width:.95em;
 .jplay{display:block;width:100%;margin-top:16px;padding:16px;border-radius:22px;border:0;background:linear-gradient(135deg,#3a7bd5,#1f5bff);color:#fff;font:inherit;font-size:20px;font-weight:700;cursor:pointer;opacity:.6}
 .jnote{font-size:13px;color:#c9b4ee;margin-top:10px;line-height:1.6}
 .jsub{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}.jsub button{border:2px solid #b13cff;background:#150a2a;color:#fff;border-radius:20px;padding:7px 14px;font:inherit;font-weight:700;cursor:pointer}.jsub button.on{background:linear-gradient(135deg,#ff3fa4,#7a35e8);border-color:#ff9bd0;box-shadow:0 0 14px #ff3fa4}
-.jgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:14px}
+.jperk{display:grid;gap:6px;margin:10px 0;font-size:13px;color:#c9b4ee}.jperk>div{padding:8px 12px;border-radius:12px;background:#150a2a;border:1px solid #4b2a8a}.jperk>div.on{border-color:#22e07a88;color:#e9ffe9}.jgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:14px}
 .jit{position:relative;background:#150a2a;border:2px solid #4b2a8a;border-radius:18px;padding:14px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:8px}
-.jit.eq{border-color:#22e07a;box-shadow:0 0 16px #22e07a88}.jit.lk{opacity:.6}
+.jit.sel{border-color:#22e07a;box-shadow:0 0 16px #22e07a88}.jit.lk{opacity:.6}
 .jit .pv{height:96px;display:grid;place-items:center}.jit b{font-size:15px}.jit small{color:#c9b4ee}
-.jit .tbp{width:110px;height:68px;border-radius:12px;border:3px solid #ffffff55;box-shadow:inset 0 0 20px #0009}
+.jit .tbp{width:110px;height:68px;border-radius:12px;border:3px solid var(--tg,#fff5);box-shadow:inset 0 0 20px #0009,0 0 14px var(--tg,#0000)}.jit .tpv{display:flex;flex-direction:column;gap:6px;align-items:center}
 .jit .cb{width:56px;height:80px}.jit .emp{font-size:24px;letter-spacing:3px}.jit .gf{font-size:54px}
-.jbuy{border:0;border-radius:16px;padding:8px 14px;font:inherit;font-weight:700;cursor:pointer;background:linear-gradient(135deg,#ffd23a,#ff9a1a);color:#2a1500}.jbuy:disabled{background:#3a2a5a;color:#9a88c0;cursor:default}.jbuy.eq{background:linear-gradient(135deg,#22e07a,#1f9a5b);color:#04210f}
+.jbuy{border:0;border-radius:16px;padding:8px 14px;font:inherit;font-weight:700;cursor:pointer;background:linear-gradient(135deg,#ffd23a,#ff9a1a);color:#2a1500}.jbuy:disabled{background:#3a2a5a;color:#9a88c0;cursor:default}.jbuy.sel{background:linear-gradient(135deg,#22e07a,#1f9a5b);color:#04210f}
 .jrk{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:10px}.jrk div{padding:12px;border-radius:16px;background:#150a2a;border:2px solid #4b2a8a;text-align:center}.jrk div.cur{border-color:#ffd23a;box-shadow:0 0 16px #ffd23a88}.jrk div.done{border-color:#22e07a}
 .jbar{height:12px;border-radius:8px;background:#0006;overflow:hidden;margin:10px 0}.jbar i{display:block;height:100%;background:linear-gradient(90deg,#22e07a,#ffd23a);box-shadow:0 0 12px #22e07a}
 @media(max-width:700px){.jhero{grid-template-columns:1fr}.jfan{height:190px}.jgrid{grid-template-columns:1fr 1fr;gap:10px}.jtabs button{font-size:11px}}
@@ -461,7 +462,7 @@ body[data-v=poetry] .ban h2::before{content:"";display:inline-block;width:.95em;
 
 /* joker table (reference layout) */
 .jgx{position:relative;height:clamp(560px,calc(100vh - 230px),700px);border-radius:24px;overflow:hidden;background:linear-gradient(#2fb866,#1c8f4d);box-shadow:0 0 28px #000a;user-select:none}
-.jtb{position:absolute;left:3%;right:3%;top:76px;bottom:112px;border-radius:150px;background:var(--tb);box-shadow:inset 0 0 60px #0006,0 0 0 4px #0003}
+.jtb{position:absolute;left:3%;right:3%;top:76px;bottom:112px;border-radius:150px;background:var(--tb);box-shadow:inset 0 0 60px #0006,inset 0 0 0 3px var(--tg,#0000),0 0 0 4px color-mix(in srgb,var(--tg,#000) 60%,transparent),0 0 26px var(--tg,#0000)}
 .jex{position:absolute;left:10px;top:10px;z-index:11;border:0;background:#ffffff30;color:#e8fff0;padding:9px 14px;border-radius:10px;font:inherit;font-weight:700;cursor:pointer}
 .jtp{position:absolute;right:10px;top:10px;z-index:11;display:flex;gap:8px}.jtp button{width:42px;height:42px;border-radius:50%;border:0;background:#ffffff30;color:#fff;font-size:20px;cursor:pointer}
 .jtr{position:absolute;left:18px;top:66px;z-index:3;text-align:center;color:#fff;font-size:11px;text-shadow:0 1px 3px #000}.jtr .jx{width:52px;height:74px;margin:0 auto 4px}.jtr .jx b{font-size:20px;left:5px;top:3px}.jtr .jx u{font-size:22px;right:4px;bottom:3px}.jtr small b{font-size:16px}
@@ -567,13 +568,14 @@ body[data-v=poetry] .ban h2::before{content:"";display:inline-block;width:.95em;
 <div id="ghub"><div class="gcards" id="gc"></div><p class="gnote">🎮 აირჩიე თამაში და ითამაშე კომპიუტერთან. სხვა ადამიანებთან ონლაინ თამაში რეგისტრაციის შემდეგ დაემატება.</p></div>
 <div id="gjk" hidden></div>
 <div id="gdom" hidden>
- <div class="dbar"><button class="dbtn" id="dback" type="button">← თამაშები</button><b class="dttl">🁣 დომინო</b><span class="dsc" id="dsc"></span><button class="dbtn dnew" id="dnew" type="button">🔄 ახალი თამაში</button></div>
+ <div class="dbar"><button class="dbtn" id="dback" type="button">← თამაშები</button><b class="dttl">🁣 დომინო</b><span class="dchips" id="dchips"></span><span class="dsc" id="dsc"></span><button class="dbtn dnew" id="dnew" type="button">🔄 ახალი მატჩი</button></div>
+ <div class="dpr" id="dpr"></div>
  <div class="dcomp"><span id="dch"></span><span class="dinfo" id="dci"></span></div>
  <div class="dboard" id="dbd"></div>
  <div class="dmsg" id="dmsg"></div>
- <div class="dact"><button class="dbtn" id="ddraw" type="button">🎴 აიღე ბლოკიდან</button><button class="dbtn" id="dpass" type="button">⏭ გამოტოვე</button><span id="dside"></span></div>
+ <div class="dact"><button class="dbtn" id="ddraw" type="button">🎴 აიღე ბლოკიდან</button><button class="dbtn" id="dpass" type="button">⏭ გამოტოვე</button><span id="dside"></span><button class="dbtn dnew" id="dnext" type="button" hidden>▶ შემდეგი რაუნდი</button></div>
  <div class="dhand" id="dhd"></div>
- <p class="gnote">წესი: აირჩიე ქვა, რომლის ერთი მხარე ემთხვევა ჯაჭვის ბოლოს. თუ ვერ დებ, ბლოკიდან აიღე. ვინც პირველი გაათავებს ქვებს, ის იმარჯვებს.</p>
+ <p class="gnote">წესი: აირჩიე ქვა, რომლის ერთი მხარე ემთხვევა ჯაჭვის ბოლოს. თუ ვერ დებ, ბლოკიდან აიღე. ვინც პირველი გაათავებს ქვებს, იმარჯვებს რაუნდში და იღებს მოწინააღმდეგის დარჩენილი ქვების ქულებს (ჩაკეტვისას — სხვაობას). მატჩი გრძელდება 100 ქულამდე. მატჩის მოგებისას იღებ მონეტებს და რეიტინგს. მაგიდის და ქვების დიზაინი — მაღაზიაში.</p>
 </div></section>
 <footer class="fb"><div class="ban"><span class="pq pl l">📖</span><span class="pq pl r">📜</span><span class="pq q1">🕊️</span><span class="pq q2">✦</span><span class="pq q3">✨</span><span class="pq q4">✦</span><span class="hp l">🎧</span><span class="hp r">🎧</span><span class="nt n1">🎶</span><span class="nt n2">🎵</span><span class="nt n3">🎶</span><span class="nt n4">🎵</span><span class="st s1">★</span><span class="st s2">★</span><span class="st s3">★</span><span class="st s4">★</span><i class="ln"></i><h2 id="ftt">Beqa's Page ✣</h2></div>
 </footer>
@@ -762,14 +764,15 @@ renderAll();rmv();
 /* games */
 const GM=[["🁣","დომინო","2–4 კაციანი · ითამაშე კომპიუტერთან","#22e07a","#1f9a5b",1],["🎯","ნარდი","2 კაციანი · მალე","#18e6ff","#1f5bff",0],["🃏","ჯოკერი","4 კაციანი · ლობი და მაღაზია","#ffd23a","#ff7a1a",1],["🎱","ბილიარდი","2 კაციანი · მალე","#ff3fa4","#7a35e8",0]];
 $("gc").innerHTML=GM.map((g,i)=>`<button type="button" class="gcard${g[5]?"":" soon"}" data-g="${i}" style="--a:${g[3]};--b:${g[4]}"><i>${g[0]}</i><span><b>${g[1]}</b><small>${g[2]}</small></span><em>${g[5]?"▶ ითამაშე":"მალე"}</em></button>`).join("");
-let D=null,dW=0,dL=0,dTm=0;
+let D=null,dW=0,dL=0,dTm=0,DM={p:0,c:0,r:1,T:100,done:false},jFrom="";
 const PIP=[[],[4],[0,8],[0,4,8],[0,2,6,8],[0,2,4,6,8],[0,2,3,5,6,8]];
 const dHalf=n=>`<div class="dh">${Array.from({length:9},(_,i)=>`<i${PIP[n].includes(i)?' class="p"':""}></i>`).join("")}</div>`;
 const dTile=(l,r,c,tag,extra)=>`<${tag||"div"} class="dt ${c}${l===r&&c==="h"?" dbl":""}"${extra||""}>${dHalf(l)}${dHalf(r)}</${tag||"div"}>`;
 const dEnds=()=>D.b.length?[D.b[0].l,D.b[D.b.length-1].r]:null;
 const dCan=t=>{const e=dEnds();return !e||t[0]===e[0]||t[1]===e[0]||t[0]===e[1]||t[1]===e[1]};
 const dSum=h=>h.reduce((a,t)=>a+t[0]+t[1],0);
-function dNewGame(){clearTimeout(dTm);const all=[];for(let i=0;i<7;i++)for(let j=i;j<7;j++)all.push([i,j]);for(let i=all.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[all[i],all[j]]=[all[j],all[i]]}
+function dMatchNew(){DM={p:0,c:0,r:1,T:100,done:false};dNewGame()}
+function dNewGame(){clearTimeout(dTm);if(DM.done)DM={p:0,c:0,r:1,T:100,done:false};else if(D&&D.over)DM.r++;const all=[];for(let i=0;i<7;i++)for(let j=i;j<7;j++)all.push([i,j]);for(let i=all.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[all[i],all[j]]=[all[j],all[i]]}
  D={h:all.slice(0,7),c:all.slice(7,14),s:all.slice(14),b:[],turn:"p",pass:0,over:false,sel:null,msg:""};
  const best=h=>h.reduce((m,t)=>{const k=t[0]===t[1]?20+t[0]:t[0]+t[1];return k>m?k:m},-1);
  if(best(D.c)>best(D.h)){D.turn="c";D.msg="კომპიუტერი იწყებს…";dRender();dTm=setTimeout(dComp,900)}else{D.msg="შენ იწყებ — აირჩიე ნებისმიერი ქვა.";dRender()}}
@@ -781,9 +784,14 @@ function dPlay(who,idx,side){const h=who==="p"?D.h:D.c,t=h.splice(idx,1)[0];
  if(!h.length){dFin(who==="p"?"p":"c","out");return}
  D.turn=who==="p"?"c":"p";D.msg=who==="p"?"კომპიუტერი ფიქრობს…":"შენი სვლაა.";dRender();if(D.turn==="c")dTm=setTimeout(dComp,850)}
 function dFin(w,why){D.over=true;D.turn="";const sp=dSum(D.h),sc=dSum(D.c);let r=w;if(why==="block"){r=sp<sc?"p":sc<sp?"c":"d"}
- if(r==="p"){dW++;pts+=5;updProf();D.msg="🎉 გაიმარჯვე! +5 ქულა"+(why==="block"?" (ჩაიკეტა — შენ ნაკლები ქულა გაქვს)":"")}
- else if(r==="c"){dL++;D.msg="კომპიუტერმა მოიგო"+(why==="block"?" (ჩაიკეტა — მას ნაკლები ქულა აქვს)":"")+". სცადე ისევ!"}
- else D.msg="ფრე — ქულები თანაბარია.";dRender()}
+ let g=0;if(r==="p"){g=why==="block"?sc-sp:sc;DM.p+=g}else if(r==="c"){g=why==="block"?sp-sc:sp;DM.c+=g}
+ const bl=why==="block"?" (ჩაიკეტა)":"";
+ if(r==="p")D.msg=`🎉 რაუნდი შენია${bl}! +${g} ქულა`;else if(r==="c")D.msg=`კომპიუტერმა მოიგო რაუნდი${bl}. +${g} ქულა მას`;else D.msg="ფრე — ქულები თანაბარია.";
+ if(DM.p>=DM.T||DM.c>=DM.T){DM.done=true;const win=DM.p>=DM.c,before=JK.rat;
+  if(win){dW++;pts+=5;updProf();JK.coins+=60;JK.rat+=15;D.msg=`🏆 მატჩი მოიგე ${DM.p}:${DM.c}! +60 🪙 · +15 რეიტინგი · +5 საიტის ქულა`}
+  else{dL++;JK.rat=Math.max(0,JK.rat-3);D.msg=`მატჩი წააგე ${DM.p}:${DM.c}. რეიტინგი −3. სცადე ისევ!`}
+  (JK.hist=JK.hist||[]).push({m:"dom",pl:win?1:2,sc:DM.p,r:JK.rat-before,d:new Date().toLocaleDateString("ka-GE")});if(JK.hist.length>30)JK.hist.shift();jSave()}
+ dRender()}
 function dComp(){if(!D||D.over||D.turn!=="c")return;
  const ok=D.c.map((t,i)=>[t,i]).filter(x=>dCan(x[0]));
  if(!ok.length){if(D.s.length){D.c.push(D.s.pop());D.msg="კომპიუტერმა აიღო ქვა ბლოკიდან…";dRender();dTm=setTimeout(dComp,650);return}
@@ -793,7 +801,9 @@ function dComp(){if(!D||D.over||D.turn!=="c")return;
  dPlay("c",i,side)}
 function dPass_check(){}
 function dRender(){if(!D)return;
- $("dsc").textContent=`შენ ${dW} : ${dL} კომპიუტერი`;
+ $("dsc").textContent=`რაუნდი ${DM.r}`;const gd=$("gdom");gd.dataset.tile=JK.eq.tile||"k0";gd.style.setProperty("--tbg",JTB[JK.eq.table]);gd.style.setProperty("--tg",JTG[JK.eq.table]);
+ $("dpr").innerHTML=`<div><b>შენ ${DM.p}</b> / ${DM.T}<div class="bar"><i style="width:${Math.min(100,DM.p/DM.T*100)}%"></i></div></div><div class="c"><b>კომპიუტერი ${DM.c}</b> / ${DM.T}<div class="bar"><i style="width:${Math.min(100,DM.c/DM.T*100)}%"></i></div></div>`;
+ $("dchips").innerHTML=`<span>🪙 ${JK.coins}</span><span>🏅 ${JR[jRank()][0]}</span><button type="button" data-dh="shop">🛍 მაღაზია</button><button type="button" data-dh="wardrobe">🎒 გარდერობი</button><button type="button" data-dh="rating">🏆 წოდებები</button>`;$("dnext").hidden=!(D.over&&!DM.done);
  $("dch").innerHTML=D.c.map(()=>'<div class="dback"></div>').join("");$("dci").textContent=`კომპიუტერს აქვს ${D.c.length} ქვა · ბლოკში ${D.s.length}`;
  $("dbd").innerHTML=D.b.length?D.b.map(t=>dTile(t.l,t.r,"h")).join(""):'<div class="hint">დაფა ცარიელია — დადე პირველი ქვა 🁣</div>';
  const mine=D.turn==="p"&&!D.over,can=D.h.map(dCan);
@@ -809,59 +819,75 @@ $("dhd").onclick=e=>{const b=e.target.closest("button.dt");if(!b||!D||D.turn!=="
 $("dside").onclick=e=>{const b=e.target.closest("button[data-s]");if(b&&D&&D.sel!==null)dPlay("p",D.sel,b.dataset.s)};
 $("ddraw").onclick=()=>{if(!D||D.turn!=="p"||!D.s.length)return;D.h.push(D.s.pop());sfx("click");D.msg="შენი სვლაა.";dRender()};
 $("dpass").onclick=()=>{if(!D||D.turn!=="p")return;D.pass++;if(D.pass>=2){dFin("","block");return}D.turn="c";D.msg="შენ გამოტოვე. კომპიუტერი ფიქრობს…";dRender();dTm=setTimeout(dComp,850)};
-$("dnew").onclick=()=>{sfx("click");dNewGame()};
+$("dnew").onclick=()=>{sfx("click");dMatchNew()};
+$("dnext").onclick=()=>{sfx("click");dNewGame()};
+$("dchips").onclick=e=>{const b=e.target.closest("[data-dh]");if(!b)return;sfx("click");clearTimeout(dTm);jFrom="dom";jt=b.dataset.dh;jc=jt==="rating"?jc:(jc==="av"||jc==="tile"?jc:"tile");$("gdom").hidden=true;$("gjk").hidden=false;jRender();scrollTo(0,0)};
 $("dback").onclick=()=>{clearTimeout(dTm);$("gdom").hidden=true;$("ghub").hidden=false;scrollTo(0,0)};
-$("gc").onclick=e=>{const b=e.target.closest(".gcard");if(!b||b.classList.contains("soon"))return;sfx("click");$("ghub").hidden=true;scrollTo(0,0);if(b.dataset.g==="2"){$("gjk").hidden=false;jRender();return}$("gdom").hidden=false;if(!D||D.over)dNewGame();else dRender()};
+$("gc").onclick=e=>{const b=e.target.closest(".gcard");if(!b||b.classList.contains("soon"))return;sfx("click");$("ghub").hidden=true;scrollTo(0,0);if(b.dataset.g==="2"){$("gjk").hidden=false;jRender();return}$("gdom").hidden=false;jFrom="";if(!D||(D.over&&DM.done))dMatchNew();else{dRender();if(D.turn==="c")dTm=setTimeout(dComp,700)}};
 
 /* joker lobby + shop */
-const JR=[["დამწყები",0],["მოყვარული",100],["პროფესიონალი",300],["გეიმერი",700],["მასტერი",1500],["ჯოკერი",3000]];
-const JBK={b0:"repeating-linear-gradient(45deg,#4b0f7a,#4b0f7a 6px,#7a35e8 6px,#7a35e8 12px)",b1:"repeating-linear-gradient(45deg,#ff3fa4,#ff3fa4 6px,#2a0a3a 6px,#2a0a3a 12px)",b2:"repeating-linear-gradient(45deg,#ffd23a,#ffd23a 6px,#8a5a00 6px,#8a5a00 12px)",b3:"repeating-linear-gradient(90deg,#18e6ff,#18e6ff 5px,#1f5bff 5px,#1f5bff 10px)",b4:"radial-gradient(circle at 30% 30%,#fff 0 2px,transparent 3px),radial-gradient(circle at 70% 60%,#fff 0 2px,transparent 3px),linear-gradient(135deg,#2a0a6a,#b13cff)",b5:"repeating-linear-gradient(45deg,#111,#111 6px,#d01030 6px,#d01030 12px)"};
-const JTB={t0:"radial-gradient(#1f9a5b,#0b4a2e)",t1:"radial-gradient(#2f6bd0,#0a1f5a)",t2:"radial-gradient(#a0243a,#4a0a1a)",t3:"radial-gradient(#2a1a4a,#050510)",t4:"radial-gradient(#e8c050,#6a4a08)"};
+const JR=[["დამწყები",0],["მოყვარული",200],["პროფესიონალი",500],["გეიმერი",800],["მასტერი",1500],["ჯოკერი",3000]];
+const jL=(c)=>`linear-gradient(45deg,${c} 25%,transparent 25%,transparent 75%,${c} 75%)`;
+const JBK={
+b0:`radial-gradient(circle,#ffd23a 0 4px,#0000 5px),${jL("#ffffff22")} 0 0/12px 12px,${jL("#ffffff22")} 6px 6px/12px 12px,linear-gradient(135deg,#3b1070,#7a35e8)`,
+b1:`radial-gradient(circle,#fff 0 3px,#ff3fa4 4px 9px,#0000 10px),repeating-linear-gradient(60deg,#ff3fa4 0 2px,#2a0a3a 2px 9px),linear-gradient(#2a0a3a,#2a0a3a)`,
+b3:`radial-gradient(ellipse at 50% 50%,#fff 0 3px,#0000 4px),repeating-radial-gradient(circle at 50% 120%,#18e6ff 0 3px,#1f5bff 3px 9px)`,
+b2:`radial-gradient(circle,#fff6c0 0 4px,#0000 5px),${jL("#ffffff30")} 0 0/10px 10px,linear-gradient(135deg,#ffe27a,#b8820a 55%,#ffd23a)`,
+b4:`radial-gradient(circle at 25% 25%,#fff 0 1.5px,#0000 2.5px),radial-gradient(circle at 70% 35%,#fff 0 1px,#0000 2px),radial-gradient(circle at 45% 70%,#fff 0 2px,#0000 3px),radial-gradient(circle at 80% 80%,#fff 0 1.5px,#0000 2.5px),radial-gradient(circle at 50% 50%,#b13cff,#150548 75%)`,
+b5:`radial-gradient(circle,#ff2a4a 0 5px,#0000 6px),repeating-linear-gradient(45deg,#0c0c0c 0 5px,#2a0610 5px 6px),linear-gradient(135deg,#111,#7a0a1e)`,
+b6:`radial-gradient(circle,#b8ffd8 0 4px,#0000 5px),${jL("#ffffff26")} 0 0/14px 14px,${jL("#ffffff26")} 7px 7px/14px 14px,linear-gradient(135deg,#036a4a,#19e68f)`,
+b7:`radial-gradient(circle at 50% 40%,#ffe27a 0 6px,#ff7a1a 7px 12px,#0000 13px),conic-gradient(from 0deg,#ff3fa4,#ffd23a,#18e6ff,#b13cff,#ff3fa4)`};
+const JBG={b0:["#ffd23a","#8a4bff"],b1:["#ffb3dd","#ff3fa4"],b3:["#bff6ff","#18e6ff"],b2:["#fff3b0","#ffd23a"],b4:["#e6d0ff","#b13cff"],b5:["#ff8aa0","#ff2a4a"],b6:["#c8ffe4","#19e68f"],b7:["#fff","#ff9a1a"]};
+const jBS=id=>`background:${JBK[id]||JBK.b0};--cf:${(JBG[id]||JBG.b0)[0]};--cg:${(JBG[id]||JBG.b0)[1]}`;
+const JTB={t0:"radial-gradient(#1f9a5b,#0b4a2e)",t1:"radial-gradient(#2f6bd0,#0a1f5a)",t2:"radial-gradient(#b52a48,#3e0716)",t3:"radial-gradient(circle at 50% 40%,#3a1f78,#07040f)",t4:"radial-gradient(#e8c050,#5a3d05)",t5:"radial-gradient(circle at 50% 40%,#0c6a86,#031521)",t6:"conic-gradient(from 30deg,#4a0a6a,#0a3a6a,#0a6a4a,#6a5a0a,#6a0a2a,#4a0a6a)"};
+const JTG={t0:"#35e58f",t1:"#4aa8ff",t2:"#ff3f6c",t3:"#b13cff",t4:"#ffd23a",t5:"#18e6ff",t6:"#ff3fa4"};
+const jTS=id=>`background:${JTB[id]||JTB.t0};--tg:${JTG[id]||JTG.t0}`;
 const JI=[
-["back","b0","კლასიკური ზურგი",0,0],["back","b1","ნეონ ვარდისფერი",150,0],["back","b3","ცისფერი ტალღა",200,0],["back","b2","ოქროსფერი",300,1],["back","b4","ვარსკვლავური ღამე",500,2],["back","b5","შავ-წითელი",800,3],
-["table","t0","მწვანე კლასიკა",0,0],["table","t1","ღრმა ლურჯი",200,0],["table","t2","ბორდო",300,1],["table","t3","შავი ნეონი",600,2],["table","t4","ოქროსფერი",1000,3],
+["back","b0","კლასიკური ზურგი",0,0],["back","b1","ნეონ ვარდისფერი",150,0],["back","b3","ცისფერი ტალღა",200,0],["back","b2","ოქროსფერი",300,1],["back","b4","ვარსკვლავური ღამე",500,2],["back","b5","შავ-წითელი",800,3],["back","b6","ზურმუხტის სამეფო",1200,4],["back","b7","ჯოკერის ცეცხლი",2000,5],
+["table","t0","მწვანე კლასიკა",0,0],["table","t1","ღრმა ლურჯი",200,0],["table","t2","ბორდოს ნეონი",300,1],["table","t3","იისფერი ნეონი",500,2],["table","t4","ოქროს ნეონი",800,3],["table","t5","ცისფერი პლაზმა",1200,4],["table","t6","ცისარტყელა ნეონი",2000,5],
+["tile","k0","კლასიკური ქვები",0,0],["tile","k1","ცისფერი ნეონი",150,0],["tile","k2","ვარდისფერი ნეონი",300,1],["tile","k3","შავი ოქრო",500,2],["tile","k4","ზურმუხტი",800,3],["tile","k5","ბროლი",1500,4],["tile","k6","ცეცხლოვანი",2000,5],
 ["outfit","o0","ჩვეულებრივი",0,0,"",""],["outfit","o1","კეპი",100,0,"🧢",""],["outfit","o2","ყურსასმენი",150,0,"🎧",""],["outfit","o3","სათვალე",200,0,"🕶️",""],["outfit","o4","ცილინდრი",400,1,"🎩","👔"],["outfit","o5","სტუდენტი",500,2,"🎓","📚"],["outfit","o6","გვირგვინი",1500,4,"👑","💎"],
 ["emo","e0","ძირითადი სმაილიკები",0,0,"😀😂😍😎😡"],["emo","e1","ბედნიერი",120,0,"🥳🤩😇🤗🥰"],["emo","e2","ჯოკერი",200,0,"🃏♠️♥️♦️♣️"],["emo","e3","ემოციები",250,1,"😭🥺😱🤯😴"],["emo","e4","ცეცხლი",400,2,"🔥💥⚡💯🏆"],
 ["gift","g1","ვარდი",50,0,"🌹"],["gift","g2","შოკოლადი",80,0,"🍫"],["gift","g3","თაიგული",120,0,"💐"],["gift","g4","საჩუქარი",200,1,"🎁"],["gift","g5","თასი",500,3,"🏆"]];
 const JAVL=[["🙂",0],["😀",0],["😎",1],["🤠",1],["🦊",2],["🐯",2],["🦁",3],["🐺",3],["🤖",4],["👽",4],["👑",5],["🦄",5]];
-const JCAT=[["av","🎭 ავატარი"],["back","🂠 კარტის ზურგი"],["table","🟩 მაგიდა"],["outfit","👔 ტანსაცმელი"],["emo","😀 სმაილიკები"],["gift","🎁 საჩუქრები"]];
-let JK={coins:500,rat:0,own:{b0:1,t0:1,o0:1,e0:1},gifts:{},eq:{back:"b0",table:"t0",outfit:"o0"},bonus:"",mode:"std"};
-try{const x=JSON.parse(localStorage.getItem("jk")||"null");if(x&&x.own){JK=Object.assign(JK,x);JK.eq=Object.assign({back:"b0",table:"t0",outfit:"o0"},x.eq||{});JK.gifts=x.gifts||{}}}catch(e){}
+const JCAT=[["av","🎭 ავატარი"],["back","🂠 კარტის ზურგი"],["table","🟩 მაგიდა"],["tile","🁢 დომინოს ქვები"],["outfit","👔 ტანსაცმელი"],["emo","😀 სმაილიკები"],["gift","🎁 საჩუქრები"]];
+let JK={coins:500,rat:0,own:{b0:1,t0:1,o0:1,e0:1},gifts:{},eq:{back:"b0",table:"t0",outfit:"o0",tile:"k0"},bonus:"",mode:"std"};
+try{const x=JSON.parse(localStorage.getItem("jk")||"null");if(x&&x.own){JK=Object.assign(JK,x);JK.eq=Object.assign({back:"b0",table:"t0",outfit:"o0",tile:"k0"},x.eq||{});JK.own.k0=1;JK.gifts=x.gifts||{}}}catch(e){}
 let jt="play",jc="back";
 const jSave=()=>{try{localStorage.setItem("jk",JSON.stringify(JK))}catch(e){}};
-const jRank=()=>{let r=0;JR.forEach((k,i)=>{if(JK.rat>=k[0])r=i});return r};
-const jStars=()=>{const r=jRank(),n=JR[r+1];const f=n?(JK.rat-JR[r][0])/(n[0]-JR[r][0]):1;const k=Math.min(5,Math.round(f*5));return "★".repeat(k)+"☆".repeat(5-k)};
+const jRank=()=>{let r=0;JR.forEach((k,i)=>{if(JK.rat>=k[1])r=i});return r};
+const jStars=()=>{const r=jRank(),n=JR[r+1];const f=n?(JK.rat-JR[r][1])/(n[1]-JR[r][1]):1;const k=Math.min(5,Math.round(f*5));return "★".repeat(k)+"☆".repeat(5-k)};
 const jItem=id=>JI.find(x=>x[1]===id);
 function jAvE(){const a=JAVL.find(x=>x[0]===JK.av);if(a&&a[1]<=jRank())return a[0];return PF.av&&!PF.av.startsWith("data:")?PF.av:"🙂"}
 function jAv(c){const o=jItem(JK.eq.outfit)||[],f=jAvE();return `<div class="jav${c||""}"><span class="jf">${f}</span>${o[5]?`<span class="jhat">${o[5]}</span>`:""}${o[6]?`<span class="jbd">${o[6]}</span>`:""}</div>`}
-function jPv(it){const k=it[0];if(k==="back")return `<div class="cb" style="background:${JBK[it[1]]}"></div>`;if(k==="table")return `<div class="tbp" style="background:${JTB[it[1]]}"></div>`;if(k==="outfit"){const sv=JK.eq.outfit;JK.eq.outfit=it[1];const h=jAv(" sm");JK.eq.outfit=sv;return h}if(k==="emo")return `<div class="emp">${it[5]}</div>`;return `<div class="gf">${it[5]}</div>`}
+function jPv(it){const k=it[0];if(k==="back")return `<div class="cb" style="${jBS(it[1])}"></div>`;if(k==="table")return `<div class="tbp" style="${jTS(it[1])}"></div>`;if(k==="tile")return `<div class="tpv" data-tile="${it[1]}">${dTile(6,5,"h")}${dTile(3,3,"h")}</div>`;if(k==="outfit"){const sv=JK.eq.outfit;JK.eq.outfit=it[1];const h=jAv(" sm");JK.eq.outfit=sv;return h}if(k==="emo")return `<div class="emp">${it[5]}</div>`;return `<div class="gf">${it[5]}</div>`}
 function jBody(){const r=jRank();
- if(jt==="play"){return `<div class="jpan"><div class="jhero"><div class="jfan">${[-24,-12,0,12,24].map(a=>`<div class="cb" style="background:${JBK[JK.eq.back]};transform:rotate(${a}deg)"></div>`).join("")}</div>
+ if(jt==="play"){return `<div class="jpan"><div class="jhero"><div class="jfan">${[-24,-12,0,12,24].map(a=>`<div class="cb" style="${jBS(JK.eq.back)};transform:rotate(${a}deg)"></div>`).join("")}</div>
  <div><div class="jme">${jAv()}<div><b>${esc(PF.nick)}</b><span>${JR[r][0]}</span><div class="jst">${jStars()}</div></div></div>
  <div class="jnote">მაგიდა: <b>${(jItem(JK.eq.table)||[])[2]}</b> · კარტის ზურგი: <b>${(jItem(JK.eq.back)||[])[2]}</b>. შეცვლა — „გარდერობი“ და „მაღაზია“.</div>
- <div class="jtbl" style="height:70px;border-radius:16px;margin-top:12px;border:3px solid #ffffff55;background:${JTB[JK.eq.table]};box-shadow:inset 0 0 30px #000a"></div>
- ${JK.bonus!==new Date().toDateString()?'<button class="dbtn dnew" data-j="bonus" style="margin-top:12px">🎁 დღიური ბონუსი +50 🪙</button>':""}
+ <div class="jtbl" style="height:70px;border-radius:16px;margin-top:12px;${jTS(JK.eq.table)};border:3px solid var(--tg);box-shadow:inset 0 0 30px #000a,0 0 18px var(--tg)"></div>
+ ${JK.bonus!==new Date().toDateString()?`<button class="dbtn dnew" data-j="bonus" style="margin-top:12px">🎁 დღიური ბონუსი +${50+25*r} 🪙</button>`:""}
  ${OWN?'<button class="dbtn" data-j="test" style="margin-top:12px">🧪 ტესტი: +500 🪙 და +300 რეიტინგი</button>':""}</div></div>
  <div class="jsub" style="margin-top:16px;justify-content:center"><button type="button" data-m="std" class="${JK.mode!=="nine"?"on":""}">♠ კლასიკური (სტანდარტული)</button><button type="button" data-m="nine" class="${JK.mode==="nine"?"on":""}">9️⃣ 9-იანები</button></div>
  <button class="jplay on" data-j="start" type="button">▶ თამაში კომპიუტერთან</button>
  <div class="jnote">${JK.mode==="nine"?"9-იანები: 4 ხელი, თითოეულში 9 კარტი.":"კლასიკური: 24 ხელი (1→8, 4×9, 8→1, 4×9)."} შენ + 3 კომპიუტერი. მოგებისას მონეტებს და რეიტინგს იღებ. ონლაინ ოთახები სხვა ადამიანებთან — რეგისტრაციის შემდეგ.</div></div>`}
  if(jt==="game")return jgBody();
  if(jt==="friends")return `<div class="jpan"><h3>👥 მეგობრები</h3><div class="jme"><input class="pinf" disabled placeholder="ნიკი დასამატებლად..." style="flex:1;min-width:160px"><button class="dbtn" disabled type="button">＋ დამატება</button></div><p class="jnote">მეგობრების დამატება, მათთვის საჩუქრის გაგზავნა და მიწვევა რეგისტრაციის შემდეგ ამუშავდება — ამისთვის სერვერი სჭირდება. ახლა მაღაზიაში საჩუქრების ყიდვა უკვე შეგიძლია, ისინი შენს ნივთებში შეგინახება.</p>${Object.keys(JK.gifts).length?`<h3>🎒 შენი საჩუქრები</h3><div class="jgrid">${Object.keys(JK.gifts).map(id=>{const g=jItem(id);return `<div class="jit"><div class="pv"><div class="gf">${g[5]}</div></div><b>${g[2]}</b><small>× ${JK.gifts[id]}</small></div>`}).join("")}</div>`:""}</div>`;
- if(jt==="rating"){const n=JR[r+1],f=n?Math.round((JK.rat-JR[r][0])/(n[0]-JR[r][0])*100):100;return `<div class="jpan"><h3>🏆 რეიტინგი და წოდებები</h3><div class="jme">${jAv()}<div><b>${JR[r][0]}</b><div class="jst">${jStars()}</div><span>რეიტინგი: ${JK.rat}</span></div></div><div class="jbar"><i style="width:${f}%"></i></div><div class="jnote">${n?`შემდეგ წოდებამდე (${n[0]}): ${n[1]-JK.rat} ქულა`:"შენ უმაღლეს წოდებაში ხარ!"}</div></div>
- <div class="jpan"><h3>დონეები</h3><div class="jrk">${JR.map((k,i)=>`<div class="${i===r?"cur":i<r?"done":""}"><b>${k[0]}</b><br><small>${k[1]}+ ქულა</small></div>`).join("")}</div><p class="jnote">რეიტინგი თამაშში გამარჯვებით გაიზრდება. წოდება ხსნის მაღაზიაში განსაკუთრებულ ნივთებს. ყველა მოთამაშის ცხრილი — რეგისტრაციის შემდეგ.</p></div>
- <div class="jpan"><h3>თამაშების ისტორია</h3>${(JK.hist&&JK.hist.length)?JK.hist.slice(-10).reverse().map(h=>`<div class="jnote">${h.m==="nine"?"9-იანები":"კლასიკური"} · <b>${h.pl}-ე ადგილი</b> · ${h.sc} ქულა · ${h.r>=0?"+":""}${h.r} რეიტინგი · ${h.d}</div>`).join(""):'<p class="jnote">ჯერ თამაში არ გაქვს.</p>'}</div>`}
- if((jt==="wardrobe"||jt==="shop")&&jc==="av"){const cur=jAvE();return `<div class="jpan"><h3>${jt==="shop"?"🛍 მაღაზია":"🎒 გარდერობი"}</h3><div class="jsub">${JCAT.filter(c=>jt==="shop"||c[0]!=="gift").map(c=>`<button type="button" data-c="${c[0]}" class="${jc===c[0]?"on":""}">${c[1]}</button>`).join("")}</div><div class="jgrid">${JAVL.map(a=>{const lk=a[1]>r;return `<div class="jit${a[0]===cur?" eq":""}${lk?" lk":""}"><div class="pv"><div class="jav sm"><span class="jf">${a[0]}</span></div></div><b>${lk?"🔒 "+JR[a[1]][0]:JR[a[1]][0]}</b><button class="jbuy eq" data-av="${a[0]}" ${lk?"disabled":""}>${a[0]===cur?"✔ არჩეულია":lk?"დაკეტილია":"აირჩიე"}</button></div>`}).join("")}</div><p class="jnote">ახალი ავატარები იხსნება ყოველ ახალ წოდებაზე.</p></div>`}
+ if(jt==="rating"){const n=JR[r+1],f=n?Math.round((JK.rat-JR[r][1])/(n[1]-JR[r][1])*100):100;return `<div class="jpan"><h3>🏆 რეიტინგი და წოდებები</h3><div class="jme">${jAv()}<div><b>${JR[r][0]}</b><div class="jst">${jStars()}</div><span>რეიტინგი: ${JK.rat}</span></div></div><div class="jbar"><i style="width:${f}%"></i></div><div class="jnote">${n?`შემდეგ წოდებამდე (${n[0]}): ${n[1]-JK.rat} ქულა`:"შენ უმაღლეს წოდებაში ხარ!"}</div></div>
+ <div class="jpan"><h3>დონეები</h3><div class="jrk">${JR.map((k,i)=>`<div class="${i===r?"cur":i<r?"done":""}"><b>${k[0]}</b><br><small>${k[1]}+ ქულა</small></div>`).join("")}</div><div class="jperk">${JR.map((k,i)=>{const it=JI.filter(x=>x[4]===i&&x[3]>0).map(x=>x[2]),av=JAVL.filter(x=>x[1]===i&&i>0).map(x=>x[0]).join("");return `<div class="${i<=r?"on":""}"><b>${i<=r?"✔":"🔒"} ${k[0]}</b> — დღიური ბონუსი +${50+25*i} 🪙${av?" · ავატარები "+av:""}${it.length&&i>0?" · იხსნება: "+it.join(", "):""}</div>`}).join("")}</div><p class="jnote">რეიტინგი თამაშში გამარჯვებით გაიზრდება. წოდება ხსნის მაღაზიაში განსაკუთრებულ ნივთებს. ყველა მოთამაშის ცხრილი — რეგისტრაციის შემდეგ.</p></div>
+ <div class="jpan"><h3>თამაშების ისტორია</h3>${(JK.hist&&JK.hist.length)?JK.hist.slice(-10).reverse().map(h=>`<div class="jnote">${h.m==="dom"?"🁣 დომინო":h.m==="nine"?"9-იანები":"კლასიკური"} · <b>${h.pl}-ე ადგილი</b> · ${h.sc} ქულა · ${h.r>=0?"+":""}${h.r} რეიტინგი · ${h.d}</div>`).join(""):'<p class="jnote">ჯერ თამაში არ გაქვს.</p>'}</div>`}
+ if((jt==="wardrobe"||jt==="shop")&&jc==="av"){const cur=jAvE();return `<div class="jpan"><h3>${jt==="shop"?"🛍 მაღაზია":"🎒 გარდერობი"}</h3><div class="jsub">${JCAT.filter(c=>jt==="shop"||c[0]!=="gift").map(c=>`<button type="button" data-c="${c[0]}" class="${jc===c[0]?"on":""}">${c[1]}</button>`).join("")}</div><div class="jgrid">${JAVL.map(a=>{const lk=a[1]>r;return `<div class="jit${a[0]===cur?" sel":""}${lk?" lk":""}"><div class="pv"><div class="jav sm"><span class="jf">${a[0]}</span></div></div><b>${lk?"🔒 "+JR[a[1]][0]:JR[a[1]][0]}</b><button class="jbuy sel" data-av="${a[0]}" ${lk?"disabled":""}>${a[0]===cur?"✔ არჩეულია":lk?"დაკეტილია":"აირჩიე"}</button></div>`}).join("")}</div><p class="jnote">ახალი ავატარები იხსნება ყოველ ახალ წოდებაზე.</p></div>`}
  if(jt==="wardrobe"||jt==="shop"){const shop=jt==="shop",L=JI.filter(x=>x[0]===jc&&(shop||JK.own[x[1]]||x[0]==="gift"&&JK.gifts[x[1]]));
   return `<div class="jpan"><h3>${shop?"🛍 მაღაზია":"🎒 გარდერობი"}</h3><div class="jsub">${JCAT.filter(c=>shop||c[0]!=="gift").map(c=>`<button type="button" data-c="${c[0]}" class="${jc===c[0]?"on":""}">${c[1]}</button>`).join("")}</div>
   <div class="jgrid">${L.map(it=>{const id=it[1],own=!!JK.own[id],lk=it[4]>r,eq=JK.eq[it[0]]===id,cons=it[0]==="gift";
-   let btn;if(shop){if(cons)btn=`<button class="jbuy" data-b="${id}" ${lk||JK.coins<it[3]?"disabled":""}>${lk?"🔒 "+JR[it[4]][0]:"ყიდვა · "+it[3]+" 🪙"}</button>`;else if(own)btn=`<button class="jbuy eq" data-e="${id}">${eq?"✔ არჩეულია":"აირჩიე"}</button>`;else btn=`<button class="jbuy" data-b="${id}" ${lk||JK.coins<it[3]?"disabled":""}>${lk?"🔒 "+JR[it[4]][0]:"ყიდვა · "+it[3]+" 🪙"}</button>`}
-   else btn=it[0]==="emo"?`<small>ფლობ ✔</small>`:`<button class="jbuy eq" data-e="${id}">${eq?"✔ არჩეულია":"აირჩიე"}</button>`;
-   return `<div class="jit${eq?" eq":""}${shop&&lk&&!own?" lk":""}"><div class="pv">${jPv(it)}</div><b>${it[2]}</b>${btn}</div>`}).join("")||'<p class="jnote">აქ ჯერ არაფერია.</p>'}</div>${shop?'<p class="jnote">მონეტებს დღიური ბონუსით და თამაშში გამარჯვებით მიიღებ. ზოგი ნივთი მხოლოდ გარკვეული წოდებიდან იხსნება.</p>':""}</div>`}
+   let btn;if(shop){if(cons)btn=`<button class="jbuy" data-b="${id}" ${lk||JK.coins<it[3]?"disabled":""}>${lk?"🔒 "+JR[it[4]][0]:"ყიდვა · "+it[3]+" 🪙"}</button>`;else if(own)btn=`<button class="jbuy sel" data-e="${id}">${eq?"✔ არჩეულია":"აირჩიე"}</button>`;else btn=`<button class="jbuy" data-b="${id}" ${lk||JK.coins<it[3]?"disabled":""}>${lk?"🔒 "+JR[it[4]][0]:"ყიდვა · "+it[3]+" 🪙"}</button>`}
+   else btn=it[0]==="emo"?`<small>ფლობ ✔</small>`:`<button class="jbuy sel" data-e="${id}">${eq?"✔ არჩეულია":"აირჩიე"}</button>`;
+   return `<div class="jit${eq?" sel":""}${shop&&lk&&!own?" lk":""}"><div class="pv">${jPv(it)}</div><b>${it[2]}</b>${btn}</div>`}).join("")||'<p class="jnote">აქ ჯერ არაფერია.</p>'}</div>${shop?'<p class="jnote">მონეტებს დღიური ბონუსით და თამაშში გამარჯვებით მიიღებ. ზოგი ნივთი მხოლოდ გარკვეული წოდებიდან იხსნება.</p>':""}</div>`}
  return ""}
 function jRender(){const T=[["play","🃏","თამაში"],["friends","👥","მეგობრები"],["rating","🏆","რეიტინგი"],["shop","🛍","მაღაზია"],["wardrobe","🎒","გარდერობი"]];
- $("gjk").innerHTML=`<div class="jtop"><button class="dbtn" id="jback" type="button">${jt==="game"?(G&&G.leave?"❗ დარწმუნებული ხარ? თამაში დაიკარგება":"← ლობი"):"← თამაშები"}</button><b class="dttl">🃏 ჯოკერი</b><div class="jwal"><span>🪙 ${JK.coins}</span><span>🏅 ${JR[jRank()][0]}</span></div></div><div class="jbody">${jBody()}</div>${jt==="game"?"":`<div class="jtabs">${T.map(t=>`<button type="button" data-t="${t[0]}" class="${jt===t[0]?"on":""}"><b>${t[1]}</b>${t[2]}</button>`).join("")}</div>`}`}
+ $("gjk").innerHTML=`<div class="jtop"><button class="dbtn" id="jback" type="button">${jt==="game"?(G&&G.leave?"❗ დარწმუნებული ხარ? თამაში დაიკარგება":"← ლობი"):"← თამაშები"}</button><b class="dttl">${jFrom==="dom"?"🁣 დომინო":"🃏 ჯოკერი"}</b><div class="jwal"><span>🪙 ${JK.coins}</span><span>🏅 ${JR[jRank()][0]}</span></div></div><div class="jbody">${jBody()}</div>${jt==="game"?"":`<div class="jtabs">${T.map(t=>`<button type="button" data-t="${t[0]}" class="${jt===t[0]?"on":""}"><b>${t[1]}</b>${t[2]}</button>`).join("")}</div>`}`}
 $("gjk").onclick=e=>{const g=x=>e.target.closest(x);let b;
- if(g("#jback")){if(jt==="game"){if(G&&!G.leave&&G.phase!=="end"){G.leave=1;jRender();setTimeout(()=>{if(G&&G.leave){G.leave=0;jt==="game"&&jRender()}},3000);return}clearTimeout(jTm);G=null;jt="play";jRender();return}$("gjk").hidden=true;$("ghub").hidden=false;scrollTo(0,0);return}
+ if(g("#jback")){if(jt==="game"){if(G&&!G.leave&&G.phase!=="end"){G.leave=1;jRender();setTimeout(()=>{if(G&&G.leave){G.leave=0;jt==="game"&&jRender()}},3000);return}clearTimeout(jTm);G=null;jt="play";jRender();return}if(jFrom==="dom"){jFrom="";$("gjk").hidden=true;$("gdom").hidden=false;dRender();if(D&&D.turn==="c")dTm=setTimeout(dComp,700);scrollTo(0,0);return}$("gjk").hidden=true;$("ghub").hidden=false;scrollTo(0,0);return}
  if(b=g("[data-gx]")){jgAct(b.dataset.gx);return}
  if(b=g("[data-ci]")){jgCard(+b.dataset.ci);return}
  if(b=g("[data-emo]")){jgEmo(b.dataset.emo);return}
@@ -874,7 +900,7 @@ $("gjk").onclick=e=>{const g=x=>e.target.closest(x);let b;
  if(b=g("[data-t]")){jt=b.dataset.t;sfx("click");jRender();return}
  if(b=g("[data-c]")){jc=b.dataset.c;jRender();return}
  if(b=g("[data-m]")){JK.mode=b.dataset.m;jSave();jRender();return}
- if(b=g("[data-j]")){if(b.dataset.j==="start"){jgStart();return}if(b.dataset.j==="bonus"){JK.coins+=50;JK.bonus=new Date().toDateString()}else if(OWN){JK.coins+=500;JK.rat+=300}jSave();jRender();return}
+ if(b=g("[data-j]")){if(b.dataset.j==="start"){jgStart();return}if(b.dataset.j==="bonus"){JK.coins+=50+25*jRank();JK.bonus=new Date().toDateString()}else if(OWN){JK.coins+=500;JK.rat+=300}jSave();jRender();return}
  if(b=g("[data-b]")){const it=jItem(b.dataset.b);if(!it||it[4]>jRank()||JK.coins<it[3])return;JK.coins-=it[3];if(it[0]==="gift")JK.gifts[it[1]]=(JK.gifts[it[1]]||0)+1;else{JK.own[it[1]]=1;if(it[0]!=="emo")JK.eq[it[0]]=it[1]}jSave();sfx("click");jRender();return}
  if(b=g("[data-av]")){const a=JAVL.find(x=>x[0]===b.dataset.av);if(a&&a[1]<=jRank()){JK.av=a[0];jSave();jRender()}return}
  if(b=g("[data-e]")){const it=jItem(b.dataset.e);if(it&&JK.own[it[1]]&&it[0]!=="emo"&&it[0]!=="gift"){JK.eq[it[0]]=it[1];jSave();jRender()}}};
@@ -981,7 +1007,7 @@ function jgBody(){if(!G)return"";const n=G.deals[G.di],lg=G.phase==="play"&&G.tu
  const setOf=i=>G.mode==="nine"?1:(i<8?1:i<12?2:i<20?3:4);let lastS=0;
  const sbr=G.deals.map((dn,i)=>{const r=G.rows[i],sx=setOf(i),sep=sx!==lastS&&i>0?" sep":"";lastS=sx;return `<div class="jsr${sep}${i===G.di&&G.phase!=="end"?" cur":""}"><span class="dn">${dn}</span>${[0,1,2,3].map(q=>r?`<span>${r.pts[q]}${r.prem&&r.prem[q]?`<em>+${r.prem[q]}🏅</em>`:""}<small>${r.bids[q]}/${r.won[q]}</small></span>`:"<span></span>").join("")}</div>`}).join("");
  const sbp=G.sb?`<div class="jsbp"><div class="jsh"><span>🃏</span><span>★ ${G.mode==="nine"?"9-იანები":"კლასიკური"}</span><span>${G.tot[0]}</span><button type="button" data-gx="sb">✕</button></div><div class="jprm">${G.setPts[0].length?(G.ok.some(o=>o)?"🏅 პრემიაზე: "+G.names.filter((_,i)=>G.ok[i]).map(x=>esc(x.replace("ბოტი ",""))).join(", "):"🏅 პრემიაზე ახლა არავინაა"):"🏅 პრემია: სეტის ყველა ძახების შესრულება"}</div><div class="jsr hd"><span></span>${[0,1,2,3].map(q=>`<span><i>${q===0?jAvE():BOTAV[q-1][0]}</i>${esc(G.names[q].replace("ბოტი ",""))}<small>${q===0?JR[jRank()][0]:BOTRK[q]}</small></span>`).join("")}</div><div class="jsb">${sbr}</div><div class="jsr ft"><span>Σ</span>${G.tot.map(x=>`<span>${x}</span>`).join("")}</div></div>`:"";
- return `<div class="jgx" style="--tb:${JTB[JK.eq.table]}"><button class="jex" type="button" data-gx="leave">${G.leave?"❗ დარწმუნებული ხარ?":"🔒 გამოსვლა"}</button><div class="jtp"><button type="button" data-gx="sb" title="ქულების ცხრილი">☰</button></div>
+ return `<div class="jgx" style="--tb:${JTB[JK.eq.table]};--tg:${JTG[JK.eq.table]}"><button class="jex" type="button" data-gx="leave">${G.leave?"❗ დარწმუნებული ხარ?":"🔒 გამოსვლა"}</button><div class="jtp"><button type="button" data-gx="sb" title="ქულების ცხრილი">☰</button></div>
  <div class="jtr">${jcX(G.tcard)}<small>კოზირი: ${G.trump>=0?`<b>${SU[G.trump]}</b>`:"არ არის"}<br>ხელი ${G.di+1}/${G.deals.length}</small></div>
  <div class="jtb"></div>${pn(2)}${pn(1)}${pn(3)}<div class="jpile">${pile}</div><div class="jmc">${G.phase==="sum"?"":msg}</div>${sumT}${cen}<div class="jhf">${hand}</div>${pn(0)}${jgmH()}${sbp}${ov}</div>`}
 </script>
