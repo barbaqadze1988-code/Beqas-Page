@@ -575,7 +575,7 @@ html:not(.ow) #adm,html:not(.ow) #adm2{display:none!important}
 </head>
 <body data-v="games" class="gonly g2"><script>try{history.replaceState(null,"",location.pathname+location.search+"#games")}catch(e){}</script>
 <aside><div class="logo">ჩემი სივრცე</div>
-<nav><a href="#home" data-v="home">მთავარი</a><a href="#music" data-v="music">მუსიკა</a><div class="sub" id="sub-music"></div><a href="#poetry" data-v="poetry">პოეზია</a><div class="sub" id="sub-poetry"></div><a href="#movies" data-v="movies">ფილმები</a><a href="#games" data-v="games">თამაშები</a><a href="#forum" data-v="forum">ფორუმი</a><div class="sub" id="sub-forum"></div><a href="#church" data-v="church">საეკლესიო</a><div class="sub" id="sub-church"></div></nav><button class="adm" id="adm">⚙ საადმინო</button><div class="ownver">ვერსია v80</div></aside>
+<nav><a href="#home" data-v="home">მთავარი</a><a href="#music" data-v="music">მუსიკა</a><div class="sub" id="sub-music"></div><a href="#poetry" data-v="poetry">პოეზია</a><div class="sub" id="sub-poetry"></div><a href="#movies" data-v="movies">ფილმები</a><a href="#games" data-v="games">თამაშები</a><a href="#forum" data-v="forum">ფორუმი</a><div class="sub" id="sub-forum"></div><a href="#church" data-v="church">საეკლესიო</a><div class="sub" id="sub-church"></div></nav><button class="adm" id="adm">⚙ საადმინო</button><div class="ownver">ვერსია v81</div></aside>
 <main>
 <div class="gtop"><input id="gs" type="search" placeholder="ძებნა..." aria-label="ძებნა"><button class="sfxb" id="adm2" aria-label="პანელი" title="პანელი">⚙</button>
 <button id="sfxb" class="sfxb" aria-label="ხმოვანი ეფექტები">🔔</button><div class="pr"><button id="pbtn" aria-expanded="false"><span class="av" id="pav">ს</span><span class="nm"><span id="pnm">სტუმარი</span><small><span id="rk">ახალბედა</span>, <span id="pt">0</span> ქულა</small></span></button>
@@ -631,7 +631,7 @@ html:not(.ow) #adm,html:not(.ow) #adm2{display:none!important}
 <section class="view" id="movies"><div id="mv"></div><h2 style="display:none">ფილმები</h2><div class="grid"><div class="card"><div class="thumb">🎞️</div><b>პირველი ფილმი</b></div><div class="card"><div class="thumb">🖼️</div><b>ფოტოები</b></div></div></section>
 
 <section class="view" id="games">
-<div id="ghub"><div class="ghd"><h2>თამაშები</h2><p>აირჩიე თამაში და დაიწყე</p></div><div class="gcards" id="gc"></div><div class="gonl" id="gonl"></div><p class="gnote">🎮 აირჩიე თამაში და ითამაშე კომპიუტერთან. სხვა ადამიანებთან ონლაინ თამაში რეგისტრაციის შემდეგ დაემატება. <small style="opacity:.5">· ვერსია v80 (17.12)</small></p></div>
+<div id="ghub"><div class="ghd"><h2>თამაშები</h2><p>აირჩიე თამაში და დაიწყე</p></div><div class="gcards" id="gc"></div><div class="gonl" id="gonl"></div><p class="gnote">🎮 აირჩიე თამაში და ითამაშე კომპიუტერთან. სხვა ადამიანებთან ონლაინ თამაში რეგისტრაციის შემდეგ დაემატება. <small style="opacity:.5">· ვერსია v81 (17.12)</small></p></div>
 <div id="gjk" hidden></div>
 <div class="jdec k l" aria-hidden="true"><i>♠</i><i>♥</i><i>♦</i><i>♣</i><i>♠</i><i>♥</i></div><div class="jdec k r" aria-hidden="true"><i>♦</i><i>♣</i><i>♠</i><i>♥</i><i>♦</i><i>♣</i></div>
 <div class="jdec d l" aria-hidden="true"><i>&#x1F06F;</i><i>&#x1F07B;</i><i>&#x1F085;</i><i>&#x1F08B;</i><i>&#x1F090;</i><i>&#x1F074;</i></div><div class="jdec d r" aria-hidden="true"><i>&#x1F093;</i><i>&#x1F08A;</i><i>&#x1F07F;</i><i>&#x1F072;</i><i>&#x1F068;</i><i>&#x1F089;</i></div>
@@ -955,7 +955,7 @@ $("dchips").onclick=e=>{const b=e.target.closest("[data-dh]");if(!b)return;gs("t
 $("dback").onclick=()=>{clearTimeout(dTm);$("gdom").hidden=true;$("ghub").hidden=false;scrollTo(0,0)};
 /*BIL*/
 /* billiards */
-let BR=15,PS=1,BM="8";const BW=1100,BH=600,BPW=1000,BPH=500,BDT=1/360,BVMAX=3200,BDEC=165,BREST=.985,BWALL=.86,BTM=40;
+let BR=15,PS=1,BM="8";const BW=1100,BH=600,BPW=1000,BPH=500,BDT=1/360,BVMAX=2700,BDEC=165,BREST=.985,BWALL=.86,BTM=40;
 let BPK=[[0,0,34],[1000,0,34],[0,500,34],[1000,500,34],[500,-6,28],[500,506,28]];
 const BSN=[[200,332,"#f2c20f"],[200,168,"#12883a"],[200,250,"#7a4a1d"],[500,250,"#1b4fe0"],[750,250,"#ff7ab8"],[911,250,"#17171c"]],BSNm=["ყვითელს","მწვანეს","ყავისფერს","ლურჯს","ვარდისფერს","შავს"],bSv=id=>id<=15?1:id-14;
 function bMode(m){BM=m;if(m==="snk"){BR=10.5;PS=24/34;BPK=[[0,0,24],[1000,0,24],[0,500,24],[1000,500,24],[500,-4,20],[500,504,20]]}else if(m==="pyr"){BR=16.5;PS=29/34;BPK=[[0,0,29],[1000,0,29],[0,500,29],[1000,500,29],[500,-5,25],[500,505,25]]}else{BR=15;PS=1;BPK=[[0,0,34],[1000,0,34],[0,500,34],[1000,500,34],[500,-6,28],[500,506,28]]}}
@@ -999,7 +999,7 @@ function bShuf(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()
 function bRack9(){const o=bShuf([2,3,4,5,6,7,8]),rows=[[1],[o[0],o[1]],[o[2],9,o[3]],[o[4],o[5]],[o[6]]],bs=[{id:0,x:250,y:250,vx:0,vy:0,on:true}],dx=Math.sqrt(3)*BR*1.002,dy=2*BR+.2;
  rows.forEach((r,i)=>r.forEach((id,c)=>bs.push({id,x:700+i*dx,y:250+(c-(r.length-1)/2)*dy,vx:0,vy:0,on:true})));for(const b of bs)b.M=bRM();bs.sort((a,b)=>a.id-b.id);return bs}
 function bRackP(){const ids=bShuf([1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]),bs=[{id:0,x:250,y:250,vx:0,vy:0,on:true}],dx=Math.sqrt(3)*BR*1.002,dy=2*BR+.2;let k=0;
- for(let r=0;r<5;r++)for(let c=0;c<=r;c++)bs.push({id:ids[k++],x:700+r*dx,y:250+(c-r/2)*dy,vx:0,vy:0,on:true});for(const b of bs)b.M=bRM();bs.sort((a,b)=>a.id-b.id);return bs}
+ for(let r=0;r<5;r++)for(let c=0;c<=r;c++)bs.push({id:ids[k++],x:700+r*dx,y:250+(c-r/2)*dy,vx:0,vy:0,on:true,pl:"#ffffff"});bs[0].pl="#f4e7a6";for(const b of bs)b.M=bRM();bs.sort((a,b)=>a.id-b.id);return bs}
 const bLow=S=>{let m=99;for(const b of S.balls)if(b.on&&b.id>0&&b.id<m)m=b.id;return m};
 function bJudge9(I){const pk=I.pk,low=I.low;let foul=false,why="";
  if(pk.includes(0)){foul=true;why="თეთრი ბურთი ჯიბეში ჩავარდა"}else if(I.first===null){foul=true;why="არცერთ ბურთს არ შეეხო"}else if(I.first!==low){foul=true;why="პირველად ყველაზე მცირე ნომერს ("+low+") უნდა შეხებოდი"}
@@ -1054,7 +1054,7 @@ function bAiPick(S,me,g,df,brk){const c=S.balls[0],left=bLeft(S),cl=g&&left[g]==
  if(brk){return{ang:Math.atan2(250-c.y,700-c.x),pow:.95,sc:0}}
  const cand=[];for(const t of tg){const d0=Math.hypot(t.x-c.x,t.y-c.y);cand.push({ang:Math.atan2(t.y-c.y,t.x-c.x),pow:.25,q:d0+400});
   for(const p of BPK){const px=p[0]+(p[0]===0?6:p[0]===1000?-6:0),py=p[1]+(p[1]<=0?6:p[1]>=500?-6:0),dx=px-t.x,dy=py-t.y,dd=Math.hypot(dx,dy),ux=dx/dd,uy=dy/dd,gx=t.x-ux*2*BR,gy=t.y-uy*2*BR,vx=gx-c.x,vy=gy-c.y,dv=Math.hypot(vx,vy);
-   const cs=((t.x-c.x)*ux+(t.y-c.y)*uy)/d0;if(cs<.08||dv<1)continue;cand.push({ang:Math.atan2(vy,vx),pow:Math.max(.2,Math.min(.9,.14+(dv+dd)/2600)),q:dv+dd-cs*300})}}
+   const cs=((t.x-c.x)*ux+(t.y-c.y)*uy)/d0;if(cs<.08||dv<1)continue;cand.push({ang:Math.atan2(vy,vx),pow:Math.max(.2,Math.min(.97,.17+(dv+dd)/2200)),q:dv+dd-cs*300})}}
  cand.sort((a,b)=>a.q-b.q);let best=null;const lim=BDF[df][2];
  for(const k of cand.slice(0,lim)){const r=bSim(S,k.ang,k.pow),J=bJudge({me,g,left,pk:r.pk,first:r.first,brk:false,low:BM==="9"?bLow(S):0});
   let sc=J.mine*120-J.opp*80+(J.keep?30:0)-(J.foul?400:0)+(J.win?5000:0)-(J.lose?5000:0)+Math.random()*8;
@@ -1313,7 +1313,7 @@ function bLobby(){$("gbil").classList.remove("ing");clearInterval(bTi);cancelAni
  $("blchips").innerHTML=`${jAv(" sm")}<span>🪙 ${JK.coins}</span><span>🏅 ${JR[jRank()][0]}</span>`;
  if(bSh){bShopRender(L);return}
  L.innerHTML=`<div class="dlobx"><div class="jlt" style="margin:0 0 14px">${[["fun","🟡 გასართობი"],["rate","🔴 რეიტინგული"]].map(x=>`<button type="button" data-blt="${x[0]}" class="${lt===x[0]?"on":""}">${x[1]}</button>`).join("")}</div>
- <h3>🎱 აირჩიე თამაში</h3><div class="blgames">${[["8 Ball","8","8",1],["Snooker","🔴","snk",1],["Pool 9","9","9",1],["Piramida","▲","pyr",1]].map(g=>`<button type="button" class="blg${(JK.bgm||"8")===g[2]&&g[3]?" sel":""}${g[3]?"":" soon"}" ${g[3]?`data-bgm="${g[2]}"`:"disabled"}><i>${g[1]}</i><b>${g[0]}</b><small>${g[3]?"":"მალე"}</small></button>`).join("")}</div>
+ <h3>🎱 აირჩიე თამაში</h3><div class="blgames">${[["8 Ball","8","8",1],["Snooker","🔴","snk",1],["Pool","🔵","9",1],["Piramida","▲","pyr",1]].map(g=>`<button type="button" class="blg${(JK.bgm||"8")===g[2]&&g[3]?" sel":""}${g[3]?"":" soon"}" ${g[3]?`data-bgm="${g[2]}"`:"disabled"}><i>${g[1]}</i><b>${g[0]}</b><small>${g[3]?"":"მალე"}</small></button>`).join("")}</div>
  <div class="jlt" style="margin:14px 0 0"><button type="button" class="on" data-sh="open">🛒 მაღაზია — კი · მაგიდა · ჩარჩო</button></div>
  <h3 style="margin-top:18px">🤖 კომპიუტერის დონე</h3><div class="jlt" style="margin:8px 0 0">${BDF.map((d,i)=>`<button type="button" data-bdf="${i}" class="${df===i?"on":""}">${d[0]}</button>`).join("")}</div>
  <div class="jlt" style="margin-top:20px"><button class="jplay on" id="blgo" type="button">▶ თამაშის დაწყება კომპიუტერთან</button></div>
@@ -1614,7 +1614,7 @@ try{if(window.top!==window){let _l=-1;const _f=()=>{const v=$("ghub").hidden?1:0
 if(window.top===window){const a=document.createElement("a");a.href="beqa.html#home";a.textContent="🏠 მთავარ გვერდზე";a.style.cssText="position:fixed;top:10px;left:10px;z-index:99;background:#1a0836;color:#fff;border:2px solid #b13cff;border-radius:20px;padding:8px 16px;font-weight:700;text-decoration:none;box-shadow:0 0 14px #b13cff88";document.body.appendChild(a);document.querySelector("main").style.paddingTop="56px"}
 /* games2.html: opens billiards directly; back goes to games.html */
 (function(){$("ghub").hidden=true;$("gbil").hidden=false;bLobby();const back=()=>{location.href="games.html?t="+Date.now()+"#games"};$("blback").onclick=$("blback2").onclick=back;
-document.body.insertAdjacentHTML("beforeend",'<p style="position:fixed;right:10px;bottom:4px;z-index:60;pointer-events:none;opacity:.75;font-size:12px;margin:0;padding:2px 8px;border-radius:8px;background:rgba(0,0,0,.55);color:#cfe">ბილიარდი · ვერსია '+"v80"+' (17.12)</p>');try{if(window.top!==window)parent.postMessage({gfs:1},"*")}catch(e){}})();
+document.body.insertAdjacentHTML("beforeend",'<p style="position:fixed;right:10px;bottom:4px;z-index:60;pointer-events:none;opacity:.75;font-size:12px;margin:0;padding:2px 8px;border-radius:8px;background:rgba(0,0,0,.55);color:#cfe">ბილიარდი · ვერსია '+"v81"+' (17.12)</p>');try{if(window.top!==window)parent.postMessage({gfs:1},"*")}catch(e){}})();
 </script>
 </body>
 </html>
