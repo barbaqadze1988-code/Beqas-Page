@@ -566,7 +566,7 @@ html:not(.ow) #adm,html:not(.ow) #adm2{display:none!important}
 </head>
 <body data-v="games" class="gonly g2"><script>try{history.replaceState(null,"",location.pathname+location.search+"#games")}catch(e){}</script>
 <aside><div class="logo">ჩემი სივრცე</div>
-<nav><a href="#home" data-v="home">მთავარი</a><a href="#music" data-v="music">მუსიკა</a><div class="sub" id="sub-music"></div><a href="#poetry" data-v="poetry">პოეზია</a><div class="sub" id="sub-poetry"></div><a href="#movies" data-v="movies">ფილმები</a><a href="#games" data-v="games">თამაშები</a><a href="#forum" data-v="forum">ფორუმი</a><div class="sub" id="sub-forum"></div><a href="#church" data-v="church">საეკლესიო</a><div class="sub" id="sub-church"></div></nav><button class="adm" id="adm">⚙ საადმინო</button><div class="ownver">ვერსია v47</div></aside>
+<nav><a href="#home" data-v="home">მთავარი</a><a href="#music" data-v="music">მუსიკა</a><div class="sub" id="sub-music"></div><a href="#poetry" data-v="poetry">პოეზია</a><div class="sub" id="sub-poetry"></div><a href="#movies" data-v="movies">ფილმები</a><a href="#games" data-v="games">თამაშები</a><a href="#forum" data-v="forum">ფორუმი</a><div class="sub" id="sub-forum"></div><a href="#church" data-v="church">საეკლესიო</a><div class="sub" id="sub-church"></div></nav><button class="adm" id="adm">⚙ საადმინო</button><div class="ownver">ვერსია v51</div></aside>
 <main>
 <div class="gtop"><input id="gs" type="search" placeholder="ძებნა..." aria-label="ძებნა"><button class="sfxb" id="adm2" aria-label="პანელი" title="პანელი">⚙</button>
 <button id="sfxb" class="sfxb" aria-label="ხმოვანი ეფექტები">🔔</button><div class="pr"><button id="pbtn" aria-expanded="false"><span class="av" id="pav">ს</span><span class="nm"><span id="pnm">სტუმარი</span><small><span id="rk">ახალბედა</span>, <span id="pt">0</span> ქულა</small></span></button>
@@ -622,7 +622,7 @@ html:not(.ow) #adm,html:not(.ow) #adm2{display:none!important}
 <section class="view" id="movies"><div id="mv"></div><h2 style="display:none">ფილმები</h2><div class="grid"><div class="card"><div class="thumb">🎞️</div><b>პირველი ფილმი</b></div><div class="card"><div class="thumb">🖼️</div><b>ფოტოები</b></div></div></section>
 
 <section class="view" id="games">
-<div id="ghub"><div class="ghd"><h2>თამაშები</h2><p>აირჩიე თამაში და დაიწყე</p></div><div class="gcards" id="gc"></div><div class="gonl" id="gonl"></div><p class="gnote">🎮 აირჩიე თამაში და ითამაშე კომპიუტერთან. სხვა ადამიანებთან ონლაინ თამაში რეგისტრაციის შემდეგ დაემატება. <small style="opacity:.5">· ვერსია v47 (17.12)</small></p></div>
+<div id="ghub"><div class="ghd"><h2>თამაშები</h2><p>აირჩიე თამაში და დაიწყე</p></div><div class="gcards" id="gc"></div><div class="gonl" id="gonl"></div><p class="gnote">🎮 აირჩიე თამაში და ითამაშე კომპიუტერთან. სხვა ადამიანებთან ონლაინ თამაში რეგისტრაციის შემდეგ დაემატება. <small style="opacity:.5">· ვერსია v51 (17.12)</small></p></div>
 <div id="gjk" hidden></div>
 <div class="jdec k l" aria-hidden="true"><i>♠</i><i>♥</i><i>♦</i><i>♣</i><i>♠</i><i>♥</i></div><div class="jdec k r" aria-hidden="true"><i>♦</i><i>♣</i><i>♠</i><i>♥</i><i>♦</i><i>♣</i></div>
 <div class="jdec d l" aria-hidden="true"><i>&#x1F06F;</i><i>&#x1F07B;</i><i>&#x1F085;</i><i>&#x1F08B;</i><i>&#x1F090;</i><i>&#x1F074;</i></div><div class="jdec d r" aria-hidden="true"><i>&#x1F093;</i><i>&#x1F08A;</i><i>&#x1F07F;</i><i>&#x1F072;</i><i>&#x1F068;</i><i>&#x1F089;</i></div>
@@ -955,9 +955,9 @@ const BDF=[["მარტივი",4.5,8],["საშუალო",1.6,16],["�
 const bG=id=>id===8?"8":id<8?"s":"t";
 let B=null,bRaf=0,bLast=0,bTi=0,bAiT=0,bSnd={};
 function bSnT(k,v){if(!sfxOn)return;const n=performance.now();if(bSnd[k]&&n-bSnd[k]<30)return;bSnd[k]=n;try{sac=sac||new(window.AudioContext||window.webkitAudioContext)();if(sac.state==="suspended")sac.resume();const t=sac.currentTime,v2=Math.min(1,v);
- const nz=(d,vol,fq)=>{const n=Math.floor(sac.sampleRate*d),b=sac.createBuffer(1,n,sac.sampleRate),a=b.getChannelData(0);for(let i=0;i<n;i++)a[i]=(Math.random()*2-1)*(1-i/n);const s=sac.createBufferSource(),f=sac.createBiquadFilter(),g=sac.createGain();f.type="bandpass";f.frequency.value=fq;f.Q.value=1.2;g.gain.value=vol;s.buffer=b;s.connect(f);f.connect(g);g.connect(sac.destination);s.start(t)};
+ const nz=(d,vol,fq,o)=>{const n=Math.floor(sac.sampleRate*d),b=sac.createBuffer(1,n,sac.sampleRate),a=b.getChannelData(0);for(let i=0;i<n;i++)a[i]=(Math.random()*2-1)*Math.pow(1-i/n,2);const s=sac.createBufferSource(),f=sac.createBiquadFilter(),g=sac.createGain();f.type="bandpass";f.frequency.value=fq;f.Q.value=1.2;g.gain.value=vol;s.buffer=b;s.connect(f);f.connect(g);g.connect(sac.destination);s.start(t+(o||0))};
  const tn=(f,d,vol,f2)=>{const o=sac.createOscillator(),g=sac.createGain();o.type="sine";o.frequency.setValueAtTime(f,t);if(f2)o.frequency.exponentialRampToValueAtTime(f2,t+d);g.gain.setValueAtTime(vol,t);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g);g.connect(sac.destination);o.start(t);o.stop(t+d+.02)};
- if(k==="hit"){nz(.012,.95*v2+.2,5600);nz(.03,.55*v2+.05,2800);nz(.05,.25*v2,1500);tn(2300+v2*450,.06,.17*v2+.05);tn(3650+v2*300,.035,.08*v2);tn(310,.06,.12*v2+.02,200)}else if(k==="rail"){nz(.07,.35*v2+.06,420);tn(150,.1,.16*v2+.03,80);tn(300,.05,.06*v2)}else if(k==="pk"){tn(260,.3,.2,60);nz(.18,.3,700);nz(.1,.2,2000)}else if(k==="cue"){nz(.015,.95,4600);nz(.05,.5,2000);tn(2100,.04,.14);tn(190,.1,.32*v2+.1,80)}}catch(e){}}
+ if(k==="hit"){nz(.018,.75*v2+.15,1500);nz(.012,.4*v2+.05,2500);tn(900,.022,.13*v2+.03);tn(1700,.016,.07*v2)}else if(k==="rail"){nz(.045,.5*v2+.12,260);tn(115,.07,.22*v2+.06,70);tn(420,.03,.06*v2)}else if(k==="pk"){tn(260,.3,.2,60);nz(.18,.3,700);nz(.1,.2,2000)}else if(k==="cue"){tn(135,.06,.6);tn(296,.04,.32);tn(1000,.032,.22);tn(1458,.026,.18);nz(.03,.45,900);nz(.01,.5,2200)}}catch(e){}}
 function bRM(){let q=[Math.random()*2-1,Math.random()*2-1,Math.random()*2-1,Math.random()*2-1],l=Math.hypot(...q)||1;q=q.map(v=>v/l);const[w,x,y,z]=q;return[1-2*(y*y+z*z),2*(x*y-z*w),2*(x*z+y*w),2*(x*y+z*w),1-2*(x*x+z*z),2*(y*z-x*w),2*(x*z-y*w),2*(y*z+x*w),1-2*(x*x+y*y)]}
 function bRot(b,dx,dy){const d=Math.hypot(dx,dy);if(!d||!b.M)return;const t=d/BR,ax=-dy/d,ay=dx/d,c=Math.cos(t),s=Math.sin(t),C=1-c,R=[c+ax*ax*C,ax*ay*C,ay*s,ax*ay*C,c+ay*ay*C,-ax*s,-ay*s,ax*s,c],M=b.M,o=new Array(9);for(let i=0;i<3;i++)for(let j=0;j<3;j++)o[i*3+j]=R[i*3]*M[j]+R[i*3+1]*M[3+j]+R[i*3+2]*M[6+j];b.M=o;b.spr=null}
 function bRack(){const ids=[1,2,3,4,5,6,7,9,10,11,12,13,14,15];for(let i=ids.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[ids[i],ids[j]]=[ids[j],ids[i]]}
@@ -1086,7 +1086,7 @@ function bDraw(){const cv=$("blcv");if(!cv||!B)return;const ctx=cv.getContext("2
   if(mine||B.phase==="strike"||B.turn==="c"){ctx.strokeStyle="rgba(255,255,255,.8)";ctx.lineWidth=1.6;ctx.beginPath();ctx.moveTo(c.x,c.y);ctx.lineTo(ex,ey);ctx.stroke();
    ctx.strokeStyle="rgba(255,255,255,.9)";ctx.beginPath();ctx.arc(ex,ey,BR,0,7);ctx.stroke();
    if(r.hit){const nx=r.hit.x-ex,ny=r.hit.y-ey,nl=Math.hypot(nx,ny)||1;ctx.strokeStyle="rgba(255,255,255,.6)";ctx.beginPath();ctx.moveTo(r.hit.x,r.hit.y);ctx.lineTo(r.hit.x+nx/nl*140,r.hit.y+ny/nl*140);ctx.stroke()}}
-  const pw=B.phase==="strike"?B.pow:(B.drag?B.drag.pw:0),pull=B.phase==="strike"?(1-B.st.t/.14)*(14+pw*120):14+pw*120,bx=c.x-Math.cos(a)*(BR+pull),by=c.y-Math.sin(a)*(BR+pull);
+  const pw=B.phase==="strike"?B.pow:(B.drag?B.drag.pw:0),pull=B.phase==="strike"?(1-B.st.t/.14)*(12+pw*38):12+pw*38,bx=c.x-Math.cos(a)*(BR+pull),by=c.y-Math.sin(a)*(BR+pull);
   ctx.save();ctx.translate(bx,by);ctx.rotate(a);bCue(ctx,BCUE[JK.bcue||0],900);ctx.restore()}
  if(mine&&!B.over&&(B.phase==="aim"||B.phase==="strike")){const v=B.phase==="strike"?B.pow:(B.drag?B.drag.pw:0),bh=360,by0=BPH/2-bh/2;ctx.save();ctx.translate(-34,0);ctx.fillStyle="rgba(0,0,0,.55)";ctx.beginPath();ctx.roundRect(-9,by0-4,18,bh+8,9);ctx.fill();const gg=ctx.createLinearGradient(0,by0+bh,0,by0);gg.addColorStop(0,"#22e07a");gg.addColorStop(.55,"#ffd23a");gg.addColorStop(1,"#ff3b3b");ctx.fillStyle=gg;ctx.beginPath();ctx.roundRect(-6,by0+bh-bh*v,12,Math.max(2,bh*v),6);ctx.fill();ctx.strokeStyle="rgba(255,255,255,.35)";ctx.lineWidth=1;ctx.beginPath();ctx.roundRect(-9,by0-4,18,bh+8,9);ctx.stroke();ctx.restore()}
 }
@@ -1109,7 +1109,7 @@ function bLobby(){$("gbil").classList.remove("ing");clearInterval(bTi);cancelAni
 $("bllob").onclick=e=>{const t=e.target.closest("[data-blt]");if(t){JK.lt=t.dataset.blt;jSave();gs("tick");bLobby();return}const k=e.target.closest("[data-bcue]");if(k){JK.bcue=+k.dataset.bcue;jSave();gs("tick");bLobby();return}const rr=e.target.closest("[data-brl]");if(rr){JK.brl=+rr.dataset.brl;jSave();gs("tick");bLobby();return}const cc=e.target.closest("[data-bcl]");if(cc){JK.bcl=+cc.dataset.bcl;jSave();gs("tick");bLobby();return}const d=e.target.closest("[data-bdf]");if(d){JK.bdf=+d.dataset.bdf;jSave();gs("tick");bLobby();return}if(e.target.closest("#blgo")){gs("tick");$("bllob").hidden=true;$("blgm").hidden=false;bNew()}};
 $("blback").onclick=$("blback2").onclick=()=>{$("gbil").classList.remove("ing");clearInterval(bTi);cancelAnimationFrame(bRaf);bRaf=0;clearTimeout(bAiT);B=null;$("gbil").hidden=true;$("ghub").hidden=false;scrollTo(0,0)};
 $("blnew").onclick=()=>{gs("tick");bNew()};
-{const cv=$("blcv"),pt=e=>{const r=cv.getBoundingClientRect();return{x:(e.clientX-r.left)/r.width*BW-50,y:(e.clientY-r.top)/r.height*BH-50}},BPL=200,
+{const cv=$("blcv"),pt=e=>{const r=cv.getBoundingClientRect();return{x:(e.clientX-r.left)/r.width*BW-50,y:(e.clientY-r.top)/r.height*BH-50}},BPL=42,
  aimAt=p=>{const c=B.balls[0];if(Math.hypot(p.x-c.x,p.y-c.y)>16)B.ang=Math.atan2(p.y-c.y,p.x-c.x)},
  mv=e=>{if(!B||B.over||B.turn!=="p")return;const p=pt(e),D=B.drag;
   if(B.phase==="aim"){if(D){if(D.touch){const dx=p.x-D.p0.x,dy=p.y-D.p0.y,l=Math.hypot(dx,dy);if(l>10){D.moved=true;B.ang=Math.atan2(-dy,-dx);D.pw=Math.max(0,Math.min(1,(l-10)/BPL))}}else{const b=-((p.x-D.p0.x)*Math.cos(D.a0)+(p.y-D.p0.y)*Math.sin(D.a0));D.pw=Math.max(0,Math.min(1,b/BPL))}}else if(e.pointerType!=="touch")aimAt(p)}
@@ -1402,7 +1402,7 @@ try{if(window.top!==window){let _l=-1;const _f=()=>{const v=$("ghub").hidden?1:0
 if(window.top===window){const a=document.createElement("a");a.href="beqa.html#home";a.textContent="🏠 მთავარ გვერდზე";a.style.cssText="position:fixed;top:10px;left:10px;z-index:99;background:#1a0836;color:#fff;border:2px solid #b13cff;border-radius:20px;padding:8px 16px;font-weight:700;text-decoration:none;box-shadow:0 0 14px #b13cff88";document.body.appendChild(a);document.querySelector("main").style.paddingTop="56px"}
 /* games2.html: opens billiards directly; back goes to games.html */
 (function(){$("ghub").hidden=true;$("gbil").hidden=false;bLobby();const back=()=>{location.href="games.html?t="+Date.now()+"#games"};$("blback").onclick=$("blback2").onclick=back;
-document.body.insertAdjacentHTML("beforeend",'<p style="text-align:center;opacity:.5;font-size:12px;margin:8px 0">ბილიარდი · ვერსია '+"v47"+' (17.12)</p>');try{if(window.top!==window)parent.postMessage({gfs:1},"*")}catch(e){}})();
+document.body.insertAdjacentHTML("beforeend",'<p style="text-align:center;opacity:.5;font-size:12px;margin:8px 0">ბილიარდი · ვერსია '+"v51"+' (17.12)</p>');try{if(window.top!==window)parent.postMessage({gfs:1},"*")}catch(e){}})();
 </script>
 </body>
 </html>
