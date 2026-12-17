@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="ka">
 <head>
 <meta charset="utf-8">
@@ -766,7 +766,7 @@ renderAll();rmv();
 
 /* games live in games.html (iframe) */
 const gs=()=>{};
-function lg(){if(location.hash==="#games"){const f=$("gfr");if(f&&!f.getAttribute("src"))f.src="games.html";setTimeout(()=>{try{f.scrollIntoView({block:"start"})}catch(e){}},80)}}
+function lg(){if(location.hash==="#games"){const f=$("gfr");if(f&&!f.getAttribute("src"))f.src="games.html?t="+Date.now();setTimeout(()=>{try{f.scrollIntoView({block:"start"})}catch(e){}},80)}}
 addEventListener("hashchange",lg);lg();
 addEventListener("storage",e=>{if(e.key==="sp"){try{pts=+(JSON.parse(e.newValue||"{}").pts)||0;updProf()}catch(x){}}});
 </script>
