@@ -597,7 +597,7 @@ nav a.on{background:color-mix(in srgb,var(--c,#b13cff) 32%,#08050f);border-color
 <section class="view" id="movies"><div id="mv"></div><h2 style="display:none">ფილმები</h2><div class="grid"><div class="card"><div class="thumb">🎞️</div><b>პირველი ფილმი</b></div><div class="card"><div class="thumb">🖼️</div><b>ფოტოები</b></div></div></section>
 
 <section class="view" id="games">
-<div id="ghub"><div class="ghd"><h2>თამაშები</h2><p>აირჩიე თამაში და დაიწყე</p></div><div class="gcards" id="gc"></div><div class="gonl" id="gonl"></div><p class="gnote">🎮 აირჩიე თამაში და ითამაშე კომპიუტერთან. სხვა ადამიანებთან ონლაინ თამაში რეგისტრაციის შემდეგ დაემატება. <small style="opacity:.5">· ვერსია v29 (17.12)</small></p></div>
+<div id="ghub"><div class="ghd"><h2>თამაშები</h2><p>აირჩიე თამაში და დაიწყე</p></div><div class="gcards" id="gc"></div><div class="gonl" id="gonl"></div><p class="gnote">🎮 აირჩიე თამაში და ითამაშე კომპიუტერთან. სხვა ადამიანებთან ონლაინ თამაში რეგისტრაციის შემდეგ დაემატება. <small style="opacity:.5">· ვერსია v30 (17.12)</small></p></div>
 <div id="gjk" hidden></div>
 <div id="gdom" hidden>
  <div class="dbar"><button class="dbtn" id="dback" type="button">← თამაშები</button><b class="dttl">🁣 დომინო</b><span class="dchips" id="dchips"></span></div>
@@ -935,8 +935,9 @@ const JI=[
 ["gift","g1","ვარდი",50,0,"🌹"],["gift","g2","შოკოლადი",80,0,"🍫"],["gift","g3","თაიგული",120,0,"💐"],["gift","g4","საჩუქარი",200,1,"🎁"],["gift","g5","თასი",500,3,"🏆"]];
 const JAVL=[[0,0],[1,0],[2,1],[3,1],[4,2],[5,2],[6,3],[7,3],[8,4],[9,4],[10,5],[11,5]];
 const JCAT=[["av","🎭 ავატარი"],["back","🂠 კარტის ზურგი"],["table","🟩 მაგიდა"],["tile","🁢 დომინოს ქვები"],["hat","🎩 ქუდები"],["face","🕶️ სათვალეები"],["body","🧣 აქსესუარები"],["emo","😀 სმაილიკები"],["gift","🎁 საჩუქრები"]];
-let JK={coins:500,rat:0,own:{b0:1,t0:1,o0:1,e0:1},gifts:{},eq:{back:"b0",table:"t0",outfit:"o0",tile:"k0",hat:"h0",face:"f0",body:"y0"},bonus:"",mode:"std"};
+let JK={coins:500,rat:0,own:{b0:1,t0:1,o0:1,e0:1},gifts:{},eq:{back:"b0",table:"t0",outfit:"o0",tile:"k0",hat:"h0",face:"f0",body:"y0"},bonus:"",mode:"std",dbl:1};
 try{const x=JSON.parse(localStorage.getItem("jk")||"null");if(x&&x.own){JK=Object.assign(JK,x);JK.eq=Object.assign({back:"b0",table:"t0",outfit:"o0",tile:"k0",hat:"h0",face:"f0",body:"y0"},x.eq||{});JK.own.k0=JK.own.h0=JK.own.f0=JK.own.y0=1;JK.gifts=x.gifts||{}}}catch(e){}
+if(JK.dv!==2){JK.dbl=1;JK.dv=2}
 let jt="play",jc="back";const JTM=30,jMs=ms=>window.__fast?ms/25:ms;
 const jSave=()=>{try{localStorage.setItem("jk",JSON.stringify(JK))}catch(e){}};
 const jRank=()=>{let r=0;JR.forEach((k,i)=>{if(JK.rat>=k[1])r=i});return r};
