@@ -537,6 +537,7 @@ nav a.on{background:color-mix(in srgb,var(--c,#b13cff) 32%,#08050f);border-color
 .bp h3{order:-2;color:var(--a);text-shadow:0 0 10px var(--a)}.bp p{order:-1;color:#cfc6ee}.bp i{order:1;background:var(--a);color:#000;font-weight:700;text-shadow:none;margin-top:0}
 .bp:hover,.bp:focus-visible{box-shadow:0 0 36px var(--a),inset 0 0 34px color-mix(in srgb,var(--a) 38%,transparent)}
 #home .gonl{margin-top:24px}
+#adm,#adm2{display:none!important}
 </style>
 </head>
 <body data-v="home">
@@ -763,7 +764,7 @@ $("pgi").onkeydown=e=>{if(e.key==="Enter")$("pgo").click()};
 $("pgc").onclick=()=>{$("mdl").hidden=true};
 $("pins").onclick=()=>{const v=$("pin").value;if(v.length<4){$("own").textContent="PIN მინიმუმ 4 სიმბოლო უნდა იყოს.";return}try{localStorage.setItem("pin",hs(v))}catch(e){}$("pin").value="";$("own").textContent="✔ PIN დაყენდა."};
 $("pout").onclick=()=>{OWN=false;fdel=fpe=fedit=null;$("mdl").hidden=true;rf()};
-$("adm").onclick=openP;$("adm2").onclick=openP;
+$("adm").onclick=openP;$("adm2").onclick=openP;const owOpen=()=>{if(location.hash==="#owner"){history.replaceState(null,"",location.pathname+location.search+"#home");openP()}};addEventListener("hashchange",owOpen);owOpen();
 $("pcl").onclick=()=>{$("mdl").hidden=true};
 $("psv").onclick=()=>{let lg=[];try{lg=JSON.parse(localStorage.getItem("ren")||"[]")}catch(e){}
  SEC.forEach(([s])=>{let a=draft[s].map(x=>({o:x.o,n:x.n.trim()})).filter(x=>x.n);if(!a.length)a=[{o:null,n:"ზოგადი"}];a.forEach(x=>{if(x.o&&x.o!==x.n){ren(s,x.o,x.n);lg.push([s,x.o,x.n])}});CATS[s]=a.map(x=>x.n);
