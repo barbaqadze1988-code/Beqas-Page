@@ -365,7 +365,8 @@ body[data-v=poetry] .ban h2::before{content:"";display:inline-block;width:.95em;
 .jdec{display:none;position:fixed;top:0;bottom:0;width:max(0px,calc((100vw - 1120px)/2 - 6px));pointer-events:none;z-index:1;overflow:hidden;flex-direction:column;justify-content:space-around;align-items:center}.jdec.l{left:0;border-right:2px solid transparent;border-image:linear-gradient(180deg,#18e6ff,#a24bff,#ff3bd4,#ffb02e) 1;box-shadow:inset -24px 0 40px -28px #a24bff;background:linear-gradient(90deg,#0a0420,#130633)}.jdec.r{right:0;border-left:2px solid transparent;border-image:linear-gradient(180deg,#ffb02e,#ff3bd4,#a24bff,#18e6ff) 1;box-shadow:inset 24px 0 40px -28px #18e6ff;background:linear-gradient(270deg,#0a0420,#130633)}
 .jdec i{font-style:normal;font-size:clamp(34px,4.2vw,64px);color:var(--c,#18e6ff);text-shadow:0 0 14px var(--c,#18e6ff),0 0 34px var(--c,#18e6ff);animation:jdp 3.6s ease-in-out infinite}.jdec i:nth-child(4n+1){--c:#18e6ff}.jdec i:nth-child(4n+2){--c:#ff3bd4;animation-delay:-.9s}.jdec i:nth-child(4n+3){--c:#ffd23a;animation-delay:-1.8s}.jdec i:nth-child(4n){--c:#22e07a;animation-delay:-2.7s}
 @keyframes jdp{0%,100%{opacity:.35;transform:translateY(0) scale(.92)}50%{opacity:1;transform:translateY(-10px) scale(1.06)}}
-body:has(#gjk:not([hidden])) .jdec{display:flex}@media(max-width:1200px){.jdec{display:none!important}}@media(prefers-reduced-motion:reduce){.jdec i{animation:none}}
+body:has(#gjk:not([hidden])) .jdec.k,body:has(#gdom:not([hidden])) .jdec.d,body:has(#gbil:not([hidden]):not(.ing)) .jdec.b{display:flex}
+.jdec.d i{font-size:clamp(44px,5vw,78px);line-height:1}.jdec.b i.bb{width:clamp(34px,3.6vw,54px);height:clamp(34px,3.6vw,54px);border-radius:50%;display:grid;place-items:center;font:800 clamp(13px,1.3vw,19px)/1 Arial,sans-serif;color:#111;text-shadow:none;background:radial-gradient(circle at 34% 30%,#fff 0 9%,transparent 10%),radial-gradient(circle at 50% 50%,#fff 0 36%,transparent 37%),radial-gradient(circle at 36% 32%,color-mix(in srgb,var(--c) 70%,#fff),var(--c) 55%,#000 130%);box-shadow:0 0 16px var(--c),0 0 34px var(--c),inset -4px -6px 10px #0006}@media(max-width:1200px){.jdec{display:none!important}}@media(prefers-reduced-motion:reduce){.jdec i{animation:none}}
 .gonly aside,.gonly .gtop,.gonly .tnav,.gonly footer,.gonly .fb,.gonly #deck,.gonly #mdl{display:none!important}.gonly{display:block!important}.gonly main{padding:12px 14px 24px;background:none!important}
 body.g2 #ghub,body.g2 #gdom,body.g2 #gjk{display:none!important}
 /* games */
@@ -565,7 +566,7 @@ html:not(.ow) #adm,html:not(.ow) #adm2{display:none!important}
 </head>
 <body data-v="games" class="gonly g2"><script>try{history.replaceState(null,"",location.pathname+location.search+"#games")}catch(e){}</script>
 <aside><div class="logo">ჩემი სივრცე</div>
-<nav><a href="#home" data-v="home">მთავარი</a><a href="#music" data-v="music">მუსიკა</a><div class="sub" id="sub-music"></div><a href="#poetry" data-v="poetry">პოეზია</a><div class="sub" id="sub-poetry"></div><a href="#movies" data-v="movies">ფილმები</a><a href="#games" data-v="games">თამაშები</a><a href="#forum" data-v="forum">ფორუმი</a><div class="sub" id="sub-forum"></div><a href="#church" data-v="church">საეკლესიო</a><div class="sub" id="sub-church"></div></nav><button class="adm" id="adm">⚙ საადმინო</button><div class="ownver">ვერსია v45</div></aside>
+<nav><a href="#home" data-v="home">მთავარი</a><a href="#music" data-v="music">მუსიკა</a><div class="sub" id="sub-music"></div><a href="#poetry" data-v="poetry">პოეზია</a><div class="sub" id="sub-poetry"></div><a href="#movies" data-v="movies">ფილმები</a><a href="#games" data-v="games">თამაშები</a><a href="#forum" data-v="forum">ფორუმი</a><div class="sub" id="sub-forum"></div><a href="#church" data-v="church">საეკლესიო</a><div class="sub" id="sub-church"></div></nav><button class="adm" id="adm">⚙ საადმინო</button><div class="ownver">ვერსია v47</div></aside>
 <main>
 <div class="gtop"><input id="gs" type="search" placeholder="ძებნა..." aria-label="ძებნა"><button class="sfxb" id="adm2" aria-label="პანელი" title="პანელი">⚙</button>
 <button id="sfxb" class="sfxb" aria-label="ხმოვანი ეფექტები">🔔</button><div class="pr"><button id="pbtn" aria-expanded="false"><span class="av" id="pav">ს</span><span class="nm"><span id="pnm">სტუმარი</span><small><span id="rk">ახალბედა</span>, <span id="pt">0</span> ქულა</small></span></button>
@@ -621,9 +622,11 @@ html:not(.ow) #adm,html:not(.ow) #adm2{display:none!important}
 <section class="view" id="movies"><div id="mv"></div><h2 style="display:none">ფილმები</h2><div class="grid"><div class="card"><div class="thumb">🎞️</div><b>პირველი ფილმი</b></div><div class="card"><div class="thumb">🖼️</div><b>ფოტოები</b></div></div></section>
 
 <section class="view" id="games">
-<div id="ghub"><div class="ghd"><h2>თამაშები</h2><p>აირჩიე თამაში და დაიწყე</p></div><div class="gcards" id="gc"></div><div class="gonl" id="gonl"></div><p class="gnote">🎮 აირჩიე თამაში და ითამაშე კომპიუტერთან. სხვა ადამიანებთან ონლაინ თამაში რეგისტრაციის შემდეგ დაემატება. <small style="opacity:.5">· ვერსია v45 (17.12)</small></p></div>
+<div id="ghub"><div class="ghd"><h2>თამაშები</h2><p>აირჩიე თამაში და დაიწყე</p></div><div class="gcards" id="gc"></div><div class="gonl" id="gonl"></div><p class="gnote">🎮 აირჩიე თამაში და ითამაშე კომპიუტერთან. სხვა ადამიანებთან ონლაინ თამაში რეგისტრაციის შემდეგ დაემატება. <small style="opacity:.5">· ვერსია v47 (17.12)</small></p></div>
 <div id="gjk" hidden></div>
-<div class="jdec l" aria-hidden="true"><i>♠</i><i>♥</i><i>♦</i><i>♣</i><i>♠</i><i>♥</i></div><div class="jdec r" aria-hidden="true"><i>♦</i><i>♣</i><i>♠</i><i>♥</i><i>♦</i><i>♣</i></div>
+<div class="jdec k l" aria-hidden="true"><i>♠</i><i>♥</i><i>♦</i><i>♣</i><i>♠</i><i>♥</i></div><div class="jdec k r" aria-hidden="true"><i>♦</i><i>♣</i><i>♠</i><i>♥</i><i>♦</i><i>♣</i></div>
+<div class="jdec d l" aria-hidden="true"><i>&#x1F06F;</i><i>&#x1F07B;</i><i>&#x1F085;</i><i>&#x1F08B;</i><i>&#x1F090;</i><i>&#x1F074;</i></div><div class="jdec d r" aria-hidden="true"><i>&#x1F093;</i><i>&#x1F08A;</i><i>&#x1F07F;</i><i>&#x1F072;</i><i>&#x1F068;</i><i>&#x1F089;</i></div>
+<div class="jdec b l" aria-hidden="true"><i class="bb" style="--c:#f0cf12">1</i><i class="bb" style="--c:#1b4fe0">2</i><i class="bb" style="--c:#d8232a">3</i><i class="bb" style="--c:#8d2cb8">4</i><i class="bb" style="--c:#c4600f">5</i><i class="bb" style="--c:#12883a">6</i></div><div class="jdec b r" aria-hidden="true"><i class="bb" style="--c:#a8262f">7</i><i class="bb" style="--c:#17171c">8</i><i class="bb" style="--c:#f0cf12">9</i><i class="bb" style="--c:#1b4fe0">10</i><i class="bb" style="--c:#d8232a">11</i><i class="bb" style="--c:#8d2cb8">12</i></div>
 <div id="gdom" hidden>
  <div class="dbar"><button class="dbtn" id="dback" type="button">← თამაშები</button><b class="dttl">🁣 დომინო</b><span class="dchips" id="dchips"></span></div>
  <div id="dlob" hidden></div>
@@ -943,7 +946,7 @@ $("dchips").onclick=e=>{const b=e.target.closest("[data-dh]");if(!b)return;gs("t
 $("dback").onclick=()=>{clearTimeout(dTm);$("gdom").hidden=true;$("ghub").hidden=false;scrollTo(0,0)};
 /*BIL*/
 /* billiards */
-const BW=1100,BH=600,BR=15,BPW=1000,BPH=500,BDT=1/360,BVMAX=2300,BDEC=250,BREST=.985,BWALL=.86,BTM=40;
+const BW=1100,BH=600,BR=15,BPW=1000,BPH=500,BDT=1/360,BVMAX=3200,BDEC=165,BREST=.985,BWALL=.86,BTM=40;
 const BPK=[[0,0,34],[1000,0,34],[0,500,34],[1000,500,34],[500,-6,28],[500,506,28]];
 const BCOL=["#f4f4ee","#efcb12","#1b4fe0","#d8232a","#8d2cb8","#c4600f","#12883a","#a8262f","#17171c"];
 const BCUE=[["ცეცხლი","#f6e2b0","#d2ae6a","#0d0d10","#ff6a1a","flame"],["კლასიკური","#f6e2b0","#d2ae6a","#4a2410","#d9a24a","rings"],["ნეონი","#e6f6ff","#9fd8ff","#0a1030","#18e6ff","stripes"],["ყინული","#ffffff","#cfe9ff","#1d4f7a","#bfe9ff","stripes"],["ოქრო","#fff1b8","#e2bf4a","#1a1405","#ffcf3a","rings"],["კარბონი","#dcdce4","#9a9aa8","#0b0b0e","#ff3fa4","weave"]],BCL=[["მწვანე","#2f9a6a","#17583f"],["ლურჯი","#2a6fd8","#0b2f6b"],["წითელი","#d83a4a","#6b0f1c"],["მეწამული","#8a4ae0","#3a1470"]];
@@ -954,7 +957,7 @@ let B=null,bRaf=0,bLast=0,bTi=0,bAiT=0,bSnd={};
 function bSnT(k,v){if(!sfxOn)return;const n=performance.now();if(bSnd[k]&&n-bSnd[k]<30)return;bSnd[k]=n;try{sac=sac||new(window.AudioContext||window.webkitAudioContext)();if(sac.state==="suspended")sac.resume();const t=sac.currentTime,v2=Math.min(1,v);
  const nz=(d,vol,fq)=>{const n=Math.floor(sac.sampleRate*d),b=sac.createBuffer(1,n,sac.sampleRate),a=b.getChannelData(0);for(let i=0;i<n;i++)a[i]=(Math.random()*2-1)*(1-i/n);const s=sac.createBufferSource(),f=sac.createBiquadFilter(),g=sac.createGain();f.type="bandpass";f.frequency.value=fq;f.Q.value=1.2;g.gain.value=vol;s.buffer=b;s.connect(f);f.connect(g);g.connect(sac.destination);s.start(t)};
  const tn=(f,d,vol,f2)=>{const o=sac.createOscillator(),g=sac.createGain();o.type="sine";o.frequency.setValueAtTime(f,t);if(f2)o.frequency.exponentialRampToValueAtTime(f2,t+d);g.gain.setValueAtTime(vol,t);g.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(g);g.connect(sac.destination);o.start(t);o.stop(t+d+.02)};
- if(k==="hit"){nz(.03,.7*v2+.14,3600);nz(.02,.45*v2,5200);nz(.06,.3*v2,1800);tn(1250+v2*500,.045,.1*v2+.03);tn(420,.07,.12*v2)}else if(k==="rail"){nz(.07,.35*v2+.06,420);tn(150,.1,.16*v2+.03,80);tn(300,.05,.06*v2)}else if(k==="pk"){tn(260,.3,.2,60);nz(.18,.3,700);nz(.1,.2,2000)}else if(k==="cue"){nz(.04,.7,3600);nz(.07,.4,1400);tn(110,.1,.25*v2+.06,60)}}catch(e){}}
+ if(k==="hit"){nz(.012,.95*v2+.2,5600);nz(.03,.55*v2+.05,2800);nz(.05,.25*v2,1500);tn(2300+v2*450,.06,.17*v2+.05);tn(3650+v2*300,.035,.08*v2);tn(310,.06,.12*v2+.02,200)}else if(k==="rail"){nz(.07,.35*v2+.06,420);tn(150,.1,.16*v2+.03,80);tn(300,.05,.06*v2)}else if(k==="pk"){tn(260,.3,.2,60);nz(.18,.3,700);nz(.1,.2,2000)}else if(k==="cue"){nz(.015,.95,4600);nz(.05,.5,2000);tn(2100,.04,.14);tn(190,.1,.32*v2+.1,80)}}catch(e){}}
 function bRM(){let q=[Math.random()*2-1,Math.random()*2-1,Math.random()*2-1,Math.random()*2-1],l=Math.hypot(...q)||1;q=q.map(v=>v/l);const[w,x,y,z]=q;return[1-2*(y*y+z*z),2*(x*y-z*w),2*(x*z+y*w),2*(x*y+z*w),1-2*(x*x+z*z),2*(y*z-x*w),2*(x*z-y*w),2*(y*z+x*w),1-2*(x*x+y*y)]}
 function bRot(b,dx,dy){const d=Math.hypot(dx,dy);if(!d||!b.M)return;const t=d/BR,ax=-dy/d,ay=dx/d,c=Math.cos(t),s=Math.sin(t),C=1-c,R=[c+ax*ax*C,ax*ay*C,ay*s,ax*ay*C,c+ay*ay*C,-ax*s,-ay*s,ax*s,c],M=b.M,o=new Array(9);for(let i=0;i<3;i++)for(let j=0;j<3;j++)o[i*3+j]=R[i*3]*M[j]+R[i*3+1]*M[3+j]+R[i*3+2]*M[6+j];b.M=o;b.spr=null}
 function bRack(){const ids=[1,2,3,4,5,6,7,9,10,11,12,13,14,15];for(let i=ids.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[ids[i],ids[j]]=[ids[j],ids[i]]}
@@ -963,7 +966,7 @@ function bRack(){const ids=[1,2,3,4,5,6,7,9,10,11,12,13,14,15];for(let i=ids.len
  for(const b of bs)b.M=bRM();bs.sort((a,b)=>a.id-b.id);return bs}
 const bMov=S=>S.balls.some(b=>b.on&&(b.vx||b.vy));
 function bStep(S,dt,ev){const bs=S.balls;
- for(const b of bs){if(!b.on)continue;b.x+=b.vx*dt;b.y+=b.vy*dt;const sp=Math.hypot(b.vx,b.vy);if(ev&&sp>0)bRot(b,b.vx*dt,b.vy*dt);if(sp>0){const ns=Math.max(0,sp-BDEC*dt);if(ns<4){b.vx=b.vy=0}else{const f=ns/sp*(1-.12*dt);b.vx*=f;b.vy*=f}}
+ for(const b of bs){if(!b.on)continue;b.x+=b.vx*dt;b.y+=b.vy*dt;const sp=Math.hypot(b.vx,b.vy);if(ev&&sp>0)bRot(b,b.vx*dt,b.vy*dt);if(sp>0){const ns=Math.max(0,sp-BDEC*dt);if(ns<4){b.vx=b.vy=0}else{const f=ns/sp*(1-.05*dt);b.vx*=f;b.vy*=f}}
   let pk=false;for(const p of BPK){if(Math.hypot(b.x-p[0],b.y-p[1])<p[2]){b.on=false;b.vx=b.vy=0;S.pk.push(b.id);ev&&ev.push(["pk",1,b.id,p[0],p[1],b.x,b.y]);pk=true;break}}
   if(pk)continue;
   if(b.x<BR){b.x=BR;if(b.vx<0){ev&&ev.push(["rail",Math.min(1,-b.vx/1100)]);b.vx=-b.vx*BWALL}}else if(b.x>BPW-BR){b.x=BPW-BR;if(b.vx>0){ev&&ev.push(["rail",Math.min(1,b.vx/1100)]);b.vx=-b.vx*BWALL}}
@@ -1399,7 +1402,7 @@ try{if(window.top!==window){let _l=-1;const _f=()=>{const v=$("ghub").hidden?1:0
 if(window.top===window){const a=document.createElement("a");a.href="beqa.html#home";a.textContent="🏠 მთავარ გვერდზე";a.style.cssText="position:fixed;top:10px;left:10px;z-index:99;background:#1a0836;color:#fff;border:2px solid #b13cff;border-radius:20px;padding:8px 16px;font-weight:700;text-decoration:none;box-shadow:0 0 14px #b13cff88";document.body.appendChild(a);document.querySelector("main").style.paddingTop="56px"}
 /* games2.html: opens billiards directly; back goes to games.html */
 (function(){$("ghub").hidden=true;$("gbil").hidden=false;bLobby();const back=()=>{location.href="games.html?t="+Date.now()+"#games"};$("blback").onclick=$("blback2").onclick=back;
-document.body.insertAdjacentHTML("beforeend",'<p style="text-align:center;opacity:.5;font-size:12px;margin:8px 0">ბილიარდი · ვერსია '+"v45"+' (17.12)</p>');try{if(window.top!==window)parent.postMessage({gfs:1},"*")}catch(e){}})();
+document.body.insertAdjacentHTML("beforeend",'<p style="text-align:center;opacity:.5;font-size:12px;margin:8px 0">ბილიარდი · ვერსია '+"v47"+' (17.12)</p>');try{if(window.top!==window)parent.postMessage({gfs:1},"*")}catch(e){}})();
 </script>
 </body>
 </html>
