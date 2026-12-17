@@ -1161,6 +1161,7 @@ try{gOnl()}catch(e){}
 /* games.html: save only points (forum data stays untouched) */
 sv=function(){try{const o=JSON.parse(localStorage.getItem("sp")||"{}");o.pts=pts;localStorage.setItem("sp",JSON.stringify(o))}catch(e){}};
 addEventListener("storage",e=>{if(e.key==="sp"){try{pts=+(JSON.parse(e.newValue||"{}").pts)||0;updProf()}catch(x){}}});
+if(window.top===window){const a=document.createElement("a");a.href="beqa.html#home";a.textContent="🏠 მთავარ გვერდზე";a.style.cssText="position:fixed;top:10px;left:10px;z-index:99;background:#1a0836;color:#fff;border:2px solid #b13cff;border-radius:20px;padding:8px 16px;font-weight:700;text-decoration:none;box-shadow:0 0 14px #b13cff88";document.body.appendChild(a);document.querySelector("main").style.paddingTop="56px"}
 </script>
 </body>
 </html>
