@@ -1,4 +1,4 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ka">
 <head>
 <meta charset="utf-8">
@@ -539,11 +539,25 @@ nav a.on{background:color-mix(in srgb,var(--c,#b13cff) 32%,#08050f);border-color
 #home .gonl{margin-top:24px}
 html:not(.ow) #adm,html:not(.ow) #adm2{display:none!important}
 .ownver{display:none;text-align:center;font-size:11px;color:#8d84b0;margin-top:6px}html.ow .ownver{display:block}
+
+/* billiards */
+#gbil .dttl{color:#bfe9ff;text-shadow:0 0 12px #18a8ff}.blpr{max-width:1100px;margin:0 auto 10px;display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center}
+.blp{display:flex;align-items:center;gap:10px;background:#0c1633;border:2px solid #18a8ff55;border-radius:16px;padding:8px 12px;min-width:0}.blp.r{justify-content:flex-end;text-align:right}.blp.act{border-color:#18a8ff;box-shadow:0 0 16px #18a8ff99}
+.blp b{display:block;font-size:16px}.blp small{display:block;color:#a9c8ff;font-size:12px}.blbs{display:flex;gap:3px;flex-wrap:wrap;margin-top:4px;min-height:14px}.blp.r .blbs{justify-content:flex-end}
+.blb{width:14px;height:14px;border-radius:50%;background:var(--c);box-shadow:inset -2px -2px 3px #0006,0 0 5px var(--c)}.blb.st{background:linear-gradient(#f4f4ee 0 28%,var(--c) 28% 72%,#f4f4ee 72%)}.blb.off{opacity:.18;box-shadow:none}
+.blbot{width:44px;height:44px;border-radius:50%;background:#1a0836;display:grid;place-items:center;font-size:24px;border:2px solid #b13cff;flex:0 0 auto}
+.blmid{text-align:center}.bltm{display:inline-block;min-width:92px;background:#12361f;border:2px solid #22e07a;border-radius:14px;padding:8px 14px;font-weight:800;font-size:22px;color:#9dffc6}.bltm.low{background:#4a0f1c;border-color:#ff4d6a;color:#ffd1d9}
+.bltb{width:min(100%,calc((100vh - 290px)*1.8333));min-width:300px;margin:0 auto}#blcv{display:block;width:100%;height:auto;aspect-ratio:1100/600;touch-action:none;border-radius:20px;cursor:crosshair}
+.blmsg{max-width:1100px;margin:10px auto 0;text-align:center;font-weight:700;color:#ffe9a8;min-height:24px}.blmsg.fin{font-size:20px;color:#9dffc6;text-shadow:0 0 12px #22e07a}
+.blct{display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap;margin:10px auto}.blct label{display:flex;align-items:center;gap:8px;font-weight:700}.blct input[type=range]{width:min(260px,50vw);accent-color:#18a8ff}.blct b{min-width:44px}
+.blgames{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:10px}.blg{border:2px solid #18a8ff;background:#08050f;color:#fff;border-radius:18px;padding:12px 8px;font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px;box-shadow:0 0 14px #18a8ff66}.blg i{font-style:normal;font-size:30px;font-weight:900;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:#ffffff1c}.blg b{font-size:15px}.blg small{color:#a9c8ff}.blg.soon{opacity:.45;border-color:#555;box-shadow:none;cursor:not-allowed}
+.blcues{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:8px}.blck{border:2px solid #ffffff33;background:#08050f;color:#fff;border-radius:14px;padding:10px 6px;font:inherit;cursor:pointer;display:flex;flex-direction:column;gap:6px;align-items:center}.blck i{display:block;width:100%;height:8px;border-radius:6px;background:var(--g);box-shadow:0 0 8px #0008}.blck small{font-size:12px;color:#cfc6ee}.blck.on{border-color:#18a8ff;box-shadow:0 0 14px #18a8ff99}.jlt button.on{opacity:1}
+@media(max-width:700px){.blcues{grid-template-columns:repeat(3,1fr)}.blpr{grid-template-columns:1fr 1fr}.blmid{grid-column:1/3;order:-1}.blgames{grid-template-columns:repeat(2,1fr)}.bltb{min-width:0}}
 </style>
 </head>
 <body data-v="home">
 <aside><div class="logo">ჩემი სივრცე</div>
-<nav><a href="#home" data-v="home">მთავარი</a><a href="#music" data-v="music">მუსიკა</a><div class="sub" id="sub-music"></div><a href="#poetry" data-v="poetry">პოეზია</a><div class="sub" id="sub-poetry"></div><a href="#movies" data-v="movies">ფილმები</a><a href="#games" data-v="games">თამაშები</a><a href="#forum" data-v="forum">ფორუმი</a><div class="sub" id="sub-forum"></div><a href="#church" data-v="church">საეკლესიო</a><div class="sub" id="sub-church"></div></nav><button class="adm" id="adm">⚙ საადმინო</button><div class="ownver">ვერსია v34</div></aside>
+<nav><a href="#home" data-v="home">მთავარი</a><a href="#music" data-v="music">მუსიკა</a><div class="sub" id="sub-music"></div><a href="#poetry" data-v="poetry">პოეზია</a><div class="sub" id="sub-poetry"></div><a href="#movies" data-v="movies">ფილმები</a><a href="#games" data-v="games">თამაშები</a><a href="#forum" data-v="forum">ფორუმი</a><div class="sub" id="sub-forum"></div><a href="#church" data-v="church">საეკლესიო</a><div class="sub" id="sub-church"></div></nav><button class="adm" id="adm">⚙ საადმინო</button><div class="ownver">ვერსია v35</div></aside>
 <main>
 <div class="gtop"><input id="gs" type="search" placeholder="ძებნა..." aria-label="ძებნა"><button class="sfxb" id="adm2" aria-label="პანელი" title="პანელი">⚙</button>
 <button id="sfxb" class="sfxb" aria-label="ხმოვანი ეფექტები">🔔</button><div class="pr"><button id="pbtn" aria-expanded="false"><span class="av" id="pav">ს</span><span class="nm"><span id="pnm">სტუმარი</span><small><span id="rk">ახალბედა</span>, <span id="pt">0</span> ქულა</small></span></button>
