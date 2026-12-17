@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="ka">
 <head>
 <meta charset="utf-8">
@@ -537,12 +537,13 @@ nav a.on{background:color-mix(in srgb,var(--c,#b13cff) 32%,#08050f);border-color
 .bp h3{order:-2;color:var(--a);text-shadow:0 0 10px var(--a)}.bp p{order:-1;color:#cfc6ee}.bp i{order:1;background:var(--a);color:#000;font-weight:700;text-shadow:none;margin-top:0}
 .bp:hover,.bp:focus-visible{box-shadow:0 0 36px var(--a),inset 0 0 34px color-mix(in srgb,var(--a) 38%,transparent)}
 #home .gonl{margin-top:24px}
-#adm,#adm2{display:none!important}
+html:not(.ow) #adm,html:not(.ow) #adm2{display:none!important}
+.ownver{display:none;text-align:center;font-size:11px;color:#8d84b0;margin-top:6px}html.ow .ownver{display:block}
 </style>
 </head>
 <body data-v="home">
 <aside><div class="logo">ჩემი სივრცე</div>
-<nav><a href="#home" data-v="home">მთავარი</a><a href="#music" data-v="music">მუსიკა</a><div class="sub" id="sub-music"></div><a href="#poetry" data-v="poetry">პოეზია</a><div class="sub" id="sub-poetry"></div><a href="#movies" data-v="movies">ფილმები</a><a href="#games" data-v="games">თამაშები</a><a href="#forum" data-v="forum">ფორუმი</a><div class="sub" id="sub-forum"></div><a href="#church" data-v="church">საეკლესიო</a><div class="sub" id="sub-church"></div></nav><button class="adm" id="adm">⚙ პანელი</button></aside>
+<nav><a href="#home" data-v="home">მთავარი</a><a href="#music" data-v="music">მუსიკა</a><div class="sub" id="sub-music"></div><a href="#poetry" data-v="poetry">პოეზია</a><div class="sub" id="sub-poetry"></div><a href="#movies" data-v="movies">ფილმები</a><a href="#games" data-v="games">თამაშები</a><a href="#forum" data-v="forum">ფორუმი</a><div class="sub" id="sub-forum"></div><a href="#church" data-v="church">საეკლესიო</a><div class="sub" id="sub-church"></div></nav><button class="adm" id="adm">⚙ საადმინო</button><div class="ownver">ვერსია v34</div></aside>
 <main>
 <div class="gtop"><input id="gs" type="search" placeholder="ძებნა..." aria-label="ძებნა"><button class="sfxb" id="adm2" aria-label="პანელი" title="პანელი">⚙</button>
 <button id="sfxb" class="sfxb" aria-label="ხმოვანი ეფექტები">🔔</button><div class="pr"><button id="pbtn" aria-expanded="false"><span class="av" id="pav">ს</span><span class="nm"><span id="pnm">სტუმარი</span><small><span id="rk">ახალბედა</span>, <span id="pt">0</span> ქულა</small></span></button>
@@ -757,6 +758,7 @@ const openP=()=>{let pin="";try{pin=localStorage.getItem("pin")||""}catch(e){}
  $("mdl").hidden=false;
  if(pin&&!OWN){$("pg").hidden=false;$("pnb").hidden=true;$("pgi").value="";$("pge").textContent="";return}
  if(!pin)OWN=true;
+ try{localStorage.setItem("ownv","1")}catch(e){}document.documentElement.classList.add("ow");
  $("pg").hidden=true;$("pnb").hidden=false;draft={};SEC.forEach(s=>draft[s[0]]=CATS[s[0]].map(n=>({o:n,n})));drawP();try{$("ftin").value=localStorage.getItem("ftx")||"Beqa's Page ✣"}catch(e){$("ftin").value="Beqa's Page ✣"}
  $("own").textContent=pin?"👑 მფლობელის რეჟიმი ჩართულია, PIN დაყენებულია.":"👑 მფლობელის რეჟიმი ჩართულია. დააყენე PIN, რომ პანელი დაიცვა.";rf()};
 $("pgo").onclick=()=>{let pin="";try{pin=localStorage.getItem("pin")||""}catch(e){}if(hs($("pgi").value)===pin){OWN=true;openP()}else $("pge").textContent="არასწორი PIN"};
@@ -764,7 +766,9 @@ $("pgi").onkeydown=e=>{if(e.key==="Enter")$("pgo").click()};
 $("pgc").onclick=()=>{$("mdl").hidden=true};
 $("pins").onclick=()=>{const v=$("pin").value;if(v.length<4){$("own").textContent="PIN მინიმუმ 4 სიმბოლო უნდა იყოს.";return}try{localStorage.setItem("pin",hs(v))}catch(e){}$("pin").value="";$("own").textContent="✔ PIN დაყენდა."};
 $("pout").onclick=()=>{OWN=false;fdel=fpe=fedit=null;$("mdl").hidden=true;rf()};
-$("adm").onclick=openP;$("adm2").onclick=openP;const owOpen=()=>{if(location.hash==="#owner"){history.replaceState(null,"",location.pathname+location.search+"#home");openP()}};addEventListener("hashchange",owOpen);owOpen();
+$("adm").onclick=openP;$("adm2").onclick=openP;try{if(localStorage.getItem("ownv")==="1")document.documentElement.classList.add("ow")}catch(e){}
+{let tc=0,tt=0;const f=$("ftt");if(f)f.addEventListener("click",()=>{const n=Date.now();tc=n-tt<1000?tc+1:1;tt=n;if(tc>=3){tc=0;openP()}})}
+const owOpen=()=>{if(location.hash==="#owner"){history.replaceState(null,"",location.pathname+location.search+"#home");openP()}};addEventListener("hashchange",owOpen);owOpen();
 $("pcl").onclick=()=>{$("mdl").hidden=true};
 $("psv").onclick=()=>{let lg=[];try{lg=JSON.parse(localStorage.getItem("ren")||"[]")}catch(e){}
  SEC.forEach(([s])=>{let a=draft[s].map(x=>({o:x.o,n:x.n.trim()})).filter(x=>x.n);if(!a.length)a=[{o:null,n:"ზოგადი"}];a.forEach(x=>{if(x.o&&x.o!==x.n){ren(s,x.o,x.n);lg.push([s,x.o,x.n])}});CATS[s]=a.map(x=>x.n);
