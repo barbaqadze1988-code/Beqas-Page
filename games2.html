@@ -1219,7 +1219,7 @@ function bLobby(){$("gbil").classList.remove("ing");clearInterval(bTi);cancelAni
  $("blchips").innerHTML=`${jAv(" sm")}<span>🪙 ${JK.coins}</span><span>🏅 ${JR[jRank()][0]}</span>`;
  if(bSh){bShopRender(L);return}
  L.innerHTML=`<div class="dlobx"><div class="jlt" style="margin:0 0 14px">${[["fun","🟡 გასართობი"],["rate","🔴 რეიტინგული"]].map(x=>`<button type="button" data-blt="${x[0]}" class="${lt===x[0]?"on":""}">${x[1]}</button>`).join("")}</div>
- <h3>🎱 აირჩიე თამაში</h3><div class="blgames">${[["8 Ball","8","8",1],["Snooker","🔴","snk",1],["Pool","🔵","pool",0],["Piramida","▲","pir",0]].map(g=>`<button type="button" class="blg${(JK.bgm||"8")===g[2]&&g[3]?" sel":""}${g[3]?"":" soon"}" ${g[3]?`data-bgm="${g[2]}"`:"disabled"}><i>${g[1]}</i><b>${g[0]}</b><small>${g[3]?"":"მალე"}</small></button>`).join("")}</div>
+ <h3>🎱 აირჩიე თამაში</h3><div class="blgames">${[["8 Ball","8","8",1],["Snooker","🔴","snk",1],["Pool","🔵","pool",0],["Pyramida","▲","pir",0]].map(g=>`<button type="button" class="blg${(JK.bgm||"8")===g[2]&&g[3]?" sel":""}${g[3]?"":" soon"}" ${g[3]?`data-bgm="${g[2]}"`:"disabled"}><i>${g[1]}</i><b>${g[0]}</b><small>${g[3]?"":"მალე"}</small></button>`).join("")}</div>
  <div class="jlt" style="margin:14px 0 0"><button type="button" class="on" data-sh="open">🛒 მაღაზია — კი · მაგიდა · ჩარჩო</button></div>
  <h3 style="margin-top:18px">🤖 კომპიუტერის დონე</h3><div class="jlt" style="margin:8px 0 0">${BDF.map((d,i)=>`<button type="button" data-bdf="${i}" class="${df===i?"on":""}">${d[0]}</button>`).join("")}</div>
  <div class="jlt" style="margin-top:20px"><button class="jplay on" id="blgo" type="button">▶ თამაშის დაწყება კომპიუტერთან</button></div>
