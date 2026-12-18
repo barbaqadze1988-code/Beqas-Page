@@ -901,7 +901,7 @@ html:not(.ow) .plist .up{display:none!important}
 </head>
 <body data-v="home">
 <aside><div class="logo">Beqa's Page ✣</div>
-<nav><a href="#home" data-v="home">მთავარი</a><a href="#music" data-v="music">მუსიკა</a><a href="#poetry" data-v="poetry">პოეზია</a><a href="#movies" data-v="movies">ფილმები</a><a href="#games" data-v="games">თამაშები</a><a href="#forum" data-v="forum">ფორუმი</a><a href="#church" data-v="church">საეკლესიო</a><a href="javascript:void(0)" id="chbtn" style="--c:#ff4d8d">💬 ჩატი<span id="chbd" hidden></span></a></nav><button class="adm" id="adm">⚙ საადმინო</button><a class="adm admgh" href="https://github.com/barbaqadze1988-code/Beqas-Page/blob/main/beqa.html" target="_blank" rel="noopener">📂 GitHub ფაილები</a><div class="ownver">ვერსია v205</div></aside>
+<nav><a href="#home" data-v="home">მთავარი</a><a href="#music" data-v="music">მუსიკა</a><a href="#poetry" data-v="poetry">პოეზია</a><a href="#movies" data-v="movies">ფილმები</a><a href="#games" data-v="games">თამაშები</a><a href="#forum" data-v="forum">ფორუმი</a><a href="#church" data-v="church">საეკლესიო</a><a href="javascript:void(0)" id="chbtn" style="--c:#ff4d8d">💬 ჩატი<span id="chbd" hidden></span></a></nav><button class="adm" id="adm">⚙ საადმინო</button><a class="adm admgh" href="https://github.com/barbaqadze1988-code/Beqas-Page/blob/main/beqa.html" target="_blank" rel="noopener">📂 GitHub ფაილები</a><div class="ownver">ვერსია v206</div></aside>
 <main>
 <div class="gtop"><input id="gs" type="search" placeholder="ძებნა..." aria-label="ძებნა"><button class="sfxb" id="adm2" aria-label="პანელი" title="პანელი">⚙</button>
 <select id="lsel" class="lsel" aria-label="ენა / Language"></select><button id="sfxb" class="sfxb" aria-label="ხმოვანი ეფექტები">🔔</button><button id="rgbtn" class="sfxb" aria-label="შესვლა / რეგისტრაცია" title="შესვლა / რეგისტრაცია">🔑</button><div class="pr"><button id="pbtn" aria-expanded="false"><span class="av" id="pav">ს</span><span class="nm"><span id="pnm">სტუმარი</span><small><span id="rk">ახალბედა</span>, <span id="pt">0</span> ქულა</small></span></button>
@@ -1022,7 +1022,7 @@ const cols=[["--cy","#0b3a44,#143c5a","🌸"],["--ye","#3a2a00,#5a1f2f","🔥"],
 const TB=[{id:"b0",t:"პირველი სიმღერა",a:"შემსრულებელი",e:"🌸",c:"ქართული"},{id:"b1",t:"მეორე სიმღერა",a:"შემსრულებელი",e:"🔥",c:"ქართული"},{id:"b2",t:"მესამე სიმღერა",a:"შემსრულებელი",e:"🌹",c:"უცხოური"},{id:"b3",t:"მეოთხე სიმღერა",a:"შემსრულებელი",e:"🌼",c:"რუსული"}];
 let TDEL=[],MYS=[],teId=null;try{TDEL=JSON.parse(localStorage.getItem("tdel")||"[]").map(String);MYS=(JSON.parse(localStorage.getItem("mysongs")||"[]")||[]).filter(x=>x&&x.id&&x.t&&x.src)}catch(e){}
 const tbuild=()=>MYS.slice().reverse().concat(TB.filter(x=>!TDEL.includes(x.id)));
-const tsv=()=>{try{localStorage.setItem("tdel",JSON.stringify(TDEL));localStorage.setItem("mysongs",JSON.stringify(MYS))}catch(e){}};
+const tsv=()=>{try{localStorage.setItem("tdel",JSON.stringify(TDEL));localStorage.setItem("mysongs",JSON.stringify(MYS))}catch(e){}cloudPush()};
 const tOwn=()=>{try{return localStorage.getItem("ownv")==="1"}catch(e){return false}};
 let T=tbuild();
 let cur=0,au=$("au"),q="",man=false,fmt=s=>isFinite(s)?String(Math.floor(s/60)).padStart(2,"0")+":"+String(Math.floor(s%60)).padStart(2,"0"):"00:00";
@@ -1070,7 +1070,7 @@ let pn=0;
 let MYP=[];try{MYP=JSON.parse(localStorage.getItem("mypoems")||"[]").filter(x=>Array.isArray(x)&&x.length>=7)}catch(e){}
 let PDEL=[],PED={},peId=null;try{PDEL=JSON.parse(localStorage.getItem("pdel")||"[]").map(String);PED=JSON.parse(localStorage.getItem("ped")||"{}")||{}}catch(e){}
 const unh=z=>{const d=document.createElement("textarea");d.innerHTML=String(z).replace(/<br>/g,"\n");return d.value};
-const psv=()=>{try{localStorage.setItem("mypoems",JSON.stringify(MYP));localStorage.setItem("pdel",JSON.stringify(PDEL));localStorage.setItem("ped",JSON.stringify(PED))}catch(e){}};
+const psv=()=>{try{localStorage.setItem("mypoems",JSON.stringify(MYP));localStorage.setItem("pdel",JSON.stringify(PDEL));localStorage.setItem("ped",JSON.stringify(PED))}catch(e){}cloudPush()};
 const myOwn=()=>{try{return localStorage.getItem("ownv")==="1"}catch(e){return false}};
 const PGR=["#3a6ea5,#c46a8a","#2fa6c4,#e0558a","#6a4be0,#18c8ff","#6b5a4a,#9a6a8a","#4a3a8a,#ffd23a","#2a7a4a,#c4c43a","#e07a3a,#ffd23a","#7a2a6a,#ff3fa4"];
 function rp(){
@@ -1160,6 +1160,18 @@ const ctrOpts=sel=>`<option value="">— ქვეყანა —</option>`+CTR
 let ACC=null;try{ACC=JSON.parse(localStorage.getItem("acc")||"null")}catch(e){}
 const accSave=()=>{try{ACC?localStorage.setItem("acc",JSON.stringify(ACC)):localStorage.removeItem("acc")}catch(e){}};
 const FBON=()=>!!(window.FBCFG&&window.FBCFG.apiKey);
+
+/* ☁ Firestore: ლექსები და მუსიკა ყველასთვის საერთოა; წერა მხოლოდ მფლობელს შეუძლია */
+const FSURL="https://firestore.googleapis.com/v1/projects/"+((window.FBCFG&&window.FBCFG.projectId)||"")+"/databases/(default)/documents/site/content";
+function cmsg(t,bad){let e=document.getElementById("cmsg");if(!e){e=document.createElement("div");e.id="cmsg";e.style.cssText="position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:99999;padding:9px 16px;border-radius:12px;background:#111a;border:1px solid #fff4;color:#fff;font:600 13px system-ui;backdrop-filter:blur(6px);display:none";document.body.appendChild(e)}e.textContent=t;e.style.borderColor=bad?"#ff3fa4":"#22e07a";e.style.display="block";clearTimeout(e._t);e._t=setTimeout(()=>e.style.display="none",3200)}
+function cloudApply(d){try{MYP=(d.mypoems||[]).filter(x=>Array.isArray(x)&&x.length>=7);PDEL=(d.pdel||[]).map(String);PED=d.ped||{};MYS=(d.mysongs||[]).filter(x=>x&&x.id&&x.t&&x.src);TDEL=(d.tdel||[]).map(String);
+ localStorage.setItem("mypoems",JSON.stringify(MYP));localStorage.setItem("pdel",JSON.stringify(PDEL));localStorage.setItem("ped",JSON.stringify(PED));localStorage.setItem("mysongs",JSON.stringify(MYS));localStorage.setItem("tdel",JSON.stringify(TDEL));
+ const was=T[cur]&&T[cur].id;T=tbuild();const k=T.findIndex(x=>x.id===was);cur=k>=0?k:0;rend();rp()}catch(e){}}
+async function cloudPull(){if(!FBON())return;try{const r=await fetch(FSURL+"?t="+Date.now());if(r.status===404){if(myOwn()&&(MYP.length||MYS.length||PDEL.length||TDEL.length||Object.keys(PED).length))cloudPush();return}if(!r.ok)return;const j=await r.json(),v=j.fields&&j.fields.d&&j.fields.d.stringValue;if(v)cloudApply(JSON.parse(v))}catch(e){}}
+let fsP=null;const fsLoad=()=>{if(fsP)return fsP;fsP=fbLoad().then(f=>new Promise((ok,no)=>{if(f.firestore)return ok(f);const t=document.createElement("script");t.src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js";t.onload=()=>ok(f);t.onerror=no;document.head.appendChild(t)}));fsP.catch(()=>{fsP=null});return fsP};
+let cpT=null;function cloudPush(){if(!FBON()||!myOwn())return;clearTimeout(cpT);cpT=setTimeout(async()=>{try{const f=await fsLoad(),u=await new Promise(r=>{const o=f.auth().onAuthStateChanged(x=>{o();r(x)})});if(!u){cmsg("☁ ბაზაში შესანახად შედი Google-ით (მფლობელის ელფოსტით)",1);return}
+ await f.firestore().doc("site/content").set({d:JSON.stringify({mypoems:MYP,pdel:PDEL,ped:PED,mysongs:MYS,tdel:TDEL}),t:Date.now()});cmsg("☁ ბაზაში შენახულია ✓")}catch(e){cmsg("☁ ვერ შეინახა: "+((e&&e.code)||"შეცდომა"),1)}},400)}
+setTimeout(cloudPull,0);
 let fbP=null;
 function fbLoad(){if(fbP)return fbP;fbP=new Promise((ok,no)=>{const L=u=>new Promise((r,j)=>{const t=document.createElement("script");t.src=u;t.onload=r;t.onerror=j;document.head.appendChild(t)});L("https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js").then(()=>L("https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js")).then(()=>{if(!firebase.apps.length)firebase.initializeApp(window.FBCFG);ok(firebase)}).catch(no)});fbP.catch(()=>{fbP=null});return fbP}
 const sha=async t=>{try{if(window.crypto&&crypto.subtle){const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(t));return[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("")}}catch(e){}let h=5381;for(const c of t)h=((h<<5)+h+c.charCodeAt(0))|0;return"f"+h};
