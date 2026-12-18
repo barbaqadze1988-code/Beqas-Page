@@ -585,7 +585,7 @@ html:not(.ow) #adm,html:not(.ow) #adm2{display:none!important}
 </head>
 <body data-v="games" class="gonly"><script>try{history.replaceState(null,"",location.pathname+location.search+"#games")}catch(e){}</script>
 <aside><div class="logo">Beqa's Page ✣</div>
-<nav><a href="#home" data-v="home">მთავარი</a><a href="#music" data-v="music">მუსიკა</a><div class="sub" id="sub-music"></div><a href="#poetry" data-v="poetry">პოეზია</a><div class="sub" id="sub-poetry"></div><a href="#movies" data-v="movies">ფილმები</a><a href="#games" data-v="games">თამაშები</a><a href="#forum" data-v="forum">ფორუმი</a><div class="sub" id="sub-forum"></div><a href="#church" data-v="church">საეკლესიო</a><div class="sub" id="sub-church"></div></nav><button class="adm" id="adm">⚙ საადმინო</button><div class="ownver">ვერსია v103</div></aside>
+<nav><a href="#home" data-v="home">მთავარი</a><a href="#music" data-v="music">მუსიკა</a><div class="sub" id="sub-music"></div><a href="#poetry" data-v="poetry">პოეზია</a><div class="sub" id="sub-poetry"></div><a href="#movies" data-v="movies">ფილმები</a><a href="#games" data-v="games">თამაშები</a><a href="#forum" data-v="forum">ფორუმი</a><div class="sub" id="sub-forum"></div><a href="#church" data-v="church">საეკლესიო</a><div class="sub" id="sub-church"></div></nav><button class="adm" id="adm">⚙ საადმინო</button><div class="ownver">ვერსია v106</div></aside>
 <main>
 <div class="gtop"><input id="gs" type="search" placeholder="ძებნა..." aria-label="ძებნა"><button class="sfxb" id="adm2" aria-label="პანელი" title="პანელი">⚙</button>
 <button id="sfxb" class="sfxb" aria-label="ხმოვანი ეფექტები">🔔</button><div class="pr"><button id="pbtn" aria-expanded="false"><span class="av" id="pav">ს</span><span class="nm"><span id="pnm">სტუმარი</span><small><span id="rk">ახალბედა</span>, <span id="pt">0</span> ქულა</small></span></button>
@@ -641,7 +641,7 @@ html:not(.ow) #adm,html:not(.ow) #adm2{display:none!important}
 <section class="view" id="movies"><div id="mv"></div><h2 style="display:none">ფილმები</h2><div class="grid"><div class="card"><div class="thumb">🎞️</div><b>პირველი ფილმი</b></div><div class="card"><div class="thumb">🖼️</div><b>ფოტოები</b></div></div></section>
 
 <section class="view" id="games">
-<div id="ghub"><div class="ghd"><h2>თამაშები</h2><p>აირჩიე თამაში და დაიწყე</p></div><div class="gcards" id="gc"></div><div class="gonl" id="gonl"></div><p class="gnote">🎮 აირჩიე თამაში და ითამაშე კომპიუტერთან. სხვა ადამიანებთან ონლაინ თამაში რეგისტრაციის შემდეგ დაემატება. <small style="opacity:.5">· ვერსია v103 (17.12)</small></p></div>
+<div id="ghub"><div class="ghd"><h2>თამაშები</h2><p>აირჩიე თამაში და დაიწყე</p></div><div class="gcards" id="gc"></div><div class="gonl" id="gonl"></div><p class="gnote">🎮 აირჩიე თამაში და ითამაშე კომპიუტერთან. სხვა ადამიანებთან ონლაინ თამაში რეგისტრაციის შემდეგ დაემატება. <small style="opacity:.5">· ვერსია v106 (17.12)</small></p></div>
 <div id="gjk" hidden></div>
 <div class="jdec k l" aria-hidden="true"><i>♠</i><i>♥</i><i>♦</i><i>♣</i><i>♠</i><i>♥</i></div><div class="jdec k r" aria-hidden="true"><i>♦</i><i>♣</i><i>♠</i><i>♥</i><i>♦</i><i>♣</i></div>
 <div class="jdec d l" aria-hidden="true"><i>&#x1F06F;</i><i>&#x1F07B;</i><i>&#x1F085;</i><i>&#x1F08B;</i><i>&#x1F090;</i><i>&#x1F074;</i></div><div class="jdec d r" aria-hidden="true"><i>&#x1F093;</i><i>&#x1F08A;</i><i>&#x1F07F;</i><i>&#x1F072;</i><i>&#x1F068;</i><i>&#x1F089;</i></div>
@@ -965,7 +965,7 @@ const FLG={de:{n:"გერმანული დროშა",c:["#111111","#dd
 const flagCss=k=>{const c=FLG[k].c;if(k==="tr")return "radial-gradient(circle closest-side at 63% 50%,#fff 0 13%,#0000 14%),radial-gradient(circle closest-side at 47% 50%,#e30a17 0 46%,#0000 47%),radial-gradient(circle closest-side at 42% 50%,#fff 0 56%,#0000 57%),#e30a17";if(k==="gb")return "linear-gradient(#c8102e,#c8102e) center/100% 11% no-repeat,linear-gradient(#c8102e,#c8102e) center/11% 100% no-repeat,linear-gradient(#fff,#fff) center/100% 24% no-repeat,linear-gradient(#fff,#fff) center/24% 100% no-repeat,#012169";const n=c.length;return "linear-gradient(180deg,"+c.map((x,i)=>x+" "+(i*100/n).toFixed(1)+"% "+((i+1)*100/n).toFixed(1)+"%").join(",")+")"};
 $("gc").onclick=e=>{const b=e.target.closest(".gcard");if(!b||b.classList.contains("soon"))return;gs("tick");$("ghub").hidden=true;scrollTo(0,0);if(b.dataset.g==="1"){$("gnar").hidden=false;nLobby();return}if(b.dataset.g==="3"){location.href="games2.html?t="+Date.now()+"#bil";return}if(b.dataset.g==="2"){$("gjk").hidden=false;jRender();return}$("gdom").hidden=false;jFrom="";if(!D||(D.over&&DM.done))dLobby();else{dRender();if(D.turn==="c")dTm=setTimeout(dComp,700)}};
 (()=>{const gh=$("ghub");if(!gh)return;$("gc").addEventListener("click",e=>{const b=e.target.closest(".gcard");if(b&&!b.classList.contains("soon")&&true)try{localStorage.setItem("glast",b.dataset.g)}catch(x){}},true);new MutationObserver(()=>{if(!gh.hidden)try{localStorage.removeItem("glast")}catch(x){}}).observe(gh,{attributes:true,attributeFilter:["hidden"]});
- let g=null;try{g=localStorage.getItem("glast")}catch(x){}if(g!==null&&!document.body.classList.contains("g2")){const c=$("gc").querySelector('[data-g="'+g+'"]');if(c)setTimeout(()=>c.click(),80)}})();
+})();
 /*NAR*/
 let NM="s",NS=null,NSel=null,NBusy=false,NTi=0,NLg="",NDf=1;
 const NC=pl=>pl?"#2a2a30":"#f4f1e8";
@@ -1419,6 +1419,22 @@ function jgBody(){if(!G)return"";const n=G.deals[G.di],lg=G.phase==="play"&&G.tu
  ${G.tcard?`<div class="jtr">${jcX(G.tcard)}${G.bids.every(b=>b!==null)?(()=>{const sm=G.bids.reduce((a,b)=>a+b,0),n=G.deals[G.di];return sm>n?`<small class="jtk a">⚔ შეტევა ${sm-n}</small>`:sm<n?`<small class="jtk b">✂ წაგლეჯვა ${n-sm}</small>`:`<small class="jtk">⚖ 0</small>`})():""}</div>`:""}
  <div class="jtb"></div>${pn(2)}${pn(1)}${pn(3)}<div class="jpile">${pile}</div>${G.fx?`<div class="jfxb">${G.fx.ps.map(q=>`<i style="--a:${q.a}deg;--d:${q.d}px;color:${q.c};font-size:${q.s+6}px;animation-delay:-${((Date.now()-G.fx.t)/1000).toFixed(2)}s">${q.e}</i>`).join("")}</div>`:""}<div class="jmc">${G.phase==="sum"?"":msg}</div>${sumT}${cen}<div class="jhf">${hand}</div>${pn(0)}${tl>=0?`<div class="jtm${tl<=10?" w":""}" id="jtm"><span>⏰ ${tl}</span></div>`:""}${G.warn?`<div class="jwarn">${G.warn}</div>`:""}${jgmH()}${G.req!=null?`<div class="jreq">🤝 <b>${esc(G.names[G.req].replace("ბოტი ",""))}</b> გთავაზობს მეგობრობას <button type="button" data-gx="rqy">✔ მიღება</button><button type="button" data-gx="rqn">✕</button></div>`:""}${sbp}${ov}</div>`}
 try{gOnl()}catch(e){}
+
+/* ---- game state save / resume ---- */
+const svGet=()=>{try{return JSON.parse(localStorage.getItem("gsv"))}catch(e){return null}},svSet=o=>{try{localStorage.setItem("gsv",JSON.stringify(o,(k,v)=>k==="spr"?undefined:v))}catch(e){}},svClr=()=>{try{localStorage.removeItem("gsv")}catch(e){}};
+function nResume(sv){try{NM=sv.NM;NSt=sv.NSt;NDf=sv.NDf;nStop();NBusy=false;NSel=null;NS=sv.S;NS.rolling=false;NS.tEnd=Date.now()+NTL*1000;$("nlob").hidden=true;$("ngm").hidden=false;nUi();NLoop=setInterval(()=>{if(!NS){nStop();return}nDraw();nTmr()},60)}catch(e){}}
+function jResume(sv){try{G=sv.G;G.tEnd=null;G.warn="";G.leave=0;jt="game";jRender();jgNext()}catch(e){}}
+function svTick(){try{if(document.hidden)return;const sv=svGet();
+ const run={"0":()=>D&&!dLob&&!D.over&&!$("gdom").hidden,"1":()=>NS&&!NS.over,"2":()=>G&&jt==="game"&&G.phase!=="end",
+  "3":()=>typeof B!=="undefined"&&B&&!B.over};
+ if(sv&&!(run[sv.g]&&run[sv.g]())){svClr()}
+ if(D&&!dLob&&!D.over&&!$("gdom").hidden){svSet({g:"0",D,DM,t:Date.now()});return}
+ if(NS&&!NS.over&&NS.turn===0&&!NS.rolling&&!NBusy&&!$("gnar").hidden){svSet({g:"1",NM,NSt,NDf,S:NS,t:Date.now()});return}
+ if(G&&jt==="game"&&!$("gjk").hidden&&G.turn===0&&(G.phase==="bid"||G.phase==="play")&&G.trick.length<4&&!G.leave&&G.pick===null){svSet({g:"2",G,t:Date.now()});return}
+ if(typeof B!=="undefined"&&B&&!B.over&&B.turn==="p"&&(B.phase==="aim"||B.phase==="place")&&!$("gbil").hidden){svSet({g:"3",bm:BM,B,t:Date.now()});return}}catch(e){}}
+setTimeout(()=>setInterval(svTick,700),1500);
+(()=>{if(document.body.classList.contains("g2")||!$("gc"))return;const sv=svGet();let g=null;try{g=localStorage.getItem("glast")}catch(e){}const want=sv?sv.g:g;if(want==null)return;
+ setTimeout(()=>{try{const c=$("gc").querySelector('[data-g="'+want+'"]');if(!c)return;if(sv&&sv.g==="0"){D=sv.D;DM=sv.DM;dLob=false}c.click();if(sv&&sv.g==="1")nResume(sv);if(sv&&sv.g==="2")jResume(sv)}catch(e){}},100)})();
 /* games.html: save only points (forum data stays untouched) */
 sv=function(){try{const o=JSON.parse(localStorage.getItem("sp")||"{}");o.pts=pts;localStorage.setItem("sp",JSON.stringify(o))}catch(e){}};
 addEventListener("storage",e=>{if(e.key==="sp"){try{pts=+(JSON.parse(e.newValue||"{}").pts)||0;updProf()}catch(x){}}});
