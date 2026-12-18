@@ -586,7 +586,7 @@ html:not(.ow) #adm,html:not(.ow) #adm2{display:none!important}
 </head>
 <body data-v="games" class="gonly g2"><script>try{history.replaceState(null,"",location.pathname+location.search+"#games")}catch(e){}</script>
 <aside><div class="logo">Beqa's Page ✣</div>
-<nav><a href="#home" data-v="home">მთავარი</a><a href="#music" data-v="music">მუსიკა</a><div class="sub" id="sub-music"></div><a href="#poetry" data-v="poetry">პოეზია</a><div class="sub" id="sub-poetry"></div><a href="#movies" data-v="movies">ფილმები</a><a href="#games" data-v="games">თამაშები</a><a href="#forum" data-v="forum">ფორუმი</a><div class="sub" id="sub-forum"></div><a href="#church" data-v="church">საეკლესიო</a><div class="sub" id="sub-church"></div></nav><button class="adm" id="adm">⚙ საადმინო</button><div class="ownver">ვერსია v105</div></aside>
+<nav><a href="#home" data-v="home">მთავარი</a><a href="#music" data-v="music">მუსიკა</a><div class="sub" id="sub-music"></div><a href="#poetry" data-v="poetry">პოეზია</a><div class="sub" id="sub-poetry"></div><a href="#movies" data-v="movies">ფილმები</a><a href="#games" data-v="games">თამაშები</a><a href="#forum" data-v="forum">ფორუმი</a><div class="sub" id="sub-forum"></div><a href="#church" data-v="church">საეკლესიო</a><div class="sub" id="sub-church"></div></nav><button class="adm" id="adm">⚙ საადმინო</button><div class="ownver">ვერსია v106</div></aside>
 <main>
 <div class="gtop"><input id="gs" type="search" placeholder="ძებნა..." aria-label="ძებნა"><button class="sfxb" id="adm2" aria-label="პანელი" title="პანელი">⚙</button>
 <button id="sfxb" class="sfxb" aria-label="ხმოვანი ეფექტები">🔔</button><div class="pr"><button id="pbtn" aria-expanded="false"><span class="av" id="pav">ს</span><span class="nm"><span id="pnm">სტუმარი</span><small><span id="rk">ახალბედა</span>, <span id="pt">0</span> ქულა</small></span></button>
@@ -642,7 +642,7 @@ html:not(.ow) #adm,html:not(.ow) #adm2{display:none!important}
 <section class="view" id="movies"><div id="mv"></div><h2 style="display:none">ფილმები</h2><div class="grid"><div class="card"><div class="thumb">🎞️</div><b>პირველი ფილმი</b></div><div class="card"><div class="thumb">🖼️</div><b>ფოტოები</b></div></div></section>
 
 <section class="view" id="games">
-<div id="ghub"><div class="ghd"><h2>თამაშები</h2><p>აირჩიე თამაში და დაიწყე</p></div><div class="gcards" id="gc"></div><div class="gonl" id="gonl"></div><p class="gnote">🎮 აირჩიე თამაში და ითამაშე კომპიუტერთან. სხვა ადამიანებთან ონლაინ თამაში რეგისტრაციის შემდეგ დაემატება. <small style="opacity:.5">· ვერსია v105 (17.12)</small></p></div>
+<div id="ghub"><div class="ghd"><h2>თამაშები</h2><p>აირჩიე თამაში და დაიწყე</p></div><div class="gcards" id="gc"></div><div class="gonl" id="gonl"></div><p class="gnote">🎮 აირჩიე თამაში და ითამაშე კომპიუტერთან. სხვა ადამიანებთან ონლაინ თამაში რეგისტრაციის შემდეგ დაემატება. <small style="opacity:.5">· ვერსია v106 (17.12)</small></p></div>
 <div id="gjk" hidden></div>
 <div class="jdec k l" aria-hidden="true"><i>♠</i><i>♥</i><i>♦</i><i>♣</i><i>♠</i><i>♥</i></div><div class="jdec k r" aria-hidden="true"><i>♦</i><i>♣</i><i>♠</i><i>♥</i><i>♦</i><i>♣</i></div>
 <div class="jdec d l" aria-hidden="true"><i>&#x1F06F;</i><i>&#x1F07B;</i><i>&#x1F085;</i><i>&#x1F08B;</i><i>&#x1F090;</i><i>&#x1F074;</i></div><div class="jdec d r" aria-hidden="true"><i>&#x1F093;</i><i>&#x1F08A;</i><i>&#x1F07F;</i><i>&#x1F072;</i><i>&#x1F068;</i><i>&#x1F089;</i></div>
@@ -1082,6 +1082,7 @@ function bAiPick(S,me,g,df,brk){const c=S.balls[0],left=bLeft(S),cl=g&&left[g]==
   if(!best||sc>best.sc)best={ang:k.ang,pow:k.pow,sc}}
  return best||{ang:Math.atan2(tg[0].y-c.y,tg[0].x-c.x),pow:.5,sc:0}}
 function bNew(){setTimeout(()=>bSnT("setup",1),150);$("gbil").classList.add("ing");try{scrollTo(0,0)}catch(e){}clearTimeout(bAiT);bMode(JK.bgm==="snk"||JK.bgm==="9"||JK.bgm==="pyr"||JK.bgm==="pool"?JK.bgm:"8");B={balls:bRack(),pk:[],first:null,turn:"p",g:{p:null,c:null},sn:{ph:"red",seq:0,sc:{p:0,c:0}},sp:{x:0,y:0},phase:"aim",bih:null,brk:BM!=="snk",ang:0,pow:.6,lp:.6,drag:null,over:false,msg:BM==="snk"?"სნუკერი: შენ იწყებ — ჩააგდე წითელი ბურთი (1 ქულა), მერე ფერადი.":BM==="9"?"პული (9 ბურთი): შენ იწყებ — ყოველთვის ყველაზე მცირე ნომერს შეეხე პირველად. 9-ის ჩაგდება = გამარჯვება.":BM==="pool"?"პული: შენ იწყებ — ჩააგდე ნებისმიერი ბურთი. ვინც 8 ბურთს ჩააგდებს, იგებს.":BM==="pyr"?"პირამიდა: შენ იწყებ — ჩააგდე ნებისმიერი ბურთი. ვინც 8 ბურთს ჩააგდებს, იგებს.":"შენ იწყებ — მიმართე ტაკი და დაარტყი.",left0:{s:7,t:7},ev:[],ghost:null,st:null,tEnd:Date.now()+BTM*1000};bUi();bStart()}
+function bResume(sv){try{bMode(sv.bm);B=sv.B;B.balls.forEach(b=>{b.spr=null});B.drag=null;B.st=null;B.ghost=null;B.ev=[];B.fall=null;B.tEnd=Date.now()+BTM*1000;$("bllob").hidden=true;$("blgm").hidden=false;$("gbil").classList.add("ing");bUi();bStart()}catch(e){}}
 function bStart(){cancelAnimationFrame(bRaf);bLast=0;const f=ts=>{if(!B||$("gbil").hidden){bRaf=0;return}bRaf=requestAnimationFrame(f);const dt=bLast?Math.min(.05,(ts-bLast)/1000):.016;bLast=ts;bFrame(dt)};bRaf=requestAnimationFrame(f);clearInterval(bTi);bTi=setInterval(bTick,250)}
 function bFrame(dt){if(!B)return;const sp=window.__fast?30:1;
  if(B.phase==="strike"){B.st.t+=dt;if(B.st.t>=.14){const s=B.st;B.st=null;bFire(s.ang,s.pow)}}
@@ -1387,7 +1388,7 @@ document.addEventListener("keydown",e=>{if(!B||$("gbil").hidden||B.over||B.turn!
 
 $("gc").onclick=e=>{const b=e.target.closest(".gcard");if(!b||b.classList.contains("soon"))return;gs("tick");$("ghub").hidden=true;scrollTo(0,0);if(b.dataset.g==="1"){$("gnar").hidden=false;nLobby();return}if(b.dataset.g==="3"){$("gbil").hidden=false;bLobby();return}if(b.dataset.g==="2"){$("gjk").hidden=false;jRender();return}$("gdom").hidden=false;jFrom="";if(!D||(D.over&&DM.done))dLobby();else{dRender();if(D.turn==="c")dTm=setTimeout(dComp,700)}};
 (()=>{const gh=$("ghub");if(!gh)return;$("gc").addEventListener("click",e=>{const b=e.target.closest(".gcard");if(b&&!b.classList.contains("soon")&&true)try{localStorage.setItem("glast",b.dataset.g)}catch(x){}},true);new MutationObserver(()=>{if(!gh.hidden)try{localStorage.removeItem("glast")}catch(x){}}).observe(gh,{attributes:true,attributeFilter:["hidden"]});
- let g=null;try{g=localStorage.getItem("glast")}catch(x){}if(g!==null&&!document.body.classList.contains("g2")){const c=$("gc").querySelector('[data-g="'+g+'"]');if(c)setTimeout(()=>c.click(),80)}})();
+})();
 /*NAR*/
 let NM="s",NS=null,NSel=null,NBusy=false,NTi=0,NLg="",NDf=1;
 const NC=pl=>pl?"#2a2a30":"#f4f1e8";
@@ -1841,14 +1842,30 @@ function jgBody(){if(!G)return"";const n=G.deals[G.di],lg=G.phase==="play"&&G.tu
  ${G.tcard?`<div class="jtr">${jcX(G.tcard)}${G.bids.every(b=>b!==null)?(()=>{const sm=G.bids.reduce((a,b)=>a+b,0),n=G.deals[G.di];return sm>n?`<small class="jtk a">⚔ შეტევა ${sm-n}</small>`:sm<n?`<small class="jtk b">✂ წაგლეჯვა ${n-sm}</small>`:`<small class="jtk">⚖ 0</small>`})():""}</div>`:""}
  <div class="jtb"></div>${pn(2)}${pn(1)}${pn(3)}<div class="jpile">${pile}</div>${G.fx?`<div class="jfxb">${G.fx.ps.map(q=>`<i style="--a:${q.a}deg;--d:${q.d}px;color:${q.c};font-size:${q.s+6}px;animation-delay:-${((Date.now()-G.fx.t)/1000).toFixed(2)}s">${q.e}</i>`).join("")}</div>`:""}<div class="jmc">${G.phase==="sum"?"":msg}</div>${sumT}${cen}<div class="jhf">${hand}</div>${pn(0)}${tl>=0?`<div class="jtm${tl<=10?" w":""}" id="jtm"><span>⏰ ${tl}</span></div>`:""}${G.warn?`<div class="jwarn">${G.warn}</div>`:""}${jgmH()}${G.req!=null?`<div class="jreq">🤝 <b>${esc(G.names[G.req].replace("ბოტი ",""))}</b> გთავაზობს მეგობრობას <button type="button" data-gx="rqy">✔ მიღება</button><button type="button" data-gx="rqn">✕</button></div>`:""}${sbp}${ov}</div>`}
 try{gOnl()}catch(e){}
+
+/* ---- game state save / resume ---- */
+const svGet=()=>{try{return JSON.parse(localStorage.getItem("gsv"))}catch(e){return null}},svSet=o=>{try{localStorage.setItem("gsv",JSON.stringify(o,(k,v)=>k==="spr"?undefined:v))}catch(e){}},svClr=()=>{try{localStorage.removeItem("gsv")}catch(e){}};
+function nResume(sv){try{NM=sv.NM;NSt=sv.NSt;NDf=sv.NDf;nStop();NBusy=false;NSel=null;NS=sv.S;NS.rolling=false;NS.tEnd=Date.now()+NTL*1000;$("nlob").hidden=true;$("ngm").hidden=false;nUi();NLoop=setInterval(()=>{if(!NS){nStop();return}nDraw();nTmr()},60)}catch(e){}}
+function jResume(sv){try{G=sv.G;G.tEnd=null;G.warn="";G.leave=0;jt="game";jRender();jgNext()}catch(e){}}
+function svTick(){try{if(document.hidden)return;const sv=svGet();
+ const run={"0":()=>D&&!dLob&&!D.over&&!$("gdom").hidden,"1":()=>NS&&!NS.over,"2":()=>G&&jt==="game"&&G.phase!=="end",
+  "3":()=>typeof B!=="undefined"&&B&&!B.over};
+ if(sv&&!(run[sv.g]&&run[sv.g]())){svClr()}
+ if(D&&!dLob&&!D.over&&!$("gdom").hidden){svSet({g:"0",D,DM,t:Date.now()});return}
+ if(NS&&!NS.over&&NS.turn===0&&!NS.rolling&&!NBusy&&!$("gnar").hidden){svSet({g:"1",NM,NSt,NDf,S:NS,t:Date.now()});return}
+ if(G&&jt==="game"&&!$("gjk").hidden&&G.turn===0&&(G.phase==="bid"||G.phase==="play")&&G.trick.length<4&&!G.leave&&G.pick===null){svSet({g:"2",G,t:Date.now()});return}
+ if(typeof B!=="undefined"&&B&&!B.over&&B.turn==="p"&&(B.phase==="aim"||B.phase==="place")&&!$("gbil").hidden){svSet({g:"3",bm:BM,B,t:Date.now()});return}}catch(e){}}
+setTimeout(()=>setInterval(svTick,700),1500);
+(()=>{if(document.body.classList.contains("g2")||!$("gc"))return;const sv=svGet();let g=null;try{g=localStorage.getItem("glast")}catch(e){}const want=sv?sv.g:g;if(want==null)return;
+ setTimeout(()=>{try{const c=$("gc").querySelector('[data-g="'+want+'"]');if(!c)return;if(sv&&sv.g==="0"){D=sv.D;DM=sv.DM;dLob=false}c.click();if(sv&&sv.g==="1")nResume(sv);if(sv&&sv.g==="2")jResume(sv)}catch(e){}},100)})();
 /* games.html: save only points (forum data stays untouched) */
 sv=function(){try{const o=JSON.parse(localStorage.getItem("sp")||"{}");o.pts=pts;localStorage.setItem("sp",JSON.stringify(o))}catch(e){}};
 addEventListener("storage",e=>{if(e.key==="sp"){try{pts=+(JSON.parse(e.newValue||"{}").pts)||0;updProf()}catch(x){}}});
 try{if(window.top!==window){let _l=-1;const _f=()=>{const v=$("ghub").hidden?1:0;if(v!==_l){_l=v;parent.postMessage({gfs:v},"*")}};setInterval(_f,150);_f()}}catch(e){}
 if(window.top===window){const a=document.createElement("a");a.href="beqa.html#home";a.textContent="🏠 მთავარ გვერდზე";a.style.cssText="position:fixed;top:10px;left:10px;z-index:99;background:#1a0836;color:#fff;border:2px solid #b13cff;border-radius:20px;padding:8px 16px;font-weight:700;text-decoration:none;box-shadow:0 0 14px #b13cff88";document.body.appendChild(a);document.querySelector("main").style.paddingTop="56px"}
 /* games2.html: opens billiards directly; back goes to games.html */
-(function(){$("ghub").hidden=true;$("gbil").hidden=false;bLobby();const back=()=>{try{localStorage.removeItem("glast")}catch(e){}location.href="games.html?t="+Date.now()+"#games"};$("blback").onclick=$("blback2").onclick=back;
-document.body.insertAdjacentHTML("beforeend",'<p style="position:fixed;right:10px;bottom:4px;z-index:60;pointer-events:none;opacity:.75;font-size:12px;margin:0;padding:2px 8px;border-radius:8px;background:rgba(0,0,0,.55);color:#cfe">ბილიარდი · ვერსია '+"v105"+' (17.12)</p>');try{if(window.top!==window)parent.postMessage({gfs:1},"*")}catch(e){}})();
+(function(){const _sv=svGet();$("ghub").hidden=true;$("gbil").hidden=false;bLobby();if(_sv&&_sv.g==="3")bResume(_sv);const back=()=>{try{localStorage.removeItem("glast");localStorage.removeItem("gsv")}catch(e){}location.href="games.html?t="+Date.now()+"#games"};$("blback").onclick=$("blback2").onclick=back;
+document.body.insertAdjacentHTML("beforeend",'<p style="position:fixed;right:10px;bottom:4px;z-index:60;pointer-events:none;opacity:.75;font-size:12px;margin:0;padding:2px 8px;border-radius:8px;background:rgba(0,0,0,.55);color:#cfe">ბილიარდი · ვერსია '+"v106"+' (17.12)</p>');try{if(window.top!==window)parent.postMessage({gfs:1},"*")}catch(e){}})();
 </script>
 </body>
 </html>
