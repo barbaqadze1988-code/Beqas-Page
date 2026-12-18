@@ -901,7 +901,7 @@ html:not(.ow) .plist .up{display:none!important}
 </head>
 <body data-v="home">
 <aside><div class="logo">Beqa's Page ✣</div>
-<nav><a href="#home" data-v="home">მთავარი</a><a href="#music" data-v="music">მუსიკა</a><a href="#poetry" data-v="poetry">პოეზია</a><a href="#movies" data-v="movies">ფილმები</a><a href="#games" data-v="games">თამაშები</a><a href="#forum" data-v="forum">ფორუმი</a><a href="#church" data-v="church">საეკლესიო</a><a href="javascript:void(0)" id="chbtn" style="--c:#ff4d8d">💬 ჩატი<span id="chbd" hidden></span></a></nav><button class="adm" id="adm">⚙ საადმინო</button><a class="adm admgh" href="https://github.com/barbaqadze1988-code/Beqas-Page/blob/main/beqa.html" target="_blank" rel="noopener">📂 GitHub ფაილები</a><div class="ownver">ვერსია v204</div></aside>
+<nav><a href="#home" data-v="home">მთავარი</a><a href="#music" data-v="music">მუსიკა</a><a href="#poetry" data-v="poetry">პოეზია</a><a href="#movies" data-v="movies">ფილმები</a><a href="#games" data-v="games">თამაშები</a><a href="#forum" data-v="forum">ფორუმი</a><a href="#church" data-v="church">საეკლესიო</a><a href="javascript:void(0)" id="chbtn" style="--c:#ff4d8d">💬 ჩატი<span id="chbd" hidden></span></a></nav><button class="adm" id="adm">⚙ საადმინო</button><a class="adm admgh" href="https://github.com/barbaqadze1988-code/Beqas-Page/blob/main/beqa.html" target="_blank" rel="noopener">📂 GitHub ფაილები</a><div class="ownver">ვერსია v205</div></aside>
 <main>
 <div class="gtop"><input id="gs" type="search" placeholder="ძებნა..." aria-label="ძებნა"><button class="sfxb" id="adm2" aria-label="პანელი" title="პანელი">⚙</button>
 <select id="lsel" class="lsel" aria-label="ენა / Language"></select><button id="sfxb" class="sfxb" aria-label="ხმოვანი ეფექტები">🔔</button><button id="rgbtn" class="sfxb" aria-label="შესვლა / რეგისტრაცია" title="შესვლა / რეგისტრაცია">🔑</button><div class="pr"><button id="pbtn" aria-expanded="false"><span class="av" id="pav">ს</span><span class="nm"><span id="pnm">სტუმარი</span><small><span id="rk">ახალბედა</span>, <span id="pt">0</span> ქულა</small></span></button>
@@ -1021,7 +1021,7 @@ addEventListener("hashchange",show);show();
 const cols=[["--cy","#0b3a44,#143c5a","🌸"],["--ye","#3a2a00,#5a1f2f","🔥"],["--or","#3a1400,#2a1050","🌊"]];
 const TB=[{id:"b0",t:"პირველი სიმღერა",a:"შემსრულებელი",e:"🌸",c:"ქართული"},{id:"b1",t:"მეორე სიმღერა",a:"შემსრულებელი",e:"🔥",c:"ქართული"},{id:"b2",t:"მესამე სიმღერა",a:"შემსრულებელი",e:"🌹",c:"უცხოური"},{id:"b3",t:"მეოთხე სიმღერა",a:"შემსრულებელი",e:"🌼",c:"რუსული"}];
 let TDEL=[],MYS=[],teId=null;try{TDEL=JSON.parse(localStorage.getItem("tdel")||"[]").map(String);MYS=(JSON.parse(localStorage.getItem("mysongs")||"[]")||[]).filter(x=>x&&x.id&&x.t&&x.src)}catch(e){}
-const tbuild=()=>TB.filter(x=>!TDEL.includes(x.id)).concat(MYS);
+const tbuild=()=>MYS.slice().reverse().concat(TB.filter(x=>!TDEL.includes(x.id)));
 const tsv=()=>{try{localStorage.setItem("tdel",JSON.stringify(TDEL));localStorage.setItem("mysongs",JSON.stringify(MYS))}catch(e){}};
 const tOwn=()=>{try{return localStorage.getItem("ownv")==="1"}catch(e){return false}};
 let T=tbuild();
