@@ -548,9 +548,17 @@ html:not(.ow) #adm,html:not(.ow) #adm2{display:none!important}
 .ownver{display:block;text-align:center;font-size:11px;color:#8d84b0;margin-top:6px}
 
 /* billiards */
-#gnar .dttl{color:#ffe9a8;text-shadow:0 0 12px #ffb000}.nw{max-width:1200px;margin:0 auto}.npr{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-weight:700;color:#cfc;margin:0 0 8px}.npr span{padding:6px 12px;border-radius:14px;background:#0008}.npr span.on{box-shadow:0 0 12px #ffd23a;color:#ffe9a8}
-.ntb{width:min(100%,calc((100vh - 170px)*1.7576));margin:0 auto}#ncv{width:100%;height:auto;display:block;border-radius:22px;touch-action:none;cursor:pointer;background:#08050f}
+#gnar .dttl{color:#ffe9a8;text-shadow:0 0 12px #ffb000}.nlay{--ac:#ffd23a;display:grid;grid-template-columns:minmax(150px,215px) minmax(0,1fr) minmax(150px,215px);gap:14px;max-width:1560px;margin:0 auto;align-items:start}
+.ntb{min-width:0;width:min(100%,calc((100vh - 200px)*1.7576));margin:0 auto}.nmode{text-align:center;font-weight:700;color:var(--ac);text-shadow:0 0 10px var(--ac);margin:0 0 6px}#ncv{width:100%;height:auto;display:block;border-radius:22px;touch-action:none;cursor:pointer;background:#08050f}
 .nside{text-align:center;margin-top:10px}.nside .blct{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:8px}
+.nban{position:relative;overflow:hidden;border:3px solid var(--ac);border-radius:24px;padding:14px 10px 12px;display:flex;flex-direction:column;align-items:center;gap:8px;background:radial-gradient(circle at 50% 0,#2a0f4a 0,#120626 45%,#08050f 100%);box-shadow:0 0 20px var(--ac),inset 0 0 28px color-mix(in srgb,var(--ac) 25%,transparent);min-height:min(520px,calc(100vh - 230px))}
+.nban::before{content:"";position:absolute;inset:0;background:linear-gradient(120deg,transparent 30%,#ffffff22 50%,transparent 70%);transform:translateX(-120%);animation:nshn 4.5s linear infinite;pointer-events:none}@keyframes nshn{to{transform:translateX(120%)}}
+.nban.act{box-shadow:0 0 34px var(--ac),0 0 70px color-mix(in srgb,var(--ac) 45%,transparent),inset 0 0 34px color-mix(in srgb,var(--ac) 35%,transparent)}.nban.act .nbn{text-shadow:0 0 14px var(--ac)}
+.nbor{color:var(--ac);letter-spacing:6px;font-size:13px;opacity:.85;text-shadow:0 0 8px var(--ac)}.nban .nbn{font-size:20px;color:#fff;margin-top:2px}.nban small{color:#cdb8ff;margin-top:-4px}.nbot{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-size:34px;background:#ffffff18;border:3px solid var(--ac);box-shadow:0 0 14px var(--ac)}
+.nbck{margin:6px 0}.nbst{width:100%;display:flex;justify-content:space-between;gap:6px;padding:6px 10px;border-radius:12px;background:#ffffff10;font-size:13px;color:#e8dcff}.nbst b{color:#ffe9a8}
+.nchips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:10px}.nchip{width:68px;height:68px;border-radius:50%;border:4px dashed #ffffffaa;background:radial-gradient(circle,#c01030 0 52%,#8a0a20 54% 100%);color:#fff;font:inherit;font-weight:800;font-size:15px;cursor:pointer;box-shadow:0 4px 0 #4a0510,0 0 10px #0008;transition:transform .15s}.nchip:hover:not(:disabled){transform:translateY(-3px)}.nchip.on{background:radial-gradient(circle,#18a8e0 0 52%,#0a6a9a 54% 100%);box-shadow:0 0 18px #18e6ff,0 4px 0 #04384a}.nchip:disabled{opacity:.35;cursor:not-allowed}
+.nspv{display:block;margin:0 auto 6px;border-radius:10px;background:#08050f;max-width:100%}
+@media(max-width:900px){.nlay{grid-template-columns:1fr 1fr}.ntb{grid-column:1/3;grid-row:2;width:100%}.nban{min-height:0;padding:10px 6px}.nbck{display:none}.nbor{display:none}}
 #gbil .dttl{color:#bfe9ff;text-shadow:0 0 12px #18a8ff}.blpr{margin:0 0 8px;display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center}
 .blp{display:flex;align-items:center;gap:10px;background:#0c1633;border:2px solid #18a8ff55;border-radius:16px;padding:8px 12px;min-width:0}.blp.r{justify-content:flex-end;text-align:right}.blp.act{border-color:#18a8ff;box-shadow:0 0 16px #18a8ff99}
 .blp b{display:block;font-size:16px}.blp small{display:block;color:#a9c8ff;font-size:12px}.blbs{display:flex;gap:3px;flex-wrap:wrap;margin-top:4px;min-height:14px}.blp.r .blbs{justify-content:flex-end}
@@ -578,7 +586,7 @@ html:not(.ow) #adm,html:not(.ow) #adm2{display:none!important}
 </head>
 <body data-v="games" class="gonly g2"><script>try{history.replaceState(null,"",location.pathname+location.search+"#games")}catch(e){}</script>
 <aside><div class="logo">Beqa's Page ✣</div>
-<nav><a href="#home" data-v="home">მთავარი</a><a href="#music" data-v="music">მუსიკა</a><div class="sub" id="sub-music"></div><a href="#poetry" data-v="poetry">პოეზია</a><div class="sub" id="sub-poetry"></div><a href="#movies" data-v="movies">ფილმები</a><a href="#games" data-v="games">თამაშები</a><a href="#forum" data-v="forum">ფორუმი</a><div class="sub" id="sub-forum"></div><a href="#church" data-v="church">საეკლესიო</a><div class="sub" id="sub-church"></div></nav><button class="adm" id="adm">⚙ საადმინო</button><div class="ownver">ვერსია v86</div></aside>
+<nav><a href="#home" data-v="home">მთავარი</a><a href="#music" data-v="music">მუსიკა</a><div class="sub" id="sub-music"></div><a href="#poetry" data-v="poetry">პოეზია</a><div class="sub" id="sub-poetry"></div><a href="#movies" data-v="movies">ფილმები</a><a href="#games" data-v="games">თამაშები</a><a href="#forum" data-v="forum">ფორუმი</a><div class="sub" id="sub-forum"></div><a href="#church" data-v="church">საეკლესიო</a><div class="sub" id="sub-church"></div></nav><button class="adm" id="adm">⚙ საადმინო</button><div class="ownver">ვერსია v87</div></aside>
 <main>
 <div class="gtop"><input id="gs" type="search" placeholder="ძებნა..." aria-label="ძებნა"><button class="sfxb" id="adm2" aria-label="პანელი" title="პანელი">⚙</button>
 <button id="sfxb" class="sfxb" aria-label="ხმოვანი ეფექტები">🔔</button><div class="pr"><button id="pbtn" aria-expanded="false"><span class="av" id="pav">ს</span><span class="nm"><span id="pnm">სტუმარი</span><small><span id="rk">ახალბედა</span>, <span id="pt">0</span> ქულა</small></span></button>
@@ -634,7 +642,7 @@ html:not(.ow) #adm,html:not(.ow) #adm2{display:none!important}
 <section class="view" id="movies"><div id="mv"></div><h2 style="display:none">ფილმები</h2><div class="grid"><div class="card"><div class="thumb">🎞️</div><b>პირველი ფილმი</b></div><div class="card"><div class="thumb">🖼️</div><b>ფოტოები</b></div></div></section>
 
 <section class="view" id="games">
-<div id="ghub"><div class="ghd"><h2>თამაშები</h2><p>აირჩიე თამაში და დაიწყე</p></div><div class="gcards" id="gc"></div><div class="gonl" id="gonl"></div><p class="gnote">🎮 აირჩიე თამაში და ითამაშე კომპიუტერთან. სხვა ადამიანებთან ონლაინ თამაში რეგისტრაციის შემდეგ დაემატება. <small style="opacity:.5">· ვერსია v86 (17.12)</small></p></div>
+<div id="ghub"><div class="ghd"><h2>თამაშები</h2><p>აირჩიე თამაში და დაიწყე</p></div><div class="gcards" id="gc"></div><div class="gonl" id="gonl"></div><p class="gnote">🎮 აირჩიე თამაში და ითამაშე კომპიუტერთან. სხვა ადამიანებთან ონლაინ თამაში რეგისტრაციის შემდეგ დაემატება. <small style="opacity:.5">· ვერსია v87 (17.12)</small></p></div>
 <div id="gjk" hidden></div>
 <div class="jdec k l" aria-hidden="true"><i>♠</i><i>♥</i><i>♦</i><i>♣</i><i>♠</i><i>♥</i></div><div class="jdec k r" aria-hidden="true"><i>♦</i><i>♣</i><i>♠</i><i>♥</i><i>♦</i><i>♣</i></div>
 <div class="jdec d l" aria-hidden="true"><i>&#x1F06F;</i><i>&#x1F07B;</i><i>&#x1F085;</i><i>&#x1F08B;</i><i>&#x1F090;</i><i>&#x1F074;</i></div><div class="jdec d r" aria-hidden="true"><i>&#x1F093;</i><i>&#x1F08A;</i><i>&#x1F07F;</i><i>&#x1F072;</i><i>&#x1F068;</i><i>&#x1F089;</i></div>
@@ -654,8 +662,8 @@ html:not(.ow) #adm,html:not(.ow) #adm2{display:none!important}
 <div id="gnar" hidden>
  <div class="dbar"><button class="dbtn" id="nback" type="button">← თამაშები</button><b class="dttl">🎲 ნარდი</b><span class="dchips" id="nchips"></span></div>
  <div id="nlob" hidden></div>
- <div id="ngm" hidden><div class="nw"><div class="npr" id="npr"></div><div class="ntb"><canvas id="ncv" width="1160" height="660"></canvas></div>
-  <div class="nside"><div class="blmsg" id="nmsg"></div><div class="blct"><button class="dbtn dnew" id="nroll" type="button" hidden>🎲 კამათლის სროლა</button><button class="dbtn dnew" id="nnew" type="button" hidden>▶ ახალი თამაში</button><button class="dbtn" id="nback2" type="button">← თამაშები</button></div></div></div></div>
+ <div id="ngm" hidden><div class="nlay" id="nlay"><div class="nsd nl" id="nbl"></div><div class="ntb"><div class="nmode" id="nmode"></div><canvas id="ncv" width="1160" height="660"></canvas>
+  <div class="nside"><div class="blmsg" id="nmsg"></div><div class="blct"><button class="dbtn dnew" id="nroll" type="button" hidden>🎲 კამათლის სროლა</button><button class="dbtn dnew" id="nnew" type="button" hidden>▶ ახალი თამაში</button><button class="dbtn" id="nback2" type="button">← თამაშები</button></div></div></div><div class="nsd nr" id="nbr"></div></div></div>
 </div>
 <div id="gbil" hidden>
  <div class="dbar"><button class="dbtn" id="blback" type="button">← თამაშები</button><b class="dttl">🎱 ბილიარდი</b><span class="dchips" id="blchips"></span></div>
@@ -1388,50 +1396,104 @@ function nEval(S,pl){const op=1-pl,sg=nSg(pl);let sc=(nPips(S,op)-nPips(S,pl))+S
 function nSeqs(S,pl,rem,acc,out,cap){if(out.length>=cap)return;const L=nLegal(S,pl,rem);if(!L.length){out.push({S,acc});return}
  const seen=new Set();for(const m of L){const key=m.f+"_"+m.t+"_"+m.d;if(seen.has(key))continue;seen.add(key);const T=nClone(S);nApply(T,pl,m);const r=rem.slice();r.splice(r.indexOf(m.d),1);nSeqs(T,pl,r,acc.concat([m]),out,cap)}}
 /* UI */
+let NSt=50,NSh=0,NShT="b",NLoop=0,NShTi=0;
+const NBD=[["კლასიკური ხე","#7a4a22","#5a3416","#b0301f","#e9cf9b",0,"#ffd23a","#2b170a"],
+ ["ნეონ ციანი","#0a1020","#05070f","#18e6ff","#ff3bd4",1,"#18e6ff","#07101c"],
+ ["მწვანე ფეტრი","#1f7a47","#0f4a2a","#e8c86a","#f3ecd0",0,"#e8c86a","#3a2410"],
+ ["შავი ოქრო","#17130d","#0a0806","#d4a72c","#4a4030",0,"#ffd23a","#050403"],
+ ["ნეონ იასამნისფერი","#140a2a","#080312","#b13cff","#22e0ff",1,"#b13cff","#12051f"],
+ ["ცისარტყელა","#0b0b16","#06060c","cyc","cyc",1,"#ff3bd4","#08070f"],
+ ["ადმინ მაგიდა 👑","#1c0b30","#0a0414","cyc","#ffe27a",1,"#ffd23a","#2a1500"]];
+const NCK=[["კლასიკური","#ffffff","#cfc8b4","#6a6a78","#15151a","#a89f86","#555",0,""],
+ ["წითელი და ლურჯი","#ff8a8a","#b01020","#8ab4ff","#1040b0","#ffd0d0","#c5d8ff",0,""],
+ ["ნეონი","#0a2a33","#041016","#33082b","#14040f","#18e6ff","#ff3bd4",1,""],
+ ["ოქრო და ვერცხლი","#fff6c0","#c9951a","#f2f2fa","#8a93a8","#8a5f0a","#555d70",0,""],
+ ["ბროლი","rgba(235,250,255,.92)","rgba(150,205,235,.85)","rgba(190,150,255,.92)","rgba(90,50,170,.88)","#ffffff","#e3d0ff",1,"glass"],
+ ["ცეცხლი და ზურმუხტი","#ffd27a","#d4400a","#a4ffd0","#0a8a4a","#fff2b0","#d8ffe8",1,""],
+ ["სამეფო 👑","#fff1a8","#c9951a","#5b2cc0","#2a0f70","#fffbe0","#ffe27a",1,"crown"]];
+const NSHP={b:[{i:0,r:0,p:0},{i:1,r:1,p:150},{i:2,r:2,p:300},{i:3,r:3,p:500},{i:4,r:4,p:800},{i:5,r:5,p:1200},{i:6,o:1}],c:[{i:0,r:0,p:0},{i:1,r:0,p:100},{i:2,r:1,p:150},{i:3,r:2,p:300},{i:4,r:3,p:500},{i:5,r:4,p:800},{i:6,o:1}]};
+const nOwn=()=>{try{return localStorage.getItem("ownv")==="1"}catch(e){return false}};
+const nHas=(k,i)=>{const it=NSHP[k].find(x=>x.i===i);if(!it)return false;if(it.o)return nOwn();return!it.p||!!((JK.nsh||{})[k]||{})[i]};
+const nSel=k=>{const v=JK[k==="b"?"nbd":"nck"],i=v==null?0:v;return nHas(k,i)?i:0};
+const nHue=o=>(Date.now()/18+o)%360;
 const NW_=1160,NH_=660,NX0=30,NBW=60,NPW=(1100-30*2-NBW)/12;
 const nSlotX=sx=>sx<6?NX0+sx*NPW:NX0+6*NPW+NBW+(sx-6)*NPW;
 const nGeo=a=>{const ab=a+1;if(ab>=13)return{sx:ab-13,top:true};return{sx:12-ab,top:false}};
 function nStack(S,a){const n=Math.abs(S.pts[a]),g=nGeo(a),x=nSlotX(g.sx)+NPW/2,r=Math.min(30,NPW/2-2),step=Math.min(2*r-1,(270-r)/Math.max(1,n-1)),res=[];
  for(let i=0;i<n;i++)res.push({x,y:g.top?30+r+i*step:NH_-30-r-i*step,r});return res}
-function nChk(ctx,x,y,r,pl,hl){const g=ctx.createRadialGradient(x-r*.3,y-r*.3,r*.1,x,y,r);if(pl){g.addColorStop(0,"#6a6a78");g.addColorStop(1,"#15151a")}else{g.addColorStop(0,"#fff");g.addColorStop(1,"#cfc8b4")}
- ctx.save();ctx.shadowColor=hl?"#ffd23a":"rgba(0,0,0,.5)";ctx.shadowBlur=hl?14:5;ctx.fillStyle=g;ctx.beginPath();ctx.arc(x,y,r,0,7);ctx.fill();ctx.restore();ctx.strokeStyle=pl?"#555":"#a89f86";ctx.lineWidth=2;ctx.beginPath();ctx.arc(x,y,r*.72,0,7);ctx.stroke();if(hl){ctx.strokeStyle="#ffd23a";ctx.lineWidth=3;ctx.beginPath();ctx.arc(x,y,r+2,0,7);ctx.stroke()}}
-function nDie(ctx,x,y,v,used){ctx.save();ctx.globalAlpha=used?.35:1;ctx.fillStyle="#fff";ctx.shadowColor="rgba(0,0,0,.6)";ctx.shadowBlur=6;ctx.beginPath();ctx.roundRect(x-22,y-22,44,44,9);ctx.fill();ctx.shadowBlur=0;ctx.fillStyle="#222";const P={1:[[0,0]],2:[[-1,-1],[1,1]],3:[[-1,-1],[0,0],[1,1]],4:[[-1,-1],[1,-1],[-1,1],[1,1]],5:[[-1,-1],[1,-1],[0,0],[-1,1],[1,1]],6:[[-1,-1],[1,-1],[-1,0],[1,0],[-1,1],[1,1]]};for(const [a,b] of P[v]){ctx.beginPath();ctx.arc(x+a*11,y+b*11,3.6,0,7);ctx.fill()}ctx.restore()}
-function nDraw(){const cv=$("ncv");if(!cv||!NS)return;const ctx=cv.getContext("2d"),S=NS;ctx.clearRect(0,0,NW_,NH_);
- ctx.fillStyle="#2b170a";ctx.beginPath();ctx.roundRect(0,0,1100,NH_,22);ctx.fill();ctx.fillStyle="#1a0d05";ctx.fillRect(NX0+6*NPW,18,NBW,NH_-36);
- const fl=ctx.createLinearGradient(0,0,1100,NH_);fl.addColorStop(0,"#7a4a22");fl.addColorStop(1,"#5a3416");ctx.fillStyle=fl;ctx.fillRect(NX0,22,6*NPW,NH_-44);ctx.fillRect(NX0+6*NPW+NBW,22,6*NPW,NH_-44);
- for(let a=0;a<24;a++){const g=nGeo(a),x=nSlotX(g.sx),dark=(g.sx%2===0)===g.top;ctx.fillStyle=dark?"#b0301f":"#e9cf9b";ctx.beginPath();if(g.top){ctx.moveTo(x+3,26);ctx.lineTo(x+NPW-3,26);ctx.lineTo(x+NPW/2,26+270)}else{ctx.moveTo(x+3,NH_-26);ctx.lineTo(x+NPW-3,NH_-26);ctx.lineTo(x+NPW/2,NH_-26-270)}ctx.closePath();ctx.fill()}
+function nChk(ctx,x,y,r,pl,hl,ci){const c=NCK[ci==null?nSel("c"):ci],t=Date.now()/1000;let A=pl?c[3]:c[1],Bc=pl?c[4]:c[2],ring=pl?c[6]:c[5];
+ const g=ctx.createRadialGradient(x-r*.3,y-r*.3,r*.1,x,y,r);g.addColorStop(0,A);g.addColorStop(1,Bc);
+ ctx.save();ctx.shadowColor=hl?"#ffd23a":c[7]?ring:"rgba(0,0,0,.5)";ctx.shadowBlur=hl?14:c[7]?8+5*Math.sin(t*3):5;ctx.fillStyle=g;ctx.beginPath();ctx.arc(x,y,r,0,7);ctx.fill();ctx.restore();
+ ctx.strokeStyle=ring;ctx.lineWidth=c[8]==="glass"?1.5:2.2;ctx.beginPath();ctx.arc(x,y,r*.72,0,7);ctx.stroke();
+ if(c[8]==="glass"){ctx.fillStyle="rgba(255,255,255,.55)";ctx.beginPath();ctx.ellipse(x-r*.3,y-r*.4,r*.28,r*.14,-.6,0,7);ctx.fill()}
+ if(c[8]==="crown"){ctx.fillStyle=pl?"#ffe27a":"#7a4a00";ctx.font="bold "+Math.round(r*1.0)+"px serif";ctx.textAlign="center";ctx.textBaseline="middle";ctx.fillText("♛",x,y+1)}
+ if(hl){ctx.strokeStyle="#ffd23a";ctx.lineWidth=3;ctx.beginPath();ctx.arc(x,y,r+2,0,7);ctx.stroke()}}
+function nBoard(ctx,bi){const B=NBD[bi],t=Date.now()/1000,neon=B[5];
+ ctx.fillStyle=B[7];ctx.beginPath();ctx.roundRect(0,0,1100,NH_,22);ctx.fill();
+ if(neon){ctx.save();ctx.shadowColor=B[6];ctx.shadowBlur=14+6*Math.sin(t*2.4);ctx.strokeStyle=B[6];ctx.lineWidth=3;ctx.beginPath();ctx.roundRect(4,4,1092,NH_-8,20);ctx.stroke();ctx.restore()}
+ ctx.fillStyle="#0c0603";ctx.fillRect(NX0+6*NPW,18,NBW,NH_-36);
+ const fl=ctx.createLinearGradient(0,0,1100,NH_);fl.addColorStop(0,B[1]);fl.addColorStop(1,B[2]);ctx.fillStyle=fl;ctx.fillRect(NX0,22,6*NPW,NH_-44);ctx.fillRect(NX0+6*NPW+NBW,22,6*NPW,NH_-44);
+ for(let a=0;a<24;a++){const g=nGeo(a),x=nSlotX(g.sx),dark=(g.sx%2===0)===g.top;let col=dark?B[3]:B[4];if(col==="cyc")col=`hsl(${nHue(a*15)},100%,${dark?52:62}%)`;
+  ctx.beginPath();if(g.top){ctx.moveTo(x+3,26);ctx.lineTo(x+NPW-3,26);ctx.lineTo(x+NPW/2,296)}else{ctx.moveTo(x+3,NH_-26);ctx.lineTo(x+NPW-3,NH_-26);ctx.lineTo(x+NPW/2,NH_-296)}ctx.closePath();
+  if(neon){ctx.save();ctx.globalAlpha=.22;ctx.fillStyle=col;ctx.fill();ctx.globalAlpha=1;ctx.shadowColor=col;ctx.shadowBlur=9;ctx.strokeStyle=col;ctx.lineWidth=2.4;ctx.stroke();ctx.restore()}else{ctx.fillStyle=col;ctx.fill()}}
+ if(neon){const sx=(t*260)%1500-200,sg=ctx.createLinearGradient(sx,0,sx+240,NH_);sg.addColorStop(0,"rgba(255,255,255,0)");sg.addColorStop(.5,"rgba(255,255,255,.09)");sg.addColorStop(1,"rgba(255,255,255,0)");ctx.fillStyle=sg;ctx.fillRect(0,0,1100,NH_)}}
+function nDraw(){const cv=$("ncv");if(!cv||!NS)return;const ctx=cv.getContext("2d"),S=NS;ctx.clearRect(0,0,NW_,NH_);nBoard(ctx,nSel("b"));
  ctx.fillStyle="rgba(255,255,255,.5)";ctx.font="bold 11px Arial";ctx.textAlign="center";for(let a=0;a<24;a++){const g=nGeo(a);ctx.fillText(String(a+1),nSlotX(g.sx)+NPW/2,g.top?18:NH_-10)}
  const legal=NSel!==null&&S.turn===0&&S.rolled?nLegal(S,0,S.rem).filter(m=>m.f===NSel):[],srcs=S.turn===0&&S.rolled&&!NBusy?new Set(nLegal(S,0,S.rem).map(m=>m.f)):new Set();
  for(let a=0;a<24;a++){if(!S.pts[a])continue;const pl=S.pts[a]>0?0:1;nStack(S,a).forEach((c,i,arr)=>nChk(ctx,c.x,c.y,c.r,pl,pl===0&&srcs.has(a)&&i===arr.length-1&&NSel===a))}
  if(NM==="s"){for(let pl=0;pl<2;pl++)for(let i=0;i<S.bar[pl];i++){const x=NX0+6*NPW+NBW/2,y=pl?NH_/2-36-i*26:NH_/2+36+i*26;nChk(ctx,x,y,24,pl,pl===0&&NSel===-1&&i===S.bar[0]-1)}}
  for(const m of legal){if(m.t===-2){ctx.fillStyle="rgba(255,210,58,.45)";ctx.fillRect(1100,NH_/2+6,60,NH_/2-12)}else{const g=nGeo(m.t),n=Math.abs(S.pts[m.t]),x=nSlotX(g.sx)+NPW/2,y=g.top?30+30+n*34:NH_-30-30-n*34;ctx.fillStyle="rgba(255,210,58,.8)";ctx.beginPath();ctx.arc(x,Math.max(50,Math.min(NH_-50,y)),13,0,7);ctx.fill()}}
  ctx.fillStyle="#1d0f06";ctx.fillRect(1100,0,60,NH_);ctx.fillStyle="rgba(255,255,255,.08)";ctx.fillRect(1100,6,54,NH_/2-12);ctx.fillRect(1100,NH_/2+6,54,NH_/2-12);
- for(let pl=0;pl<2;pl++)for(let i=0;i<S.off[pl];i++){const y=pl?14+i*12:NH_-14-i*12-10;ctx.fillStyle=NC(pl);ctx.fillRect(1106,y,42,9);ctx.strokeStyle="#888";ctx.strokeRect(1106,y,42,9)}
- const dv=S.dice,cx=NX0+6*NPW+NBW+3*NPW,cy=NH_/2;if(dv.length){const sh=S.rolling?1:0;const used=dv.map((d,i)=>false);let rm=S.rem.slice();dv.forEach((d,i)=>{const k=rm.indexOf(d);if(k>=0)rm.splice(k,1);else used[i]=true});const n=Math.min(dv.length,4);dv.slice(0,4).forEach((d,i)=>nDie(ctx,cx+(i-(n-1)/2)*52,cy+(sh?(Math.random()-.5)*8:0),S.rolling?1+Math.floor(Math.random()*6):d,used[i]))}
+ for(let pl=0;pl<2;pl++)for(let i=0;i<S.off[pl];i++){const y=pl?14+i*12:NH_-14-i*12-10;ctx.fillStyle=pl?NCK[nSel("c")][3]:NCK[nSel("c")][1];ctx.fillRect(1106,y,42,9);ctx.strokeStyle="#888";ctx.strokeRect(1106,y,42,9)}
+ const dv=S.dice,cx=NX0+6*NPW+NBW+3*NPW,cy=NH_/2;if(dv.length){const used=dv.map(()=>false);let rm=S.rem.slice();dv.forEach((d,i)=>{const k=rm.indexOf(d);if(k>=0)rm.splice(k,1);else used[i]=true});const n=Math.min(dv.length,4);dv.slice(0,4).forEach((d,i)=>nDie(ctx,cx+(i-(n-1)/2)*52,cy+(S.rolling?(Math.random()-.5)*10:0),S.rolling?1+Math.floor(Math.random()*6):d,used[i]))}
  else if(S.turn===0&&!S.over){ctx.fillStyle="rgba(255,255,255,.75)";ctx.font="bold 22px 'Noto Sans Georgian',Arial";ctx.textAlign="center";ctx.fillText("🎲 დააჭირე კამათლის სასროლად",cx,cy)}}
-function nUi(){const S=NS;if(!S)return;$("nmsg").innerHTML=S.msg;$("nroll").hidden=!(S.turn===0&&!S.rolled&&!S.over&&!NBusy);$("nnew").hidden=!S.over;
- $("npr").innerHTML=`<span class="${S.turn===0&&!S.over?"on":""}">⚪ შენ · მოხსნილი ${S.off[0]}/15${NM==="s"&&S.bar[0]?" · ბარზე "+S.bar[0]:""}</span><span>${NM==="s"?"მოკლე":"გრძელი"} ნარდი</span><span class="${S.turn===1&&!S.over?"on":""}">⚫ კომპიუტერი · ${S.off[1]}/15${NM==="s"&&S.bar[1]?" · ბარზე "+S.bar[1]:""}</span>`;nDraw()}
-function nRoll(){const S=NS;if(!S||S.rolled||S.over||NBusy)return;gs("tick");NBusy=true;S.rolling=true;S.dice=[1,1];nUi();let k=0;const iv=setInterval(()=>{nDraw();if(++k>=7){clearInterval(iv);S.rolling=false;const a=1+Math.floor(Math.random()*6),b=1+Math.floor(Math.random()*6);S.dice=a===b?[a,a,a,a]:[a,b];S.rem=S.dice.slice();S.rolled=true;S.d0=a===b?a:null;NBusy=false;nAfterRoll()}},70)}
+function nDie(ctx,x,y,v,used){ctx.save();ctx.globalAlpha=used?.35:1;ctx.fillStyle="#fff";ctx.shadowColor="rgba(0,0,0,.6)";ctx.shadowBlur=6;ctx.beginPath();ctx.roundRect(x-22,y-22,44,44,9);ctx.fill();ctx.shadowBlur=0;ctx.fillStyle="#222";const P={1:[[0,0]],2:[[-1,-1],[1,1]],3:[[-1,-1],[0,0],[1,1]],4:[[-1,-1],[1,-1],[-1,1],[1,1]],5:[[-1,-1],[1,-1],[0,0],[-1,1],[1,1]],6:[[-1,-1],[1,-1],[-1,0],[1,0],[-1,1],[1,1]]};for(const [a,b] of P[v]){ctx.beginPath();ctx.arc(x+a*11,y+b*11,3.6,0,7);ctx.fill()}ctx.restore()}
+/* sounds */
+let nNb=null;
+function nSnd(k){if(!sfxOn)return;try{sac=sac||new(window.AudioContext||window.webkitAudioContext)();if(sac.state==="suspended")sac.resume();const t=sac.currentTime;
+ if(!nNb){nNb=sac.createBuffer(1,sac.sampleRate*.2,sac.sampleRate);const d=nNb.getChannelData(0);for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1}
+ const click=(t0,f,q,v,dur)=>{const s=sac.createBufferSource(),fl=sac.createBiquadFilter(),g=sac.createGain();s.buffer=nNb;fl.type="bandpass";fl.frequency.value=f;fl.Q.value=q;g.gain.setValueAtTime(v,t0);g.gain.exponentialRampToValueAtTime(.001,t0+dur);s.connect(fl);fl.connect(g);g.connect(sac.destination);s.start(t0,Math.random()*.05,dur+.02)};
+ const thud=(t0,f,v)=>{const o=sac.createOscillator(),g=sac.createGain();o.type="sine";o.frequency.setValueAtTime(f,t0);o.frequency.exponentialRampToValueAtTime(f*.5,t0+.09);g.gain.setValueAtTime(v,t0);g.gain.exponentialRampToValueAtTime(.001,t0+.11);o.connect(g);g.connect(sac.destination);o.start(t0);o.stop(t0+.12)};
+ if(k==="dice"){for(let i=0;i<11;i++){const t0=t+i*.05+Math.random()*.02;click(t0,1600+Math.random()*1800,3+Math.random()*4,.32*(1-i/16),.03)}[[.56,900],[.66,740]].forEach(([d,f])=>{thud(t+d,f,.3);click(t+d,2200,2,.3,.04)})}
+ else if(k==="tok"){thud(t,330,.28);click(t,1800,3,.25,.03)}
+ else if(k==="off"){thud(t,240,.3);click(t,900,2,.25,.05)}}catch(e){}}
+/* banners */
+function nBan(){const S=NS;if(!S)return;const B=NBD[nSel("b")],ac=B[6];$("nlay").style.setProperty("--ac",ac);
+ const mk=(pl)=>{const act=S.turn===pl&&!S.over,ck=`<canvas class="nbck" width="76" height="76" data-pl="${pl}"></canvas>`;
+  return `<div class="nban${act?" act":""}"><div class="nbor">✦ ✦ ✦</div>${pl?`<div class="nbot">🤖</div>`:jAv(" lg")}<b class="nbn">${pl?"კომპიუტერი":"შენ"}</b><small>${pl?["მარტივი","საშუალო","რთული"][NDf]:JR[jRank()][0]}</small>${ck}
+  <div class="nbst"><span>მოხსნილი</span><b>${S.off[pl]} / 15</b></div>${NM==="s"?`<div class="nbst"><span>ბარზე</span><b>${S.bar[pl]}</b></div>`:""}<div class="nbst"><span>ფსონი</span><b>${NSt?"🪙 "+NSt:"ვარჯიში"}</b></div><div class="nbor">🎲 ✦ 🎲</div></div>`};
+ $("nbl").innerHTML=mk(0);$("nbr").innerHTML=mk(1);document.querySelectorAll(".nbck").forEach(c=>{const x=c.getContext("2d");x.clearRect(0,0,76,76);nChk(x,38,38,30,+c.dataset.pl,false)})}
+function nUi(){const S=NS;if(!S)return;$("nmsg").innerHTML=S.msg;$("nroll").hidden=!(S.turn===0&&!S.rolled&&!S.over&&!NBusy);$("nnew").hidden=!S.over;$("nmode").textContent=(NM==="s"?"მოკლე":"გრძელი")+" ნარდი";nBan();nDraw()}
+function nRoll(){const S=NS;if(!S||S.rolled||S.over||NBusy)return;NBusy=true;S.rolling=true;S.dice=[1,1];nSnd("dice");nUi();let k=0;const iv=setInterval(()=>{nDraw();if(++k>=8){clearInterval(iv);S.rolling=false;const a=1+Math.floor(Math.random()*6),b=1+Math.floor(Math.random()*6);S.dice=a===b?[a,a,a,a]:[a,b];S.rem=S.dice.slice();S.rolled=true;S.d0=a===b?a:null;NBusy=false;nAfterRoll()}},70)}
 function nAfterRoll(){const S=NS,pl=S.turn,L=nLegal(S,pl,S.rem);if(!L.length){S.msg=pl?"კომპიუტერს სვლა არ აქვს.":"სვლა არ გაქვს.";nUi();NBusy=true;NTi=setTimeout(()=>{NBusy=false;nEndTurn()},1300);return}
  S.msg=pl?"კომპიუტერი ფიქრობს…":"გააკეთე სვლა — დააჭირე ქვას, მერე ადგილს.";nUi();if(pl)nAi()}
 function nEndTurn(){const S=NS;S.first[S.turn]=0;S.head[S.turn]=0;S.turn=1-S.turn;S.dice=[];S.rem=[];S.rolled=false;S.d0=null;NSel=null;S.msg=S.turn?"კომპიუტერის სვლაა.":"შენი სვლაა — ესროლე კამათელი.";nUi();if(S.turn===1){NBusy=true;NTi=setTimeout(()=>{NBusy=false;nRoll()},700)}}
 function nCheckWin(){const S=NS;for(let pl=0;pl<2;pl++)if(S.off[pl]>=15){S.over=true;NBusy=false;const win=pl===0;let m=win?"🏆 შენ გაიმარჯვე!":"კომპიუტერმა გაიმარჯვა.";
-  if(win){JK.coins+=50;if(JK.lt==="rate")JK.rat+=15;pts+=5;updProf();m+=" +50 🪙 · +5 საიტის ქულა";gs("fan");try{fwStart(5000)}catch(e){}}else{if(JK.lt==="rate")JK.rat=Math.max(0,JK.rat-3);gs("lose")}
-  jSave();S.msg=m;nUi();return true}return false}
-function nPlay(pl,m){const S=NS;nApply(S,pl,m);const r=S.rem.indexOf(m.d);S.rem.splice(r,1);gs("tick");NSel=null;if(nCheckWin())return;
+  if(win){JK.coins+=NSt;if(JK.lt==="rate")JK.rat+=15;pts+=5;updProf();m+=` ${NSt?"+"+NSt+" 🪙 · ":""}+5 საიტის ქულა`;gs("fan");try{fwStart(5000)}catch(e){}}else{JK.coins=Math.max(0,JK.coins-NSt);if(JK.lt==="rate")JK.rat=Math.max(0,JK.rat-3);m+=NSt?` −${NSt} 🪙`:"";gs("lose")}
+  jSave();S.msg=m;nUi();$("nchips").innerHTML=`${jAv(" sm")}<span>🪙 ${JK.coins}</span>`;return true}return false}
+function nPlay(pl,m){const S=NS;nApply(S,pl,m);const r=S.rem.indexOf(m.d);S.rem.splice(r,1);nSnd(m.t===-2?"off":"tok");NSel=null;if(nCheckWin())return;
  if(!S.rem.length||!nLegal(S,pl,S.rem).length){S.msg=S.rem.length&&!pl?"სხვა სვლა აღარ გაქვს.":S.msg;nUi();NBusy=true;NTi=setTimeout(()=>{NBusy=false;nEndTurn()},pl?500:S.rem.length?900:350)}else nUi()}
 function nAi(){const S=NS;NBusy=true;NTi=setTimeout(()=>{const out=[];nSeqs(nClone(S),1,S.rem.slice(),[],out,500);if(!out.length){NBusy=false;nEndTurn();return}
   let pick;if(NDf===0)pick=out[Math.floor(Math.random()*out.length)];else{out.forEach(o=>o.sc=nEval(o.S,1)+(NDf===1?Math.random()*14:0));out.sort((a,b)=>b.sc-a.sc);pick=out[0]}
-  const seq=pick.acc;let i=0;const step=()=>{if(!NS||NS!==S)return;if(i>=seq.length){NBusy=false;if(!S.over)nEndTurn();return}nApply(S,1,seq[i]);const r=S.rem.indexOf(seq[i].d);if(r>=0)S.rem.splice(r,1);i++;gs("tick");nDraw();if(nCheckWin())return;NTi=setTimeout(step,520)};step()},600)}
-function nStart(){clearTimeout(NTi);NBusy=false;NSel=null;NS=nNew();NS.msg="შენი სვლაა — ესროლე კამათელი.";$("nlob").hidden=true;$("ngm").hidden=false;nUi()}
-function nLobby(){clearTimeout(NTi);NS=null;NBusy=false;$("ngm").hidden=true;const L=$("nlob");L.hidden=false;const df=NDf;
- $("nchips").innerHTML=`${jAv(" sm")}<span>🪙 ${JK.coins}</span>`;
- L.innerHTML=`<div class="dlobx"><h3>🎲 აირჩიე ნარდი</h3><div class="blgames" style="grid-template-columns:repeat(2,1fr)">${[["s","მოკლე ნარდი","15 ქვა · ბურთის გატანა · ბარი"],["l","გრძელი ნარდი","ქვები ერთი მხრიდან · გატანა არ არის"]].map(g=>`<button type="button" class="blg${NM===g[0]?" sel":""}" data-nm="${g[0]}"><i>${g[0]==="s"?"⚀":"⚅"}</i><b>${g[1]}</b><small>${g[2]}</small></button>`).join("")}</div>
+  const seq=pick.acc;let i=0;const step=()=>{if(!NS||NS!==S)return;if(i>=seq.length){NBusy=false;if(!S.over)nEndTurn();return}nApply(S,1,seq[i]);const r=S.rem.indexOf(seq[i].d);if(r>=0)S.rem.splice(r,1);nSnd(seq[i].t===-2?"off":"tok");i++;nUi();if(nCheckWin())return;NTi=setTimeout(step,520)};step()},600)}
+function nStop(){clearTimeout(NTi);clearInterval(NLoop);clearInterval(NShTi);NLoop=0;NShTi=0}
+function nStart(){nStop();NBusy=false;NSel=null;if(NSt>JK.coins)NSt=0;NS=nNew();NS.msg="შენი სვლაა — ესროლე კამათელი.";$("nlob").hidden=true;$("ngm").hidden=false;nUi();NLoop=setInterval(()=>{if(NS)nDraw();else nStop()},60)}
+const NSTK=[0,50,100,250,500,750,1000,1500,3000,5000];
+function nShop(L){const T=[["b","🎲 ფიცარი"],["c","⚪ ქვები"]],k=NShT,sel=nSel(k),rk=jRank(),nm=k==="b"?NBD:NCK;
+ L.innerHTML=`<div class="dlobx"><div class="jlt" style="margin:0 0 10px"><button type="button" data-nsh="close">← უკან</button>${T.map(x=>`<button type="button" data-nsh="tab" data-k="${x[0]}" class="${k===x[0]?"on":""}">${x[1]}</button>`).join("")}</div><p class="jnote" style="margin:0 0 12px">🛒 ნარდის მაღაზია · 🪙 ${JK.coins} · 🏅 ${JR[rk][0]}</p><div class="bshg">${NSHP[k].map(it=>{const i=it.i,own=nHas(k,i),on=sel===i;let act;
+  if(on)act='<span class="bsok">✔ აირჩეულია</span>';else if(own)act=`<button type="button" class="bsb" data-nsh="eq" data-k="${k}" data-i="${i}">არჩევა</button>`;else if(it.o)act='<span class="bsl">🔒 მხოლოდ მფლობელისთვის</span>';else if(rk<it.r)act=`<span class="bsl">🔒 წოდება: ${JR[it.r][0]}</span>`;else act=`<button type="button" class="bsb" data-nsh="buy" data-k="${k}" data-i="${i}" ${JK.coins<it.p?"disabled":""}>🪙 ${it.p}</button>`;
+  return `<div class="bshc${on?" on":""}${it.o?" ow":""}"><canvas class="nspv" width="${k==="b"?232:232}" height="${k==="b"?136:64}" data-k="${k}" data-i="${i}"></canvas><b>${nm[i][0]}</b>${!it.o&&it.r?`<small class="bsl">წოდება: ${JR[it.r][0]}</small>`:""}${act}</div>`}).join("")}</div></div>`;
+ const dr=()=>{L.querySelectorAll(".nspv").forEach(c=>{const x=c.getContext("2d");x.setTransform(1,0,0,1,0,0);x.clearRect(0,0,c.width,c.height);if(c.dataset.k==="b"){x.scale(232/1100,136/660);nBoard(x,+c.dataset.i);for(let q=0;q<5;q++){nChk(x,NX0+NPW/2,60+q*50,26,0,false,nSel("c"));nChk(x,nSlotX(11)+NPW/2,NH_-60-q*50,26,1,false,nSel("c"))}}else{nChk(x,58,32,26,0,false,+c.dataset.i);nChk(x,116,32,26,1,false,+c.dataset.i);nChk(x,174,32,26,0,false,+c.dataset.i)}})};dr();clearInterval(NShTi);NShTi=setInterval(()=>{if(!NSh||L.hidden||!L.isConnected){clearInterval(NShTi);return}dr()},70)}
+function nLobby(){nStop();NS=null;NBusy=false;$("ngm").hidden=true;const L=$("nlob");L.hidden=false;const df=NDf;$("nchips").innerHTML=`${jAv(" sm")}<span>🪙 ${JK.coins}</span>`;if(NSt>JK.coins)NSt=0;
+ if(NSh){nShop(L);return}
+ L.innerHTML=`<div class="dlobx"><h3>🎲 აირჩიე ნარდი</h3><div class="blgames" style="grid-template-columns:repeat(2,1fr)">${[["s","მოკლე ნარდი","15 ქვა · ბარი · ქვების გატანა"],["l","გრძელი ნარდი","ერთი მხრიდან იწყებს · ბარი არ არის"]].map(g=>`<button type="button" class="blg${NM===g[0]?" sel":""}" data-nm="${g[0]}"><i>${g[0]==="s"?"⚀":"⚅"}</i><b>${g[1]}</b><small>${g[2]}</small></button>`).join("")}</div>
+ <h3 style="margin-top:18px">🪙 აირჩიე ფსონი</h3><div class="nchips">${NSTK.map(v=>`<button type="button" class="nchip${NSt===v?" on":""}" data-nst="${v}" ${v>JK.coins?"disabled":""}>${v||"0"}</button>`).join("")}</div><p class="jnote" style="margin:6px 0 0;text-align:center">${NSt?`მოგებისას +${NSt} 🪙 · წაგებისას −${NSt} 🪙`:"ვარჯიში: მონეტა არ იხარჯება და არ იმატებს"}</p>
  <h3 style="margin-top:18px">🤖 კომპიუტერის დონე</h3><div class="jlt" style="margin:8px 0 0">${["მარტივი","საშუალო","რთული"].map((d,i)=>`<button type="button" data-ndf="${i}" class="${df===i?"on":""}">${d}</button>`).join("")}</div>
- <div class="jlt" style="margin-top:20px"><button class="jplay on" id="ngo" type="button">▶ თამაშის დაწყება კომპიუტერთან</button></div>
- <p class="jnote" style="text-align:center">მოგებისას +50 🪙. ონლაინ მოწინააღმდეგე — რეგისტრაციის შემდეგ.</p></div>`}
-$("nlob").onclick=e=>{const m=e.target.closest("[data-nm]");if(m){gs("tick");NM=m.dataset.nm;nLobby();return}const d=e.target.closest("[data-ndf]");if(d){NDf=+d.dataset.ndf;nLobby();return}if(e.target.closest("#ngo")){gs("tick");nStart()}};
-$("nback").onclick=$("nback2").onclick=()=>{clearTimeout(NTi);NS=null;$("gnar").hidden=true;$("ghub").hidden=false;scrollTo(0,0)};
+ <div class="jlt" style="margin-top:16px"><button type="button" class="on" data-nsh="open">🛒 მაღაზია — ფიცარი · ქვები</button></div>
+ <div class="jlt" style="margin-top:16px"><button class="jplay on" id="ngo" type="button">▶ თამაშის დაწყება კომპიუტერთან</button></div></div>`}
+$("nlob").onclick=e=>{const sh=e.target.closest("[data-nsh]");if(sh){const a=sh.dataset.nsh;gs("tick");if(a==="open"){NSh=1;NShT="b"}else if(a==="close")NSh=0;else if(a==="tab")NShT=sh.dataset.k;else if(a==="eq"){JK[sh.dataset.k==="b"?"nbd":"nck"]=+sh.dataset.i;jSave()}else if(a==="buy"){const k=sh.dataset.k,i=+sh.dataset.i,it=NSHP[k].find(x=>x.i===i),rk=jRank();if(it&&!it.o&&rk>=it.r&&JK.coins>=it.p){JK.coins-=it.p;JK.nsh=JK.nsh||{b:{},c:{}};(JK.nsh[k]=JK.nsh[k]||{})[i]=1;JK[k==="b"?"nbd":"nck"]=i;jSave();gs("fan")}}$("nchips").innerHTML=`${jAv(" sm")}<span>🪙 ${JK.coins}</span>`;nLobby();return}
+ const m=e.target.closest("[data-nm]");if(m){gs("tick");NM=m.dataset.nm;nLobby();return}const d=e.target.closest("[data-ndf]");if(d){NDf=+d.dataset.ndf;nLobby();return}const st=e.target.closest("[data-nst]");if(st&&!st.disabled){gs("tick");NSt=+st.dataset.nst;nLobby();return}if(e.target.closest("#ngo")){gs("tick");nStart()}};
+$("nback").onclick=$("nback2").onclick=()=>{nStop();NS=null;NSh=0;$("gnar").hidden=true;$("ghub").hidden=false;scrollTo(0,0)};
 $("nnew").onclick=()=>{gs("tick");nLobby()};$("nroll").onclick=nRoll;
 $("ncv").addEventListener("pointerdown",e=>{const S=NS;if(!S||S.over||S.turn!==0||NBusy)return;const r=$("ncv").getBoundingClientRect(),x=(e.clientX-r.left)/r.width*NW_,y=(e.clientY-r.top)/r.height*NH_;
  if(!S.rolled){nRoll();return}
@@ -1720,7 +1782,7 @@ try{if(window.top!==window){let _l=-1;const _f=()=>{const v=$("ghub").hidden?1:0
 if(window.top===window){const a=document.createElement("a");a.href="beqa.html#home";a.textContent="🏠 მთავარ გვერდზე";a.style.cssText="position:fixed;top:10px;left:10px;z-index:99;background:#1a0836;color:#fff;border:2px solid #b13cff;border-radius:20px;padding:8px 16px;font-weight:700;text-decoration:none;box-shadow:0 0 14px #b13cff88";document.body.appendChild(a);document.querySelector("main").style.paddingTop="56px"}
 /* games2.html: opens billiards directly; back goes to games.html */
 (function(){$("ghub").hidden=true;$("gbil").hidden=false;bLobby();const back=()=>{location.href="games.html?t="+Date.now()+"#games"};$("blback").onclick=$("blback2").onclick=back;
-document.body.insertAdjacentHTML("beforeend",'<p style="position:fixed;right:10px;bottom:4px;z-index:60;pointer-events:none;opacity:.75;font-size:12px;margin:0;padding:2px 8px;border-radius:8px;background:rgba(0,0,0,.55);color:#cfe">ბილიარდი · ვერსია '+"v86"+' (17.12)</p>');try{if(window.top!==window)parent.postMessage({gfs:1},"*")}catch(e){}})();
+document.body.insertAdjacentHTML("beforeend",'<p style="position:fixed;right:10px;bottom:4px;z-index:60;pointer-events:none;opacity:.75;font-size:12px;margin:0;padding:2px 8px;border-radius:8px;background:rgba(0,0,0,.55);color:#cfe">ბილიარდი · ვერსია '+"v87"+' (17.12)</p>');try{if(window.top!==window)parent.postMessage({gfs:1},"*")}catch(e){}})();
 </script>
 </body>
 </html>
