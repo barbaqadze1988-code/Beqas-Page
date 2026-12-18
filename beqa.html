@@ -892,7 +892,7 @@ html:not(.ow) #adm,html:not(.ow) #adm2{display:none!important}
 </head>
 <body data-v="home">
 <aside><div class="logo">Beqa's Page ✣</div>
-<nav><a href="#home" data-v="home">მთავარი</a><a href="#music" data-v="music">მუსიკა</a><a href="#poetry" data-v="poetry">პოეზია</a><a href="#movies" data-v="movies">ფილმები</a><a href="#games" data-v="games">თამაშები</a><a href="#forum" data-v="forum">ფორუმი</a><a href="#church" data-v="church">საეკლესიო</a><a href="javascript:void(0)" id="chbtn" style="--c:#ff4d8d">💬 ჩატი<span id="chbd" hidden></span></a></nav><button class="adm" id="adm">⚙ საადმინო</button><div class="ownver">ვერსია v190</div></aside>
+<nav><a href="#home" data-v="home">მთავარი</a><a href="#music" data-v="music">მუსიკა</a><a href="#poetry" data-v="poetry">პოეზია</a><a href="#movies" data-v="movies">ფილმები</a><a href="#games" data-v="games">თამაშები</a><a href="#forum" data-v="forum">ფორუმი</a><a href="#church" data-v="church">საეკლესიო</a><a href="javascript:void(0)" id="chbtn" style="--c:#ff4d8d">💬 ჩატი<span id="chbd" hidden></span></a></nav><button class="adm" id="adm">⚙ საადმინო</button><div class="ownver">ვერსია v194</div></aside>
 <main>
 <div class="gtop"><input id="gs" type="search" placeholder="ძებნა..." aria-label="ძებნა"><button class="sfxb" id="adm2" aria-label="პანელი" title="პანელი">⚙</button>
 <select id="lsel" class="lsel" aria-label="ენა / Language"></select><button id="sfxb" class="sfxb" aria-label="ხმოვანი ეფექტები">🔔</button><button id="rgbtn" class="sfxb" aria-label="შესვლა / რეგისტრაცია" title="შესვლა / რეგისტრაცია">🔑</button><div class="pr"><button id="pbtn" aria-expanded="false"><span class="av" id="pav">ს</span><span class="nm"><span id="pnm">სტუმარი</span><small><span id="rk">ახალბედა</span>, <span id="pt">0</span> ქულა</small></span></button>
@@ -934,7 +934,7 @@ html:not(.ow) #adm,html:not(.ow) #adm2{display:none!important}
 <div class="slider" id="sl"></div>
 <div class="pcats" id="cl" hidden style="display:none"></div>
 <div class="pw2"><div class="pill pn"><b>♥</b><span>პოეზიის სამყარო</span><em></em></div><div id="ps"></div>
-<div class="pg" id="pgn"></div></div>
+<div class="pg" id="ppgn"></div></div>
 </section>
 
 <section class="view" id="forum"><div class="mcols mcm"><div><div class="menu" id="fc"></div></div><div id="fb"></div></div></section>
@@ -1010,7 +1010,7 @@ const cols=[["--cy","#0b3a44,#143c5a","🌸"],["--ye","#3a2a00,#5a1f2f","🔥"],
 let T=[{t:"პირველი სიმღერა",a:"შემსრულებელი",e:"🌸",c:"ქართული"},{t:"მეორე სიმღერა",a:"შემსრულებელი",e:"🔥",c:"ქართული"},{t:"მესამე სიმღერა",a:"შემსრულებელი",e:"🌹",c:"უცხოური"},{t:"მეოთხე სიმღერა",a:"შემსრულებელი",e:"🌼",c:"რუსული"}];
 let cur=0,au=$("au"),q="",man=false,fmt=s=>isFinite(s)?String(Math.floor(s/60)).padStart(2,"0")+":"+String(Math.floor(s%60)).padStart(2,"0"):"00:00";
 const COL=["--pk","--cy","--gr","--ye","--or"],EM=["✒️","💬","📖","🎙️","❤️","🌿","🥂","♾️","📜","🌼"];
-let CATS={music:["მუსიკები","ქართული","რუსული","უცხოური"],poetry:["ლექსები","სტატუსები","ისტორიები","ჩანაწერები","ბუნების საოცრებები","სიტყვები სამარადისოდ რჩება"],forum:["ზოგადი","მუსიკა","პოეზია","თამაშები"],church:["Beqa's Page ✣","დღესასწაულები","სხვა"]};
+let CATS={music:["მუსიკები","ქართული","რუსული","უცხოური"],poetry:["ლექსები","ისტორიები","სტატუსები","ჩანაწერები","სიტყვები სამარადისოდ რჩება","ბუნების საოცრებები"],forum:["ზოგადი","მუსიკა","პოეზია","თამაშები"],church:["Beqa's Page ✣","დღესასწაულები","სხვა"]};
 try{const s=JSON.parse(localStorage.getItem("cats")||"null");if(s)for(const k in CATS)if(Array.isArray(s[k])&&s[k].length)CATS[k]=s[k].map(String)}catch(e){}
 let mcat="";
 const getC=()=>CATS.poetry.map((n,i)=>[n,EM[i%EM.length]]),getFC=()=>[["ყველა"]].concat(CATS.forum.map(n=>[n]));
@@ -1045,7 +1045,7 @@ $("fi").onchange=e=>{[...e.target.files].forEach(f=>{T.push({t:f.name.replace(/\
 rend();
 /* poetry */
 const C=[["ლექსები","✒️"],["სტატუსები","💬"],["ისტორიები","📖"],["ჩანაწერები","🎙️"],["ბუნების საოცრებები","🌿"],["სიტყვები სამარადისოდ რჩება","♾️"]];
-const P=[["ფიქრებისა და ნაბიჯების ექო!","ლექსები","ქალაქში წვიმდა, ადამიანებს სახლებში რომ მალავს...",40,1,"#3a6ea5,#c46a8a","🌧️"],["სიყვარული არ კვდება!","ისტორიები","ამბობდნენ, რომ მათი სიყვარული გვაჩვენებს შემოდგომას...",39,0,"#2fa6c4,#e0558a","💞"],["გაზაფხულის ლექსი (ტესტი)","ლექსები","გაზაფხულმა ფანჯარა შემოაღო და სიმღერა შემოიტანა...",15,0,"#3aa66b,#c4e03a","🌸"],["დღევანდელი სტატუსი (ტესტი)","სტატუსები","ზოგჯერ სიჩუმე ყველაზე ხმამაღალი პასუხია.",8,0,"#6a4be0,#18c8ff","💬"],["მეორე სტატუსი (ტესტი)","სტატუსები","ბედნიერება პატარა წუთებისგან შედგება.",5,0,"#e0558a,#ffb13a","✨"],["თუ გიყვარს, გაუშვი","ჩანაწერები","ტრაგიკული ისტორია იმის შესახებ, რომ საჭიროა ადამიანის გაშვება...",27,1,"#6b5a4a,#9a6a8a","☂️"],["ძველი ფოტო (ტესტი)","ისტორიები","სხვენში ძველი ფოტო ვიპოვე და მთელი ბავშვობა გამახსენდა...",11,0,"#5a4a3a,#c49a5a","📷"],["ხმოვანი ჩანაწერი (ტესტი)","ჩანაწერები","აქ ჩაემატება ხმოვანი ჩანაწერი, ლექსის კითხვა ავტორის ხმით.",9,0,"#7a2a6a,#ff3fa4","🎙️"],["დღიურის ფურცელი (ტესტი)","ჩანაწერები","დღეს ძალიან ლამაზი მზის ჩასვლა იყო...",6,0,"#2a4a7a,#ff8a3a","📓"],["ნახე თუ რამდენად საოცარია ბუნება","ბუნების საოცრებები","ტექსტი აქ ჩაემატება...",12,0,"#2a7a4a,#c4c43a","🌿"],["მთის ლექსი (ტესტი)","ბუნების საოცრებები","მთები ღრუბლებს ეხუტებიან და დილას ელოდებიან...",7,0,"#2a6a8a,#7ae0c4","⛰️"],["სიტყვები სამარადისოდ (ტესტი)","სიტყვები სამარადისოდ რჩება","ზოგი სიტყვა წლებს უძლებს და გულში რჩება სამუდამოდ.",10,0,"#4a3a8a,#ffd23a","♾️"],["სიტყვა გულიდან (ტესტი)","სიტყვები სამარადისოდ რჩება","კარგი სიტყვა ყველაზე იაფი და ყველაზე ძვირფასი საჩუქარია.",3,0,"#5a3a8a,#18e6ff","💬"],["სიტყვა, რომელიც არ ძველდება (ტესტი)","სიტყვები სამარადისოდ რჩება","სიყვარული და მადლი ყველა დროში ერთნაირად ჟღერს.",2,0,"#2a5a8a,#ff9a3a","🌟"],["სტატუსი დილისთვის (ტესტი)","სტატუსები","დილა მშვიდობისა! დღეს ყველაფერი კარგად იქნება.",4,0,"#e07a3a,#ffd23a","☀️"],["სტატუსი საღამოსთვის (ტესტი)","სტატუსები","დღე დასრულდა, მადლობა ყველაფერისთვის.",3,0,"#2a2a6a,#b13cff","🌙"],["ბრძნული სიტყვა (ტესტი)","სიტყვები სამარადისოდ რჩება","ვინც სიყვარულით დათესა, სიყვარულსაც მოიმკის.",4,0,"#3a3a6a,#e0558a","🕊️"]];
+const P=[["ფიქრებისა და ნაბიჯების ექო!","ლექსები","ქალაქში წვიმდა, ადამიანებს სახლებში რომ მალავს...",40,1,"#3a6ea5,#c46a8a","🌧️"],["სიყვარული არ კვდება!","ისტორიები","ამბობდნენ, რომ მათი სიყვარული გვაჩვენებს შემოდგომას...",39,0,"#2fa6c4,#e0558a","💞"],["დღევანდელი სტატუსი (ტესტი)","სტატუსები","ზოგჯერ სიჩუმე ყველაზე ხმამაღალი პასუხია.",8,0,"#6a4be0,#18c8ff","💬"],["თუ გიყვარს, გაუშვი","ჩანაწერები","ტრაგიკული ისტორია იმის შესახებ, რომ საჭიროა ადამიანის გაშვება...",27,1,"#6b5a4a,#9a6a8a","☂️"],["სიტყვები სამარადისოდ (ტესტი)","სიტყვები სამარადისოდ რჩება","ზოგი სიტყვა წლებს უძლებს და გულში რჩება სამუდამოდ.",10,0,"#4a3a8a,#ffd23a","♾️"],["ნახე თუ რამდენად საოცარია ბუნება","ბუნების საოცრებები","ტექსტი აქ ჩაემატება...",12,0,"#2a7a4a,#c4c43a","🌿"]];
 let pc="";
 let pn=0;
 function rp(){
@@ -1055,8 +1055,8 @@ function rp(){
  const PL=P.filter(p=>!pc||p[1]===pc),PER=5,NP=Math.max(1,Math.ceil(PL.length/PER));if(pn>=NP)pn=NP-1;
  $("ps").innerHTML=PL.slice(pn*PER,pn*PER+PER).map(p=>`<article class="post"><div class="ring"><div style="background:linear-gradient(135deg,${p[5]})">${p[6]}</div></div><div class="pb"><h3>${p[0]}</h3><div class="pm">👁 ${p[3]} &nbsp; 💬 ${p[4]}</div><p>${p[2]}</p></div><div class="pf"><span>📂 ${p[1]}</span><span>♥♥♥♥♥</span></div></article>`).join("")||"<div class='pill'>ამ კატეგორიაში ჯერ არაფერია</div>";
  document.querySelectorAll("#cl a").forEach(a=>a.onclick=()=>{pc=(pc===a.dataset.c)?"":a.dataset.c;pn=0;rp()});
- $("pgn").innerHTML=NP>1?Array.from({length:NP},(_,i)=>`<b class="${i===pn?"on":""}" data-n="${i}" role="button" tabindex="0">${i+1}</b>`).join(""):"";
- $("pgn").querySelectorAll("b").forEach(b=>b.onclick=()=>{pn=+b.dataset.n;rp();$("ps").scrollIntoView({behavior:"smooth",block:"start"})});
+ $("ppgn").innerHTML=NP>1?Array.from({length:NP},(_,i)=>`<b class="${i===pn?"on":""}" data-n="${i}" role="button" tabindex="0">${i+1}</b>`).join(""):"";
+ $("ppgn").querySelectorAll("b").forEach(b=>b.onclick=()=>{pn=+b.dataset.n;rp();$("ps").scrollIntoView({behavior:"smooth",block:"start"})});
 }
 $("sl").innerHTML=["#3a1a6a,#9a4fc0","#6a4a1a,#c0904f","#2a1a3a,#8a6ab0","#4a2a6a,#7a3ab0","#5a1a5a,#c04fa0"].map((g,i)=>`<div class="ring"><div style="background:linear-gradient(135deg,${g})">${["💐","📚","☕","🌾","🌹"][i]}</div></div>`).join("");
 rp();
