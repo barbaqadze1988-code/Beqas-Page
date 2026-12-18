@@ -536,6 +536,21 @@ nav a.on{background:color-mix(in srgb,var(--c,#b13cff) 32%,#08050f);border-color
 .tnav{background:#08050f;border:2px solid #b13cff;box-shadow:0 0 20px #b13cff77,inset 0 0 20px #b13cff22;gap:8px;padding:8px 12px}
 .tnav a{padding:9px 20px;border:2px solid var(--d);border-radius:22px;background:#0b0618;box-shadow:0 0 10px color-mix(in srgb,var(--d) 50%,transparent);text-shadow:none}
 .tnav a::after{display:none}
+
+.mcols.mcm{grid-template-columns:1fr!important}.mcols.mcm>div:first-child{display:none}
+.tnav{flex-wrap:nowrap!important;gap:6px!important;padding:8px 10px!important}.tnav a{padding:9px clamp(9px,1.1vw,20px)!important;white-space:nowrap;font-size:clamp(12px,1.05vw,15px)!important}
+@media(max-width:900px){.tnav{overflow-x:auto;justify-content:flex-start!important}}
+#sub-music{margin:0!important;padding:0!important;border:0!important}#sub-music.on{display:flex!important;flex-wrap:wrap;gap:10px;justify-content:center;border:2px solid #7a4be0!important;border-radius:22px;padding:8px 12px!important;margin:0 0 16px!important}body:has(#sub-music.on) .tnav{display:none!important}
+#sub-music button{width:auto!important;display:inline-block!important;margin:0!important;padding:9px 20px!important;white-space:nowrap;font-size:15px!important;text-align:center!important}#sub-music button::before,#sub-music button::after{display:none!important}
+#sub-poetry{margin:0!important;padding:0!important;border:0!important}#sub-poetry.on{display:flex!important;flex-wrap:wrap;gap:10px;justify-content:center;border:2px solid #7a4be0!important;border-radius:22px;padding:8px 12px!important;margin:0 0 16px!important}
+#sub-poetry button{width:auto!important;display:inline-block!important;margin:0!important;padding:9px 20px!important;white-space:nowrap;font-size:15px!important;text-align:center!important}#sub-poetry button::before,#sub-poetry button::after{display:none!important}body:has(#sub-poetry.on) .tnav{display:none!important}
+#sub-movies{margin:0!important;padding:0!important;border:0!important}#sub-movies.on{display:flex!important;flex-wrap:wrap;gap:10px;justify-content:center;border:2px solid #7a4be0!important;border-radius:22px;padding:8px 12px!important;margin:0 0 16px!important}
+#sub-movies button{width:auto!important;display:inline-block!important;margin:0!important;padding:9px 20px!important;white-space:nowrap;font-size:15px!important;text-align:center!important}#sub-movies button::before,#sub-movies button::after{display:none!important}body:has(#sub-movies.on) .tnav{display:none!important}
+#sub-forum{margin:0!important;padding:0!important;border:0!important}#sub-forum.on{display:flex!important;flex-wrap:wrap;gap:10px;justify-content:center;border:2px solid #7a4be0!important;border-radius:22px;padding:8px 12px!important;margin:0 0 16px!important}
+#sub-forum button{width:auto!important;display:inline-block!important;margin:0!important;padding:9px 20px!important;white-space:nowrap;font-size:15px!important;text-align:center!important}#sub-forum button::before,#sub-forum button::after{display:none!important}body:has(#sub-forum.on) .tnav{display:none!important}
+#sub-church{margin:0!important;padding:0!important;border:0!important}#sub-church.on{display:flex!important;flex-wrap:wrap;gap:10px;justify-content:center;border:2px solid #7a4be0!important;border-radius:22px;padding:8px 12px!important;margin:0 0 16px!important}
+#sub-church button{width:auto!important;display:inline-block!important;margin:0!important;padding:9px 20px!important;white-space:nowrap;font-size:15px!important;text-align:center!important}#sub-church button::before,#sub-church button::after{display:none!important}body:has(#sub-church.on) .tnav{display:none!important}
+
 .tnav a:hover{box-shadow:0 0 20px var(--d)}
 .tnav a.on{background:color-mix(in srgb,var(--d) 35%,#08050f);box-shadow:0 0 24px var(--d),inset 0 0 14px color-mix(in srgb,var(--d) 45%,transparent)}
 #home .bt{text-align:center;margin-bottom:22px}#home .bt h1{margin:0 auto;font-size:clamp(28px,4.4vw,46px);letter-spacing:2px;background:linear-gradient(90deg,#22e07a,#ffe600,#18a8ff,#b13cff,#ff3fa4,#22e07a);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:ghd 6s linear infinite;filter:drop-shadow(0 0 14px #b13cffaa)}#home .bt h1::before{content:"✦ ";-webkit-text-fill-color:#ffe600}#home .bt h1::after{content:" ✦";-webkit-text-fill-color:#18a8ff}
@@ -582,16 +597,17 @@ html:not(.ow) #adm,html:not(.ow) #adm2{display:none!important}
 @media(max-height:760px){.blhint{display:none}.blside{gap:8px;padding:10px}.blside .blmsg{min-height:40px}.blonl p{display:none}}
 @media(max-width:900px){.blw{grid-template-columns:1fr}.bltb{width:100%}.blside{position:static}.blside .blmsg{text-align:center;min-height:24px}}
 @media(max-width:700px){#gbil.ing .blpr{grid-template-columns:1fr 1fr}#gbil.ing .blmid{grid-column:1/3;order:-1}#gbil.ing .blp{padding:5px 8px}#gbil.ing .blp small{display:none}.blcues{grid-template-columns:repeat(3,1fr)}.blpr{grid-template-columns:1fr 1fr}.blmid{grid-column:1/3;order:-1}.blgames{grid-template-columns:repeat(2,1fr)}.bltb{min-width:0}}
+@media(max-width:600px){#sub-music.on,#sub-poetry.on,#sub-movies.on,#sub-forum.on,#sub-church.on{gap:6px;padding:6px!important}#sub-music button,#sub-poetry button,#sub-movies button,#sub-forum button,#sub-church button{padding:6px 11px!important;font-size:13px!important}}
 </style>
 </head>
 <body data-v="home">
 <aside><div class="logo">Beqa's Page ✣</div>
-<nav><a href="#home" data-v="home">მთავარი</a><a href="#music" data-v="music">მუსიკა</a><div class="sub" id="sub-music"></div><a href="#poetry" data-v="poetry">პოეზია</a><div class="sub" id="sub-poetry"></div><a href="#movies" data-v="movies">ფილმები</a><a href="#games" data-v="games">თამაშები</a><a href="#forum" data-v="forum">ფორუმი</a><div class="sub" id="sub-forum"></div><a href="#church" data-v="church">საეკლესიო</a><div class="sub" id="sub-church"></div></nav><button class="adm" id="adm">⚙ საადმინო</button><div class="ownver">ვერსია v107</div></aside>
+<nav><a href="#home" data-v="home">მთავარი</a><a href="#music" data-v="music">მუსიკა</a><a href="#poetry" data-v="poetry">პოეზია</a><a href="#movies" data-v="movies">ფილმები</a><a href="#games" data-v="games">თამაშები</a><a href="#forum" data-v="forum">ფორუმი</a><a href="#church" data-v="church">საეკლესიო</a></nav><button class="adm" id="adm">⚙ საადმინო</button><div class="ownver">ვერსია v118</div></aside>
 <main>
 <div class="gtop"><input id="gs" type="search" placeholder="ძებნა..." aria-label="ძებნა"><button class="sfxb" id="adm2" aria-label="პანელი" title="პანელი">⚙</button>
 <select id="lsel" class="lsel" aria-label="ენა / Language"></select><button id="sfxb" class="sfxb" aria-label="ხმოვანი ეფექტები">🔔</button><div class="pr"><button id="pbtn" aria-expanded="false"><span class="av" id="pav">ს</span><span class="nm"><span id="pnm">სტუმარი</span><small><span id="rk">ახალბედა</span>, <span id="pt">0</span> ქულა</small></span></button>
 <div class="pp" id="pp"><b id="pnm2">სტუმარი</b><div id="pabt" style="font-size:13px;color:var(--mu);margin:4px 0"></div><div style="color:var(--ye);font-size:14px" id="rk2"></div><div class="bar"><i id="rbar" style="width:0"></i></div><small>ქულები: <span id="pts2"></span></small><div><button class="btn" id="pfe" style="margin-top:10px;padding:8px 14px">✏ პროფილის რედაქტირება</button></div><p style="font-size:13px;color:var(--mu);margin-top:10px">ფორუმში თემისა და პასუხისთვის ქულებს მიიღებ. რეგისტრაცია მალე დაემატება.</p></div></div></div>
-<div class="tnav"><a href="#home" data-v="home">მთავარი</a><a href="#music" data-v="music">მუსიკა</a><a href="#poetry" data-v="poetry">პოეზია</a><a href="#movies" data-v="movies">ფილმები</a><a href="#games" data-v="games">თამაშები</a><a href="#forum" data-v="forum">ფორუმი</a><a href="#church" data-v="church">საეკლესიო</a></div>
+<div class="tnav"><a href="#home" data-v="home">მთავარი</a><a href="#music" data-v="music">მუსიკა</a><a href="#poetry" data-v="poetry">პოეზია</a><a href="#movies" data-v="movies">ფილმები</a><a href="#games" data-v="games">თამაშები</a><a href="#forum" data-v="forum">ფორუმი</a><a href="#church" data-v="church">საეკლესიო</a></div><div class="sub" id="sub-music"></div><div class="sub" id="sub-poetry"></div><div class="sub" id="sub-movies"></div><div class="sub" id="sub-forum"></div><div class="sub" id="sub-church"></div>
 <section class="view" id="home">
 <div class="bt"><h1>მოგესალმებით ჩემს სივრცეში</h1><p>აირჩიე განყოფილება</p></div>
 <div class="bn">
@@ -611,8 +627,8 @@ html:not(.ow) #adm,html:not(.ow) #adm2{display:none!important}
 <section class="view" id="music">
 
 <div class="feat" id="feat"></div><div class="onl"><div class="rb"></div><div class="pills"><span class="pill2"><i>ს</i>სტუმარი</span></div></div>
-<div class="mcols">
-<div><div class="menu" id="mm"></div>
+<div class="mcols mcm">
+<div><div class="menu" id="mm" hidden></div>
 </div>
 <div><div class="deck" id="deck"><div class="sleeve" id="slv" role="button" tabindex="0" aria-label="დისკის გამოტანა"><div class="disc"><div class="dv"></div><div class="sparks"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="cover" id="cvr">♫</div></div><div class="tp"><div class="tt"><h3>Top Playlist</h3><small id="np"></small></div><div class="bar" id="pb"><i></i></div>
 <div class="ctl"><button id="bp" aria-label="წინა">⏮</button><button id="bl" class="pl" aria-label="დაკვრა">▶</button><button id="bs" aria-label="გაჩერება">⏹</button><button id="bn" aria-label="შემდეგი">⏭</button></div><div class="ext"><span id="tm">00:00 / 00:00</span><span class="vol"><button id="vi" aria-label="ხმის გათიშვა">🔊</button><input type="range" id="vl" min="0" max="1" step="0.05" value="1" aria-label="ხმა"></span></div><div class="vz" id="vz"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div>
@@ -625,12 +641,12 @@ html:not(.ow) #adm,html:not(.ow) #adm2{display:none!important}
 <section class="view" id="poetry">
 <div class="onl ponl"><div class="rb"></div><div class="pills"><span class="olb">🟢 ონლაინ ამ გვერდზე:</span><span id="ponl"></span></div></div>
 <div class="slider" id="sl"></div>
-<div class="pcats" id="cl"></div>
+<div class="pcats" id="cl" hidden style="display:none"></div>
 <div class="pw2"><div class="pill pn"><b>♥</b><span>პოეზიის სამყარო</span><em></em></div><div id="ps"></div>
 <div class="pg" id="pgn"></div></div>
 </section>
 
-<section class="view" id="forum"><div class="mcols"><div><div class="menu" id="fc"></div></div><div id="fb"></div></div></section>
+<section class="view" id="forum"><div class="mcols mcm"><div><div class="menu" id="fc"></div></div><div id="fb"></div></div></section>
 
 <section class="view" id="church"><h2>საეკლესიო</h2>
 <div class="grid" id="chg">
@@ -788,10 +804,10 @@ updProf();rf();
 const SEC=[["music","მუსიკა"],["poetry","პოეზია"],["forum","ფორუმი"],["church","საეკლესიო"]];
 function ren(s,o,n){if(s==="music"){T.forEach(t=>{if(t.c===o)t.c=n});if(mcat===o)mcat=n}else if(s==="poetry"){P.forEach(p=>{if(p[1]===o)p[1]=n});if(pc===o)pc=n}else if(s==="forum"){F.forEach(t=>{if(t.c===o)t.c=n});if(fcat===o)fcat=n}}
 function rch(){$("chg").innerHTML=CATS.church.map((n,i)=>`<div class="card neon" style="--c:#ffcf5a"><div class="thumb ch">${["✝️","🕯️","⛪","📿"][i%4]}</div><b>${esc(n)}</b></div>`).join("")}
-const POP={music:"🎧",poetry:"🖋️",forum:"💬",church:"🕯️"};
-function renderSubs(){const v=document.body.dataset.v,L={music:CATS.music.map((n,i)=>[n,i?n:""]),poetry:[["ყველა",""]].concat(CATS.poetry.map(n=>[n,n])),forum:[["ყველა",""]].concat(CATS.forum.map(n=>[n,n])),church:CATS.church.map(n=>[n,n])},S={music:mcat,poetry:pc,forum:fcat,church:null};
+const POP={music:"🎧",poetry:"🖋️",forum:"💬",church:"🕯️",movies:"🎬"};let mvc="";const MVG=["ყველა","დრამა","საშინელება","სათავგადასავლო","ქართული","დოკუმენტური","სერიალები"];
+function renderSubs(){const v=document.body.dataset.v,L={music:CATS.music.map((n,i)=>[n,i?n:""]),poetry:[["ყველა",""]].concat(CATS.poetry.map(n=>[n,n])),forum:[["ყველა",""]].concat(CATS.forum.map(n=>[n,n])),church:CATS.church.map(n=>[n,n]),movies:MVG.map((n,i)=>[n,i?n:""])},S={music:mcat,poetry:pc,forum:fcat,church:null,movies:mvc};
  for(const s in L){const e=$("sub-"+s);e.classList.toggle("on",v===s);e.innerHTML=L[s].map((x,i)=>`<button data-k="${esc(x[1])}" class="${S[s]===x[1]?"on":""}" style="--c:var(${COL[i%5]});--pop:'${POP[s]}';--ic:'${ico(s,x[0],i)}'">${esc(x[0])}</button>`).join("");e.querySelectorAll("button").forEach(b=>b.onclick=()=>setCat(s,b.dataset.k))}}
-function setCat(s,k){if(s==="music"){mcat=k;rmm();rend()}else if(s==="poetry"){pc=k;rp()}else if(s==="forum"){fcat=k;fopen=null;rf()}if(location.hash!=="#"+s)location.hash=s;renderSubs()}
+function setCat(s,k){if(s==="music"){mcat=k;rmm();rend()}else if(s==="poetry"){pc=k;rp()}else if(s==="forum"){fcat=k;fopen=null;rf()}else if(s==="movies"){mvc=k}if(location.hash!=="#"+s)location.hash=s;renderSubs()}
 let draft;
 function drawP(){const b=$("pf");b.innerHTML=SEC.map(s=>`<h3>${s[1]}</h3>`+draft[s[0]].map((x,i)=>`<div class="row1"><input value="${esc(x.n)}" data-s="${s[0]}" data-i="${i}" aria-label="კატეგორია"><button data-d="${s[0]}:${i}" aria-label="წაშლა">✕</button></div>`).join("")+`<button class="mini" style="padding:8px 14px" data-a="${s[0]}">+ დამატება</button>`).join("");
  b.querySelectorAll("input").forEach(x=>x.oninput=()=>{draft[x.dataset.s][+x.dataset.i].n=x.value});
