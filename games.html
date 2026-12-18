@@ -14,7 +14,7 @@ html{scroll-padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box;margin:0}
 body{background:var(--bg);color:var(--tx);font-family:"Noto Sans Georgian",system-ui,sans-serif;display:flex;min-height:100vh}
 aside{width:240px;background:var(--side);padding:22px 16px;position:sticky;top:0;height:100vh;flex-shrink:0;border-right:1px solid var(--line)}
-.logo{font-weight:800;font-size:22px;margin-bottom:20px;background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
+.logo{font-family:"Dancing Script","Brush Script MT",cursive;font-weight:600;font-size:34px;line-height:1.1;margin-bottom:20px;filter:drop-shadow(0 0 8px #b13cff88);background:var(--g);-webkit-background-clip:text;background-clip:text;color:transparent}
 nav a{display:block;padding:13px 16px;border:1px solid var(--line);border-radius:12px;color:var(--tx);text-decoration:none;font-weight:600;margin-bottom:10px}
 nav a:hover{border-color:#b13cff}
 nav a.on{background:var(--g);border-color:transparent;box-shadow:0 0 18px #b13cff88}
@@ -547,6 +547,9 @@ html:not(.ow) #adm,html:not(.ow) #adm2{display:none!important}
 .ownver{display:block;text-align:center;font-size:11px;color:#8d84b0;margin-top:6px}
 
 /* billiards */
+#gnar .dttl{color:#ffe9a8;text-shadow:0 0 12px #ffb000}.nw{max-width:1200px;margin:0 auto}.npr{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-weight:700;color:#cfc;margin:0 0 8px}.npr span{padding:6px 12px;border-radius:14px;background:#0008}.npr span.on{box-shadow:0 0 12px #ffd23a;color:#ffe9a8}
+.ntb{width:min(100%,calc((100vh - 170px)*1.7576));margin:0 auto}#ncv{width:100%;height:auto;display:block;border-radius:22px;touch-action:none;cursor:pointer;background:#08050f}
+.nside{text-align:center;margin-top:10px}.nside .blct{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:8px}
 #gbil .dttl{color:#bfe9ff;text-shadow:0 0 12px #18a8ff}.blpr{margin:0 0 8px;display:grid;grid-template-columns:1fr auto 1fr;gap:10px;align-items:center}
 .blp{display:flex;align-items:center;gap:10px;background:#0c1633;border:2px solid #18a8ff55;border-radius:16px;padding:8px 12px;min-width:0}.blp.r{justify-content:flex-end;text-align:right}.blp.act{border-color:#18a8ff;box-shadow:0 0 16px #18a8ff99}
 .blp b{display:block;font-size:16px}.blp small{display:block;color:#a9c8ff;font-size:12px}.blbs{display:flex;gap:3px;flex-wrap:wrap;margin-top:4px;min-height:14px}.blp.r .blbs{justify-content:flex-end}
@@ -557,7 +560,14 @@ html:not(.ow) #adm,html:not(.ow) #adm2{display:none!important}
 .bshg{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}.bshc{background:#120c24;border:1px solid #3a2a6a;border-radius:14px;padding:12px;display:flex;flex-direction:column;gap:8px;align-items:center;text-align:center}.bshc.on{border-color:#18e6ff;box-shadow:0 0 12px #18e6ff66}.bshc.ow{border-color:#ffd24a;box-shadow:0 0 14px #ffd24a77}.bssw{position:relative;overflow:hidden;width:100%;height:40px;border-radius:10px}.bsfx{border:2px solid var(--c);box-shadow:0 0 12px var(--c);animation:bspu 1.8s ease-in-out infinite}.bsfx:after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(255,255,255,.55) 50%,transparent 70%);background-size:250% 100%;animation:bssh 2.2s linear infinite}.bshue{animation:bspu 1.8s ease-in-out infinite,bshu 3s linear infinite}@keyframes bspu{50%{box-shadow:0 0 22px var(--c),inset 0 0 8px var(--c)}}@keyframes bssh{from{background-position:150% 0}to{background-position:-100% 0}}@keyframes bshu{to{filter:hue-rotate(360deg)}}.bscv{max-width:100%}.bsb{padding:7px 16px;border:0;border-radius:999px;background:linear-gradient(#ff9a1f,#ff6a00);color:#fff;font-weight:700;cursor:pointer}.bsb:disabled{opacity:.4;cursor:not-allowed}.bsl{opacity:.7;font-size:12px}.bsok{color:#22e07a;font-weight:700}#gbil.ing .blpr{grid-template-columns:1fr auto 1fr;gap:8px}#gbil.ing .blp{padding:5px 12px;gap:8px}#gbil.ing .blp .jav,#gbil.ing .blbot{display:none}#gbil.ing .blp>div:not(.blbot):not(.jav){display:flex;align-items:center;gap:8px;flex-wrap:wrap}#gbil.ing .blp.r>div:not(.blbot):not(.jav){justify-content:flex-end}#gbil.ing .blp b{font-size:15px;display:inline}#gbil.ing .blp small{display:inline;font-size:12px}#gbil.ing .blbs{margin:0}#gbil.ing .bltm{padding:3px 12px;font-size:18px;min-width:78px}.blonl{border-top:1px solid #18a8ff44;padding-top:10px}.blonl h4{margin:0 0 8px;font-size:14px;color:#9dffc6}.blou{display:flex;align-items:center;gap:8px;padding:5px 4px;border-radius:12px}.blou .jav{width:34px;height:34px;flex:0 0 auto}.blou{padding:3px 4px}.blou b{display:block;font-size:14px}.blou small{display:block;font-size:11px;color:#8fb2ff}.blou i{width:9px;height:9px;border-radius:50%;background:#22e07a;box-shadow:0 0 6px #22e07a;margin-left:auto;flex:0 0 auto}.blonl p{margin:8px 0 0;font-size:11px;color:#8fb2ff;line-height:1.4}.blhint{margin:0;font-size:12px;color:#8fb2ff;line-height:1.5}#blcv{display:block;width:100%;height:auto;aspect-ratio:1100/600;touch-action:none;border-radius:20px;cursor:crosshair}
 .blmsg{text-align:center;font-weight:700;color:#ffe9a8;min-height:24px}.blmsg.fin{font-size:20px;color:#9dffc6;text-shadow:0 0 12px #22e07a}
 #blcv{touch-action:none;cursor:crosshair;display:block;width:100%}.blct{display:flex;justify-content:center;align-items:center;gap:12px;flex-wrap:wrap;margin:10px auto}.blct label{display:flex;align-items:center;gap:8px;font-weight:700}.blct input[type=range]{width:min(260px,50vw);accent-color:#18a8ff}.blct b{min-width:44px}
-.blgames{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:10px}.blg{border:2px solid #18a8ff;background:#08050f;color:#fff;border-radius:18px;padding:12px 8px;font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px;box-shadow:0 0 14px #18a8ff66}.blg i{font-style:normal;font-size:30px;font-weight:900;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:#ffffff1c}.blg b{font-size:15px}.blg small{color:#a9c8ff}.blg.sel{border-color:#ffd23a;box-shadow:0 0 16px #ffd23a99}.blsp{position:absolute;right:8.5%;bottom:13%;z-index:5;display:flex;flex-direction:column;align-items:center;gap:8px}.bsd{position:relative;flex:none;width:68px;height:68px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#d9dcea 70%,#aab);box-shadow:0 0 0 9px rgba(255,255,255,.55),0 0 16px 4px #18a8ff88;cursor:crosshair;touch-action:none}.bsd:before,.bsd:after{content:"";position:absolute;background:#7fb4d888}.bsd:before{left:50%;top:12%;bottom:12%;width:1px}.bsd:after{top:50%;left:12%;right:12%;height:1px}.bsd i{position:absolute;width:13px;height:13px;margin:-6.5px 0 0 -6.5px;border-radius:50%;background:#18a8ff;box-shadow:0 0 8px #18a8ff;left:50%;top:50%;pointer-events:none}.blsp small,.blsp .bsd{display:none}.blsp button{margin-top:6px;border:1px solid #18a8ff;background:#08050fcc;color:#fff;border-radius:999px;padding:2px 10px;font:inherit;font-size:11px;cursor:pointer}.blsp.off .bsd{opacity:.4}@media(max-width:700px){.bsd{width:48px;height:48px}.blsp{right:4%;bottom:6%}}
+.blgames{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:10px}.blg{border:2px solid #18a8ff;background:#08050f;color:#fff;border-radius:18px;padding:12px 8px;font:inherit;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px;box-shadow:0 0 14px #18a8ff66}.blg i{font-style:normal;font-size:30px;font-weight:900;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:#ffffff1c}.blg b{font-size:15px}.blg small{color:#a9c8ff}.blg.sel{border-color:#ffd23a;box-shadow:0 0 16px #ffd23a99}.blsp{position:absolute;right:8.5%;bottom:13%;z-index:5;display:flex;flex-direction:column;align-items:center;gap:8px}.bsd{position:relative;flex:none;width:68px;height:68px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff,#d9dcea 70%,#aab);box-shadow:0 0 0 9px rgba(255,255,255,.55),0 0 16px 4px #18a8ff88;cursor:crosshair;touch-action:none}.bsd:before,.bsd:after{content:"";position:absolute;background:#7fb4d888}.bsd:before{left:50%;top:12%;bottom:12%;width:1px}.bsd:after{top:50%;left:12%;right:12%;height:1px}.bsd i{position:absolute;width:13px;height:13px;margin:-6.5px 0 0 -6.5px;border-radius:50%;background:#18a8ff;box-shadow:0 0 8px #18a8ff;left:50%;top:50%;pointer-events:none}.blsp small,.blsp .bsd{display:none}.blsp button{margin-top:6px;border:1px solid #18a8ff;background:#08050fcc;color:#fff;border-radius:999px;padding:2px 10px;font:inherit;font-size:11px;cursor:pointer}.blsp.off .bsd{opacity:.4}.blspw{margin-top:12px}
+#bsoff{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;padding:11px 16px;border-radius:14px;border:2px solid #3a3a58;background:linear-gradient(135deg,#140b2c,#0a1530);color:#aab;font:inherit;font-size:16px;font-weight:700;cursor:pointer;transition:.2s}
+#bsoff .bssw{position:relative;width:48px;height:25px;border-radius:99px;background:#2a2a44;box-shadow:inset 0 0 6px #000;flex:none}
+#bsoff .bssw:after{content:"";position:absolute;left:3px;top:3px;width:19px;height:19px;border-radius:50%;background:#7a7a90;transition:.2s}
+#bsoff.on{border-color:#18e6ff;color:#fff;box-shadow:0 0 16px #18e6ff88,inset 0 0 14px #18e6ff22}
+#bsoff.on .bssw{background:#0a6a86}
+#bsoff.on .bssw:after{left:26px;background:#18e6ff;box-shadow:0 0 10px #18e6ff}
+@media(max-width:700px){.bsd{width:48px;height:48px}.blsp{right:4%;bottom:6%}}
 .blg.sel{border-color:#ffd23a;box-shadow:0 0 16px #ffd23a99}.blg.soon{opacity:.45;border-color:#555;box-shadow:none;cursor:not-allowed}
 .blcues{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:8px}.blck{border:2px solid #ffffff33;background:#08050f;color:#fff;border-radius:14px;padding:10px 6px;font:inherit;cursor:pointer;display:flex;flex-direction:column;gap:6px;align-items:center}.blck i{display:block;width:100%;height:8px;border-radius:6px;background:var(--g);box-shadow:0 0 8px #0008}.blck small{font-size:12px;color:#cfc6ee}.blck.on{border-color:#18a8ff;box-shadow:0 0 14px #18a8ff99}.jlt button.on{opacity:1}
 @media(max-height:760px){.blhint{display:none}.blside{gap:8px;padding:10px}.blside .blmsg{min-height:40px}.blonl p{display:none}}
@@ -566,8 +576,8 @@ html:not(.ow) #adm,html:not(.ow) #adm2{display:none!important}
 </style>
 </head>
 <body data-v="games" class="gonly"><script>try{history.replaceState(null,"",location.pathname+location.search+"#games")}catch(e){}</script>
-<aside><div class="logo">ჩემი სივრცე</div>
-<nav><a href="#home" data-v="home">მთავარი</a><a href="#music" data-v="music">მუსიკა</a><div class="sub" id="sub-music"></div><a href="#poetry" data-v="poetry">პოეზია</a><div class="sub" id="sub-poetry"></div><a href="#movies" data-v="movies">ფილმები</a><a href="#games" data-v="games">თამაშები</a><a href="#forum" data-v="forum">ფორუმი</a><div class="sub" id="sub-forum"></div><a href="#church" data-v="church">საეკლესიო</a><div class="sub" id="sub-church"></div></nav><button class="adm" id="adm">⚙ საადმინო</button><div class="ownver">ვერსია v75</div></aside>
+<aside><div class="logo">Beqa's Page ✣</div>
+<nav><a href="#home" data-v="home">მთავარი</a><a href="#music" data-v="music">მუსიკა</a><div class="sub" id="sub-music"></div><a href="#poetry" data-v="poetry">პოეზია</a><div class="sub" id="sub-poetry"></div><a href="#movies" data-v="movies">ფილმები</a><a href="#games" data-v="games">თამაშები</a><a href="#forum" data-v="forum">ფორუმი</a><div class="sub" id="sub-forum"></div><a href="#church" data-v="church">საეკლესიო</a><div class="sub" id="sub-church"></div></nav><button class="adm" id="adm">⚙ საადმინო</button><div class="ownver">ვერსია v86</div></aside>
 <main>
 <div class="gtop"><input id="gs" type="search" placeholder="ძებნა..." aria-label="ძებნა"><button class="sfxb" id="adm2" aria-label="პანელი" title="პანელი">⚙</button>
 <button id="sfxb" class="sfxb" aria-label="ხმოვანი ეფექტები">🔔</button><div class="pr"><button id="pbtn" aria-expanded="false"><span class="av" id="pav">ს</span><span class="nm"><span id="pnm">სტუმარი</span><small><span id="rk">ახალბედა</span>, <span id="pt">0</span> ქულა</small></span></button>
@@ -623,7 +633,7 @@ html:not(.ow) #adm,html:not(.ow) #adm2{display:none!important}
 <section class="view" id="movies"><div id="mv"></div><h2 style="display:none">ფილმები</h2><div class="grid"><div class="card"><div class="thumb">🎞️</div><b>პირველი ფილმი</b></div><div class="card"><div class="thumb">🖼️</div><b>ფოტოები</b></div></div></section>
 
 <section class="view" id="games">
-<div id="ghub"><div class="ghd"><h2>თამაშები</h2><p>აირჩიე თამაში და დაიწყე</p></div><div class="gcards" id="gc"></div><div class="gonl" id="gonl"></div><p class="gnote">🎮 აირჩიე თამაში და ითამაშე კომპიუტერთან. სხვა ადამიანებთან ონლაინ თამაში რეგისტრაციის შემდეგ დაემატება. <small style="opacity:.5">· ვერსია v75 (17.12)</small></p></div>
+<div id="ghub"><div class="ghd"><h2>თამაშები</h2><p>აირჩიე თამაში და დაიწყე</p></div><div class="gcards" id="gc"></div><div class="gonl" id="gonl"></div><p class="gnote">🎮 აირჩიე თამაში და ითამაშე კომპიუტერთან. სხვა ადამიანებთან ონლაინ თამაში რეგისტრაციის შემდეგ დაემატება. <small style="opacity:.5">· ვერსია v86 (17.12)</small></p></div>
 <div id="gjk" hidden></div>
 <div class="jdec k l" aria-hidden="true"><i>♠</i><i>♥</i><i>♦</i><i>♣</i><i>♠</i><i>♥</i></div><div class="jdec k r" aria-hidden="true"><i>♦</i><i>♣</i><i>♠</i><i>♥</i><i>♦</i><i>♣</i></div>
 <div class="jdec d l" aria-hidden="true"><i>&#x1F06F;</i><i>&#x1F07B;</i><i>&#x1F085;</i><i>&#x1F08B;</i><i>&#x1F090;</i><i>&#x1F074;</i></div><div class="jdec d r" aria-hidden="true"><i>&#x1F093;</i><i>&#x1F08A;</i><i>&#x1F07F;</i><i>&#x1F072;</i><i>&#x1F068;</i><i>&#x1F089;</i></div>
@@ -639,6 +649,12 @@ html:not(.ow) #adm,html:not(.ow) #adm2{display:none!important}
  <div class="dhand" id="dhd"></div>
  </div>
  <p class="gnote">წესი: დადე ქვა, რომლის ერთი მხარე ჯაჭვის ბოლოს ემთხვევა; ვერ დებ — აიღე ბაზრიდან (ბორბალი). თუ ბოლოების ჯამი 5-ის ჯერადია, იწერ ამ ქულებს. პირველი დუბლი (სტავკა) გვერდზეც იღებს ქვას. ხელს იგებს ის, ვინც ქვებს პირველი გაათავებს.</p>
+</div>
+<div id="gnar" hidden>
+ <div class="dbar"><button class="dbtn" id="nback" type="button">← თამაშები</button><b class="dttl">🎲 ნარდი</b><span class="dchips" id="nchips"></span></div>
+ <div id="nlob" hidden></div>
+ <div id="ngm" hidden><div class="nw"><div class="npr" id="npr"></div><div class="ntb"><canvas id="ncv" width="1160" height="660"></canvas></div>
+  <div class="nside"><div class="blmsg" id="nmsg"></div><div class="blct"><button class="dbtn dnew" id="nroll" type="button" hidden>🎲 კამათლის სროლა</button><button class="dbtn dnew" id="nnew" type="button" hidden>▶ ახალი თამაში</button><button class="dbtn" id="nback2" type="button">← თამაშები</button></div></div></div></div>
 </div>
 </section>
 <footer class="fb"><div class="ban"><span class="pq pl l">📖</span><span class="pq pl r">📜</span><span class="pq q1">🕊️</span><span class="pq q2">✦</span><span class="pq q3">✨</span><span class="pq q4">✦</span><span class="hp l">🎧</span><span class="hp r">🎧</span><span class="nt n1">🎶</span><span class="nt n2">🎵</span><span class="nt n3">🎶</span><span class="nt n4">🎵</span><span class="st s1">★</span><span class="st s2">★</span><span class="st s3">★</span><span class="st s4">★</span><i class="ln"></i><h2 id="ftt">Beqa's Page ✣</h2></div>
@@ -831,7 +847,7 @@ renderAll();rmv();
 function hOnl(){const e=$("honl");if(!e)return;e.innerHTML=`<span class="gdot"></span><b>ვინ არის ონლაინში</b><span class="gch">🟢 ${esc(PF.nick)} (შენ)</span><span class="gch">🤖 ბოტი ნიკა</span><span class="gch">🤖 ბოტი ლევანი</span><span class="gch">🤖 ბოტი თამარი</span><small>სხვა მოთამაშეები რეგისტრაციის შემდეგ გამოჩნდებიან</small>`}hOnl();
 
 /* games */
-const GM=[["🁣","დომინო","2–4 კაციანი · ითამაშე კომპიუტერთან","#22e07a","#1f9a5b",1],["🎯","ნარდი","2 კაციანი · მალე","#18e6ff","#1f5bff",0],["🃏","ჯოკერი","4 კაციანი · ლობი და მაღაზია","#ffd23a","#ff7a1a",1],["🎱","ბილიარდი","8 ბურთი · კომპიუტერთან","#ff3fa4","#7a35e8",1]];
+const GM=[["🁣","დომინო","2–4 კაციანი · ითამაშე კომპიუტერთან","#22e07a","#1f9a5b",1],["<svg viewBox='0 0 64 64' width='58' height='58'><rect x='4' y='6' width='56' height='52' rx='6' fill='#5a3a1e' stroke='#e6b46a' stroke-width='2'/><rect x='30' y='6' width='4' height='52' fill='#3a230f'/><path d='M8 10l4 20 4-20z' fill='#c0392b'/><path d='M8 54l4-20 4 20z' fill='#f2d6a0'/><path d='M16 10l4 20 4-20z' fill='#f2d6a0'/><path d='M16 54l4-20 4 20z' fill='#c0392b'/><path d='M24 10l4 20 4-20z' fill='#c0392b'/><path d='M24 54l4-20 4 20z' fill='#f2d6a0'/><path d='M32 10l4 20 4-20z' fill='#f2d6a0'/><path d='M32 54l4-20 4 20z' fill='#c0392b'/><path d='M40 10l4 20 4-20z' fill='#c0392b'/><path d='M40 54l4-20 4 20z' fill='#f2d6a0'/><path d='M48 10l4 20 4-20z' fill='#f2d6a0'/><path d='M48 54l4-20 4 20z' fill='#c0392b'/><circle cx='14' cy='47' r='4.5' fill='#fff' stroke='#999'/><circle cx='50' cy='17' r='4.5' fill='#222' stroke='#888'/></svg>","ნარდი","2 კაციანი · ითამაშე კომპიუტერთან","#18e6ff","#1f5bff",1],["🃏","ჯოკერი","4 კაციანი · ლობი და მაღაზია","#ffd23a","#ff7a1a",1],["🎱","ბილიარდი","8 ბურთი · კომპიუტერთან","#ff3fa4","#7a35e8",1]];
 const GCOL=["#22e07a","#ffe600","#b13cff","#18a8ff"];
 $("gc").innerHTML=[0,1,3,2].map(i=>{const g=GM[i];return `<button type="button" class="gcard${g[5]?"":" soon"}" data-g="${i}" style="--a:${GCOL[i]};--b:${GCOL[i]}"><i>${g[0]}</i><span><b>${g[1]}</b></span><em>${g[5]?"▶ ითამაშე":"მალე"}</em></button>`}).join("");
 function gOnl(){let n="სტუმარი";try{n=PF.nick||n}catch(e){}$("gonl").innerHTML=`<span class="gdot"></span><b>ვინ არის ონლაინში</b><span class="gch">🟢 ${esc(n)} (შენ)</span><span class="gch">🤖 ბოტი ნიკა</span><span class="gch">🤖 ბოტი ლევანი</span><span class="gch">🤖 ბოტი თამარი</span><small>სხვა მოთამაშეები რეგისტრაციის შემდეგ გამოჩნდებიან</small>`}
@@ -937,7 +953,95 @@ $("dlob").onclick=e=>{const o=e.target.closest("[data-dt]");if(o){DMT=+o.dataset
 $("dnext").onclick=()=>{gs("tick");dNewGame()};
 $("dchips").onclick=e=>{const b=e.target.closest("[data-dh]");if(!b)return;gs("tick");clearTimeout(dTm);jFrom="dom";jt=b.dataset.dh;jc=jt==="rating"?jc:(jc==="av"||jc==="tile"?jc:"tile");$("gdom").hidden=true;$("gjk").hidden=false;jRender();scrollTo(0,0)};
 $("dback").onclick=()=>{clearTimeout(dTm);$("gdom").hidden=true;$("ghub").hidden=false;scrollTo(0,0)};
-$("gc").onclick=e=>{const b=e.target.closest(".gcard");if(!b||b.classList.contains("soon"))return;gs("tick");$("ghub").hidden=true;scrollTo(0,0);if(b.dataset.g==="3"){location.href="games2.html?t="+Date.now()+"#bil";return}if(b.dataset.g==="2"){$("gjk").hidden=false;jRender();return}$("gdom").hidden=false;jFrom="";if(!D||(D.over&&DM.done))dLobby();else{dRender();if(D.turn==="c")dTm=setTimeout(dComp,700)}};
+$("gc").onclick=e=>{const b=e.target.closest(".gcard");if(!b||b.classList.contains("soon"))return;gs("tick");$("ghub").hidden=true;scrollTo(0,0);if(b.dataset.g==="1"){$("gnar").hidden=false;nLobby();return}if(b.dataset.g==="3"){location.href="games2.html?t="+Date.now()+"#bil";return}if(b.dataset.g==="2"){$("gjk").hidden=false;jRender();return}$("gdom").hidden=false;jFrom="";if(!D||(D.over&&DM.done))dLobby();else{dRender();if(D.turn==="c")dTm=setTimeout(dComp,700)}};
+/*NAR*/
+let NM="s",NS=null,NSel=null,NBusy=false,NTi=0,NLg="",NDf=1;
+const NC=pl=>pl?"#2a2a30":"#f4f1e8";
+const nSg=pl=>pl?-1:1;
+const nNA=(pl,w)=>NM==="s"?(pl?w:23-w):(pl?(((11-w)%24)+24)%24:23-w);
+const nNW=(pl,a)=>NM==="s"?(pl?a:23-a):(pl?(((11-a)%24)+24)%24:23-a);
+function nNew(){const pts=Array(24).fill(0);
+ if(NM==="s"){[[0,2],[11,5],[16,3],[18,5]].forEach(([w,n])=>{pts[nNA(0,w)]=n;pts[nNA(1,w)]=-n})}else{pts[nNA(0,0)]=15;pts[nNA(1,0)]=-15}
+ return{pts,bar:[0,0],off:[0,0],head:[0,0],first:[1,1],d0:null,turn:0,dice:[],rem:[],rolled:false,over:false,msg:""}}
+const nClone=S=>({pts:S.pts.slice(),bar:S.bar.slice(),off:S.off.slice(),head:S.head.slice(),first:S.first.slice(),d0:S.d0,turn:S.turn,dice:S.dice,rem:S.rem,rolled:S.rolled,over:S.over,msg:S.msg});
+function nHeadOk(S,pl){const al=S.first[pl]&&S.d0&&(S.d0===3||S.d0===4)?2:1;return S.head[pl]<al}
+function nBlock(S,pl,fa,ta){const sg=nSg(pl),own=a=>S.pts[a]*sg+(a===ta?1:0)-(a===fa?1:0),w0=nNW(pl,ta);let lo=w0,hi=w0;
+ while(lo>0&&own(nNA(pl,lo-1))>0)lo--;while(hi<23&&own(nNA(pl,hi+1))>0)hi++;if(hi-lo<5)return false;
+ const op=1-pl;let mx=-1;for(let w=lo;w<=hi;w++){mx=Math.max(mx,nNW(op,nNA(pl,w)))}
+ for(let a=0;a<24;a++)if(S.pts[a]*sg<0&&nNW(op,a)>mx)return false;if(S.off[op]>0)return false;return true}
+function nMoves(S,pl,d){const out=[],sg=nSg(pl),mine=a=>S.pts[a]*sg,opp=a=>-S.pts[a]*sg;
+ if(NM==="s"&&S.bar[pl]>0){const a=nNA(pl,d-1);if(opp(a)<2)out.push({f:-1,t:a,d});return out}
+ let allHome=true;for(let a=0;a<24;a++)if(mine(a)>0&&nNW(pl,a)<18){allHome=false;break}
+ for(let a=0;a<24;a++){if(mine(a)<=0)continue;const w=nNW(pl,a),t=w+d;
+  if(t<=23){const ta=nNA(pl,t),o=opp(ta);if(NM==="s"){if(o>=2)continue}else{if(o>0)continue;if(w===0&&!nHeadOk(S,pl))continue;if(nBlock(S,pl,a,ta))continue}out.push({f:a,t:ta,d})}
+  else if(allHome){if(t===24)out.push({f:a,t:-2,d});else{let back=false;for(let b=0;b<24;b++)if(mine(b)>0&&nNW(pl,b)<w){back=true;break}if(!back)out.push({f:a,t:-2,d})}}}
+ return out}
+function nApply(S,pl,m){const sg=nSg(pl);if(m.f===-1)S.bar[pl]--;else{S.pts[m.f]-=sg;if(NM==="l"&&nNW(pl,m.f)===0)S.head[pl]++}
+ if(m.t===-2)S.off[pl]++;else{if(NM==="s"&&S.pts[m.t]*sg<0){S.pts[m.t]=0;S.bar[1-pl]++}S.pts[m.t]+=sg}}
+function nBest(S,pl,rem){let best=0;for(const d of new Set(rem)){for(const m of nMoves(S,pl,d)){const T=nClone(S);nApply(T,pl,m);const r=rem.slice();r.splice(r.indexOf(d),1);const l=1+nBest(T,pl,r);if(l>best)best=l;if(best===rem.length)return best}}return best}
+function nLegal(S,pl,rem){const full=nBest(S,pl,rem);if(!full)return[];let res=[];
+ for(const d of new Set(rem))for(const m of nMoves(S,pl,d)){const T=nClone(S);nApply(T,pl,m);const r=rem.slice();r.splice(r.indexOf(d),1);if(1+nBest(T,pl,r)===full)res.push(m)}
+ if(rem.length===2&&rem[0]!==rem[1]&&full===1){const mx=Math.max(...res.map(m=>m.d));res=res.filter(m=>m.d===mx)}return res}
+function nPips(S,pl){const sg=nSg(pl);let p=S.bar[pl]*25;for(let a=0;a<24;a++)if(S.pts[a]*sg>0)p+=S.pts[a]*sg*(24-nNW(pl,a));return p}
+function nEval(S,pl){const op=1-pl,sg=nSg(pl);let sc=(nPips(S,op)-nPips(S,pl))+S.off[pl]*6-S.off[op]*6;
+ if(NM==="s"){sc+=S.bar[op]*14-S.bar[pl]*14;for(let a=0;a<24;a++){const n=S.pts[a]*sg,w=nNW(pl,a);if(n===1)sc-=w>=12?5:3;if(n>=2){sc+=3;if(w>=18)sc+=3}}}
+ else{let run=0,bestRun=0;for(let w=0;w<24;w++){if(S.pts[nNA(pl,w)]*sg>0){run++;bestRun=Math.max(bestRun,run)}else run=0}sc+=bestRun*2;if(S.pts[nNA(pl,0)]*sg>4)sc-=2}
+ return sc}
+function nSeqs(S,pl,rem,acc,out,cap){if(out.length>=cap)return;const L=nLegal(S,pl,rem);if(!L.length){out.push({S,acc});return}
+ const seen=new Set();for(const m of L){const key=m.f+"_"+m.t+"_"+m.d;if(seen.has(key))continue;seen.add(key);const T=nClone(S);nApply(T,pl,m);const r=rem.slice();r.splice(r.indexOf(m.d),1);nSeqs(T,pl,r,acc.concat([m]),out,cap)}}
+/* UI */
+const NW_=1160,NH_=660,NX0=30,NBW=60,NPW=(1100-30*2-NBW)/12;
+const nSlotX=sx=>sx<6?NX0+sx*NPW:NX0+6*NPW+NBW+(sx-6)*NPW;
+const nGeo=a=>{const ab=a+1;if(ab>=13)return{sx:ab-13,top:true};return{sx:12-ab,top:false}};
+function nStack(S,a){const n=Math.abs(S.pts[a]),g=nGeo(a),x=nSlotX(g.sx)+NPW/2,r=Math.min(30,NPW/2-2),step=Math.min(2*r-1,(270-r)/Math.max(1,n-1)),res=[];
+ for(let i=0;i<n;i++)res.push({x,y:g.top?30+r+i*step:NH_-30-r-i*step,r});return res}
+function nChk(ctx,x,y,r,pl,hl){const g=ctx.createRadialGradient(x-r*.3,y-r*.3,r*.1,x,y,r);if(pl){g.addColorStop(0,"#6a6a78");g.addColorStop(1,"#15151a")}else{g.addColorStop(0,"#fff");g.addColorStop(1,"#cfc8b4")}
+ ctx.save();ctx.shadowColor=hl?"#ffd23a":"rgba(0,0,0,.5)";ctx.shadowBlur=hl?14:5;ctx.fillStyle=g;ctx.beginPath();ctx.arc(x,y,r,0,7);ctx.fill();ctx.restore();ctx.strokeStyle=pl?"#555":"#a89f86";ctx.lineWidth=2;ctx.beginPath();ctx.arc(x,y,r*.72,0,7);ctx.stroke();if(hl){ctx.strokeStyle="#ffd23a";ctx.lineWidth=3;ctx.beginPath();ctx.arc(x,y,r+2,0,7);ctx.stroke()}}
+function nDie(ctx,x,y,v,used){ctx.save();ctx.globalAlpha=used?.35:1;ctx.fillStyle="#fff";ctx.shadowColor="rgba(0,0,0,.6)";ctx.shadowBlur=6;ctx.beginPath();ctx.roundRect(x-22,y-22,44,44,9);ctx.fill();ctx.shadowBlur=0;ctx.fillStyle="#222";const P={1:[[0,0]],2:[[-1,-1],[1,1]],3:[[-1,-1],[0,0],[1,1]],4:[[-1,-1],[1,-1],[-1,1],[1,1]],5:[[-1,-1],[1,-1],[0,0],[-1,1],[1,1]],6:[[-1,-1],[1,-1],[-1,0],[1,0],[-1,1],[1,1]]};for(const [a,b] of P[v]){ctx.beginPath();ctx.arc(x+a*11,y+b*11,3.6,0,7);ctx.fill()}ctx.restore()}
+function nDraw(){const cv=$("ncv");if(!cv||!NS)return;const ctx=cv.getContext("2d"),S=NS;ctx.clearRect(0,0,NW_,NH_);
+ ctx.fillStyle="#2b170a";ctx.beginPath();ctx.roundRect(0,0,1100,NH_,22);ctx.fill();ctx.fillStyle="#1a0d05";ctx.fillRect(NX0+6*NPW,18,NBW,NH_-36);
+ const fl=ctx.createLinearGradient(0,0,1100,NH_);fl.addColorStop(0,"#7a4a22");fl.addColorStop(1,"#5a3416");ctx.fillStyle=fl;ctx.fillRect(NX0,22,6*NPW,NH_-44);ctx.fillRect(NX0+6*NPW+NBW,22,6*NPW,NH_-44);
+ for(let a=0;a<24;a++){const g=nGeo(a),x=nSlotX(g.sx),dark=(g.sx%2===0)===g.top;ctx.fillStyle=dark?"#b0301f":"#e9cf9b";ctx.beginPath();if(g.top){ctx.moveTo(x+3,26);ctx.lineTo(x+NPW-3,26);ctx.lineTo(x+NPW/2,26+270)}else{ctx.moveTo(x+3,NH_-26);ctx.lineTo(x+NPW-3,NH_-26);ctx.lineTo(x+NPW/2,NH_-26-270)}ctx.closePath();ctx.fill()}
+ ctx.fillStyle="rgba(255,255,255,.5)";ctx.font="bold 11px Arial";ctx.textAlign="center";for(let a=0;a<24;a++){const g=nGeo(a);ctx.fillText(String(a+1),nSlotX(g.sx)+NPW/2,g.top?18:NH_-10)}
+ const legal=NSel!==null&&S.turn===0&&S.rolled?nLegal(S,0,S.rem).filter(m=>m.f===NSel):[],srcs=S.turn===0&&S.rolled&&!NBusy?new Set(nLegal(S,0,S.rem).map(m=>m.f)):new Set();
+ for(let a=0;a<24;a++){if(!S.pts[a])continue;const pl=S.pts[a]>0?0:1;nStack(S,a).forEach((c,i,arr)=>nChk(ctx,c.x,c.y,c.r,pl,pl===0&&srcs.has(a)&&i===arr.length-1&&NSel===a))}
+ if(NM==="s"){for(let pl=0;pl<2;pl++)for(let i=0;i<S.bar[pl];i++){const x=NX0+6*NPW+NBW/2,y=pl?NH_/2-36-i*26:NH_/2+36+i*26;nChk(ctx,x,y,24,pl,pl===0&&NSel===-1&&i===S.bar[0]-1)}}
+ for(const m of legal){if(m.t===-2){ctx.fillStyle="rgba(255,210,58,.45)";ctx.fillRect(1100,NH_/2+6,60,NH_/2-12)}else{const g=nGeo(m.t),n=Math.abs(S.pts[m.t]),x=nSlotX(g.sx)+NPW/2,y=g.top?30+30+n*34:NH_-30-30-n*34;ctx.fillStyle="rgba(255,210,58,.8)";ctx.beginPath();ctx.arc(x,Math.max(50,Math.min(NH_-50,y)),13,0,7);ctx.fill()}}
+ ctx.fillStyle="#1d0f06";ctx.fillRect(1100,0,60,NH_);ctx.fillStyle="rgba(255,255,255,.08)";ctx.fillRect(1100,6,54,NH_/2-12);ctx.fillRect(1100,NH_/2+6,54,NH_/2-12);
+ for(let pl=0;pl<2;pl++)for(let i=0;i<S.off[pl];i++){const y=pl?14+i*12:NH_-14-i*12-10;ctx.fillStyle=NC(pl);ctx.fillRect(1106,y,42,9);ctx.strokeStyle="#888";ctx.strokeRect(1106,y,42,9)}
+ const dv=S.dice,cx=NX0+6*NPW+NBW+3*NPW,cy=NH_/2;if(dv.length){const sh=S.rolling?1:0;const used=dv.map((d,i)=>false);let rm=S.rem.slice();dv.forEach((d,i)=>{const k=rm.indexOf(d);if(k>=0)rm.splice(k,1);else used[i]=true});const n=Math.min(dv.length,4);dv.slice(0,4).forEach((d,i)=>nDie(ctx,cx+(i-(n-1)/2)*52,cy+(sh?(Math.random()-.5)*8:0),S.rolling?1+Math.floor(Math.random()*6):d,used[i]))}
+ else if(S.turn===0&&!S.over){ctx.fillStyle="rgba(255,255,255,.75)";ctx.font="bold 22px 'Noto Sans Georgian',Arial";ctx.textAlign="center";ctx.fillText("🎲 დააჭირე კამათლის სასროლად",cx,cy)}}
+function nUi(){const S=NS;if(!S)return;$("nmsg").innerHTML=S.msg;$("nroll").hidden=!(S.turn===0&&!S.rolled&&!S.over&&!NBusy);$("nnew").hidden=!S.over;
+ $("npr").innerHTML=`<span class="${S.turn===0&&!S.over?"on":""}">⚪ შენ · მოხსნილი ${S.off[0]}/15${NM==="s"&&S.bar[0]?" · ბარზე "+S.bar[0]:""}</span><span>${NM==="s"?"მოკლე":"გრძელი"} ნარდი</span><span class="${S.turn===1&&!S.over?"on":""}">⚫ კომპიუტერი · ${S.off[1]}/15${NM==="s"&&S.bar[1]?" · ბარზე "+S.bar[1]:""}</span>`;nDraw()}
+function nRoll(){const S=NS;if(!S||S.rolled||S.over||NBusy)return;gs("tick");NBusy=true;S.rolling=true;S.dice=[1,1];nUi();let k=0;const iv=setInterval(()=>{nDraw();if(++k>=7){clearInterval(iv);S.rolling=false;const a=1+Math.floor(Math.random()*6),b=1+Math.floor(Math.random()*6);S.dice=a===b?[a,a,a,a]:[a,b];S.rem=S.dice.slice();S.rolled=true;S.d0=a===b?a:null;NBusy=false;nAfterRoll()}},70)}
+function nAfterRoll(){const S=NS,pl=S.turn,L=nLegal(S,pl,S.rem);if(!L.length){S.msg=pl?"კომპიუტერს სვლა არ აქვს.":"სვლა არ გაქვს.";nUi();NBusy=true;NTi=setTimeout(()=>{NBusy=false;nEndTurn()},1300);return}
+ S.msg=pl?"კომპიუტერი ფიქრობს…":"გააკეთე სვლა — დააჭირე ქვას, მერე ადგილს.";nUi();if(pl)nAi()}
+function nEndTurn(){const S=NS;S.first[S.turn]=0;S.head[S.turn]=0;S.turn=1-S.turn;S.dice=[];S.rem=[];S.rolled=false;S.d0=null;NSel=null;S.msg=S.turn?"კომპიუტერის სვლაა.":"შენი სვლაა — ესროლე კამათელი.";nUi();if(S.turn===1){NBusy=true;NTi=setTimeout(()=>{NBusy=false;nRoll()},700)}}
+function nCheckWin(){const S=NS;for(let pl=0;pl<2;pl++)if(S.off[pl]>=15){S.over=true;NBusy=false;const win=pl===0;let m=win?"🏆 შენ გაიმარჯვე!":"კომპიუტერმა გაიმარჯვა.";
+  if(win){JK.coins+=50;if(JK.lt==="rate")JK.rat+=15;pts+=5;updProf();m+=" +50 🪙 · +5 საიტის ქულა";gs("fan");try{fwStart(5000)}catch(e){}}else{if(JK.lt==="rate")JK.rat=Math.max(0,JK.rat-3);gs("lose")}
+  jSave();S.msg=m;nUi();return true}return false}
+function nPlay(pl,m){const S=NS;nApply(S,pl,m);const r=S.rem.indexOf(m.d);S.rem.splice(r,1);gs("tick");NSel=null;if(nCheckWin())return;
+ if(!S.rem.length||!nLegal(S,pl,S.rem).length){S.msg=S.rem.length&&!pl?"სხვა სვლა აღარ გაქვს.":S.msg;nUi();NBusy=true;NTi=setTimeout(()=>{NBusy=false;nEndTurn()},pl?500:S.rem.length?900:350)}else nUi()}
+function nAi(){const S=NS;NBusy=true;NTi=setTimeout(()=>{const out=[];nSeqs(nClone(S),1,S.rem.slice(),[],out,500);if(!out.length){NBusy=false;nEndTurn();return}
+  let pick;if(NDf===0)pick=out[Math.floor(Math.random()*out.length)];else{out.forEach(o=>o.sc=nEval(o.S,1)+(NDf===1?Math.random()*14:0));out.sort((a,b)=>b.sc-a.sc);pick=out[0]}
+  const seq=pick.acc;let i=0;const step=()=>{if(!NS||NS!==S)return;if(i>=seq.length){NBusy=false;if(!S.over)nEndTurn();return}nApply(S,1,seq[i]);const r=S.rem.indexOf(seq[i].d);if(r>=0)S.rem.splice(r,1);i++;gs("tick");nDraw();if(nCheckWin())return;NTi=setTimeout(step,520)};step()},600)}
+function nStart(){clearTimeout(NTi);NBusy=false;NSel=null;NS=nNew();NS.msg="შენი სვლაა — ესროლე კამათელი.";$("nlob").hidden=true;$("ngm").hidden=false;nUi()}
+function nLobby(){clearTimeout(NTi);NS=null;NBusy=false;$("ngm").hidden=true;const L=$("nlob");L.hidden=false;const df=NDf;
+ $("nchips").innerHTML=`${jAv(" sm")}<span>🪙 ${JK.coins}</span>`;
+ L.innerHTML=`<div class="dlobx"><h3>🎲 აირჩიე ნარდი</h3><div class="blgames" style="grid-template-columns:repeat(2,1fr)">${[["s","მოკლე ნარდი","15 ქვა · ბურთის გატანა · ბარი"],["l","გრძელი ნარდი","ქვები ერთი მხრიდან · გატანა არ არის"]].map(g=>`<button type="button" class="blg${NM===g[0]?" sel":""}" data-nm="${g[0]}"><i>${g[0]==="s"?"⚀":"⚅"}</i><b>${g[1]}</b><small>${g[2]}</small></button>`).join("")}</div>
+ <h3 style="margin-top:18px">🤖 კომპიუტერის დონე</h3><div class="jlt" style="margin:8px 0 0">${["მარტივი","საშუალო","რთული"].map((d,i)=>`<button type="button" data-ndf="${i}" class="${df===i?"on":""}">${d}</button>`).join("")}</div>
+ <div class="jlt" style="margin-top:20px"><button class="jplay on" id="ngo" type="button">▶ თამაშის დაწყება კომპიუტერთან</button></div>
+ <p class="jnote" style="text-align:center">მოგებისას +50 🪙. ონლაინ მოწინააღმდეგე — რეგისტრაციის შემდეგ.</p></div>`}
+$("nlob").onclick=e=>{const m=e.target.closest("[data-nm]");if(m){gs("tick");NM=m.dataset.nm;nLobby();return}const d=e.target.closest("[data-ndf]");if(d){NDf=+d.dataset.ndf;nLobby();return}if(e.target.closest("#ngo")){gs("tick");nStart()}};
+$("nback").onclick=$("nback2").onclick=()=>{clearTimeout(NTi);NS=null;$("gnar").hidden=true;$("ghub").hidden=false;scrollTo(0,0)};
+$("nnew").onclick=()=>{gs("tick");nLobby()};$("nroll").onclick=nRoll;
+$("ncv").addEventListener("pointerdown",e=>{const S=NS;if(!S||S.over||S.turn!==0||NBusy)return;const r=$("ncv").getBoundingClientRect(),x=(e.clientX-r.left)/r.width*NW_,y=(e.clientY-r.top)/r.height*NH_;
+ if(!S.rolled){nRoll();return}
+ const L=nLegal(S,0,S.rem);
+ if(NSel!==null){let tgt=null;if(x>1100&&y>NH_/2)tgt=-2;else for(let a=0;a<24;a++){const g=nGeo(a),sx=nSlotX(g.sx);if(x>=sx&&x<sx+NPW&&(g.top?y<NH_/2:y>NH_/2)){tgt=a;break}}
+  if(tgt!==null){const ms=L.filter(m=>m.f===NSel&&m.t===tgt).sort((a,b)=>a.d-b.d);if(ms.length){nPlay(0,ms[0]);return}}}
+ let src=null;if(NM==="s"&&S.bar[0]>0){if(Math.abs(x-(NX0+6*NPW+NBW/2))<NBW/2+6)src=-1}else for(let a=0;a<24;a++){const g=nGeo(a),sx=nSlotX(g.sx);if(x>=sx&&x<sx+NPW&&(g.top?y<NH_/2:y>NH_/2)){src=a;break}}
+ if(src!==null&&L.some(m=>m.f===src)){NSel=src;gs("tick");nDraw()}else{NSel=null;nDraw()}});
 
 /* joker lobby + shop */
 const JR=[["დამწყები",0],["მოყვარული",200],["პროფესიონალი",500],["გეიმერი",800],["მასტერი",1500],["ჯოკერი",3000]];
