@@ -59,7 +59,22 @@ h2{font-size:20px;margin-bottom:14px}
 .plist{background:#0c1c24;border-radius:20px;padding:22px;margin-top:20px}
 .plist h3{color:#7a6bff;margin-bottom:14px}
 .tr{display:flex;align-items:center;gap:14px;background:linear-gradient(90deg,#7a4be0,#9a3ec0);border-radius:16px;padding:10px 16px;margin-bottom:12px;cursor:pointer}
-.cvr img,.fc .cv img,#cvr img,#mcv img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block}.fc .cv{overflow:hidden}.tcv{display:flex;align-items:center;gap:12px}.tcv #tcp{width:64px;height:64px;border-radius:50%;overflow:hidden;display:grid;place-items:center;background:#1a0f2a;font-size:28px;border:2px solid #fff3}.tcv #tcp img{width:100%;height:100%;object-fit:cover}.cvo{display:flex;flex-direction:column;gap:2px}.cvo audio{max-width:210px;height:36px}.pmmic.rec{background:#e8244a!important;color:#fff;animation:rcp 1s infinite}@keyframes rcp{50%{opacity:.55}}.tr .cvr{overflow:hidden;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:#1a0f2a;font-size:24px}
+.cvr img,.fc .cv img,#cvr img,#mcv img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block}.fc .cv{overflow:hidden}.tcv{display:flex;align-items:center;gap:12px}.tcv #tcp{width:64px;height:64px;border-radius:50%;overflow:hidden;display:grid;place-items:center;background:#1a0f2a;font-size:28px;border:2px solid #fff3}.tcv #tcp img{width:100%;height:100%;object-fit:cover}.cvo{display:flex;flex-direction:column;gap:2px}.cvo audio{max-width:210px;height:36px}.pmmic.rec{background:#e8244a!important;color:#fff;animation:rcp 1s infinite}@keyframes rcp{50%{opacity:.55}}
+/* 📱 მხოლოდ ტელეფონი: წრიული მენიუ მთავარზე (კომპიუტერზე დამალულია) */
+#rwl{display:none}
+@media(max-width:820px){#home .bn,#home .grid{display:none}
+#rwl{display:block;position:relative;width:min(94vw,390px);aspect-ratio:1;margin:8px auto 18px;-webkit-tap-highlight-color:transparent}
+#rwl svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+#rwl .rs{fill:#2a2a2e;stroke:#0b0b0f;stroke-width:3;cursor:pointer;transition:fill .2s}
+#rwl .rs.on{fill:#5a3a3e;stroke:#f09a9a;stroke-width:4}
+#rwl .rg{fill:none;stroke:#ffffff22;stroke-width:3}
+#rwl .ri{position:absolute;width:15.5%;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font-size:clamp(20px,7vw,30px);transform:translate(-50%,-50%);pointer-events:none;box-shadow:0 0 14px var(--c);background:var(--c);transition:transform .2s}
+#rwl .ri.on{transform:translate(-50%,-50%) scale(1.18)}
+#rwl .rc{position:absolute;left:50%;top:50%;width:38%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:#1a1a1f;border:2px solid #ffffff2a;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;text-align:center;cursor:pointer;color:#fff;font:inherit}
+#rwl .rc i{font-style:normal;font-size:clamp(26px,9vw,38px)}
+#rwl .rc b{font-size:clamp(13px,4vw,17px);line-height:1.15;padding:0 6px}
+#rwl .rc small{color:#bfe9ff;font-size:11px;opacity:.85}}
+.tr .cvr{overflow:hidden;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;background:#1a0f2a;font-size:24px}
 .tr div{flex:1}.tr small{opacity:.7;display:block}.tr.cur{outline:2px solid var(--cy);box-shadow:0 0 14px var(--cy)}
 .tr em{width:34px;height:34px;border-radius:50%;background:#111;display:grid;place-items:center;font-style:normal}
 .up{display:inline-block;margin-top:6px;padding:12px 20px;border-radius:30px;background:var(--g);cursor:pointer;font-weight:600}
@@ -901,7 +916,7 @@ html:not(.ow) .plist .up{display:none!important}
 </head>
 <body data-v="home">
 <aside><div class="logo">Beqa's Page ✣</div>
-<nav><a href="#home" data-v="home">მთავარი</a><a href="#music" data-v="music">მუსიკა</a><a href="#poetry" data-v="poetry">პოეზია</a><a href="#movies" data-v="movies">ფილმები</a><a href="#games" data-v="games">თამაშები</a><a href="#forum" data-v="forum">ფორუმი</a><a href="#church" data-v="church">საეკლესიო</a><a href="javascript:void(0)" id="chbtn" style="--c:#ff4d8d">💬 ჩატი<span id="chbd" hidden></span></a></nav><button class="adm" id="adm">⚙ საადმინო</button><a class="adm admgh" href="https://github.com/barbaqadze1988-code/Beqas-Page/blob/main/beqa.html" target="_blank" rel="noopener">📂 GitHub ფაილები</a><div class="ownver">ვერსია v210</div></aside>
+<nav><a href="#home" data-v="home">მთავარი</a><a href="#music" data-v="music">მუსიკა</a><a href="#poetry" data-v="poetry">პოეზია</a><a href="#movies" data-v="movies">ფილმები</a><a href="#games" data-v="games">თამაშები</a><a href="#forum" data-v="forum">ფორუმი</a><a href="#church" data-v="church">საეკლესიო</a><a href="javascript:void(0)" id="chbtn" style="--c:#ff4d8d">💬 ჩატი<span id="chbd" hidden></span></a></nav><button class="adm" id="adm">⚙ საადმინო</button><a class="adm admgh" href="https://github.com/barbaqadze1988-code/Beqas-Page/blob/main/beqa.html" target="_blank" rel="noopener">📂 GitHub ფაილები</a><div class="ownver">ვერსია v211</div></aside>
 <main>
 <div class="gtop"><input id="gs" type="search" placeholder="ძებნა..." aria-label="ძებნა"><button class="sfxb" id="adm2" aria-label="პანელი" title="პანელი">⚙</button>
 <select id="lsel" class="lsel" aria-label="ენა / Language"></select><button id="sfxb" class="sfxb" aria-label="ხმოვანი ეფექტები">🔔</button><button id="rgbtn" class="sfxb" aria-label="შესვლა / რეგისტრაცია" title="შესვლა / რეგისტრაცია">🔑</button><div class="pr"><button id="pbtn" aria-expanded="false"><span class="av" id="pav">ს</span><span class="nm"><span id="pnm">სტუმარი</span><small><span id="rk">ახალბედა</span>, <span id="pt">0</span> ქულა</small></span></button>
@@ -910,6 +925,7 @@ html:not(.ow) .plist .up{display:none!important}
 <section class="view" id="profile"><div id="pgbox"></div></section>
 <section class="view" id="home">
 <div id="bdc"></div>
+<div id="rwl" aria-label="მენიუ"></div>
 <div class="bn">
 <a class="bp" href="#music" style="--a:#18c8ff;--b:#6a2fd8"><span class="ic">🎵</span><h3>მუსიკა</h3><p>სიმღერები, პლეილისტი და ნეონური პლეერი</p><i>გახსნა</i></a>
 <a class="bp" href="#poetry" style="--a:#ff3fa4;--b:#5a1a9a"><span class="ic">📜</span><h3>პოეზია</h3><p>ლექსები, სტატუსები და ისტორიები</p><i>გახსნა</i></a>
@@ -1598,6 +1614,18 @@ window.LANG_NOW=()=>LANG;window.setLang=l=>{if(!LS.includes(l))return;LANG=l;try
 window.addEventListener("storage",e=>{if(e.key==="lang"&&LS.includes(e.newValue)&&e.newValue!==LANG){LANG=e.newValue;apply()}});
 const s0=document.getElementById("lsel");if(s0){s0.innerHTML=LS.map(x=>`<option value="${x}">${LN[x]}</option>`).join("");s0.onchange=()=>setLang(s0.value)}
 start();apply();try{updProf();rf();rp()}catch(e){}apply()})();
+(function(){const W=[["მუსიკა","🎵","#music","#18c8ff"],["პოეზია","📜","#poetry","#ff3fa4"],["ფილმები","🎬","#movies","#ff8a1a"],["თამაშები","🎲","#games","#22e07a"],["ფორუმი","💬","#forum","#ffd23a"],["საეკლესიო","⛪","#church","#e8b43a"],["ჩატი","🗨️","chat","#8a5cff"]],box=document.getElementById("rwl");if(!box)return;
+let on=0;const N=W.length,R2=170,R1=88,C=180,A=2*Math.PI/N,g=.025,P=(r,a)=>[(C+r*Math.cos(a)).toFixed(1),(C+r*Math.sin(a)).toFixed(1)];
+let sv='<svg viewBox="0 0 360 360"><circle class="rg" cx="180" cy="180" r="175"/>',ic="";
+W.forEach((w,i)=>{const a0=-Math.PI/2-A/2+i*A+g,a1=-Math.PI/2-A/2+(i+1)*A-g,p1=P(R2,a0),p2=P(R2,a1),p3=P(R1,a1),p4=P(R1,a0);
+ sv+=`<path class="rs" data-i="${i}" d="M${p1} A${R2} ${R2} 0 0 1 ${p2} L${p3} A${R1} ${R1} 0 0 0 ${p4} Z"/>`;
+ const m=-Math.PI/2+i*A,q=P(.5*(R1+R2)+4,m);ic+=`<span class="ri" data-i="${i}" style="left:${(q[0]/3.6).toFixed(1)}%;top:${(q[1]/3.6).toFixed(1)}%;--c:${w[3]}">${w[1]}</span>`});
+box.innerHTML=sv+"</svg>"+ic+'<button type="button" class="rc" id="rcn"><i></i><b></b><small>გახსნა ›</small></button>';
+const go=i=>{const w=W[i];if(w[2]==="chat"){const b=document.getElementById("chbtn");b&&b.click()}else location.hash=w[2]};
+function sel(i){on=i;box.querySelectorAll(".rs,.ri").forEach(e=>e.classList.toggle("on",+e.dataset.i===i));const c=box.querySelector(".rc");c.querySelector("i").textContent=W[i][1];c.querySelector("b").textContent=W[i][0]}
+box.querySelectorAll(".rs").forEach(e=>e.addEventListener("click",()=>{const i=+e.dataset.i;if(i===on)go(i);else sel(i)}));
+document.getElementById("rcn").addEventListener("click",()=>go(on));sel(0)})();
+
 /* games live in games.html (iframe) */
 const gs=()=>{};
 function lg(){if(location.hash==="#games"){const f=$("gfr");if(f&&!f.getAttribute("src"))f.src="games.html?t="+Date.now();setTimeout(()=>{try{f.scrollIntoView({block:"start"})}catch(e){}},80)}}
