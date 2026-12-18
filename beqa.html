@@ -779,7 +779,7 @@ html:not(.ow) #adm,html:not(.ow) #adm2{display:none!important}
 </head>
 <body data-v="home">
 <aside><div class="logo">Beqa's Page ✣</div>
-<nav><a href="#home" data-v="home">მთავარი</a><a href="#music" data-v="music">მუსიკა</a><a href="#poetry" data-v="poetry">პოეზია</a><a href="#movies" data-v="movies">ფილმები</a><a href="#games" data-v="games">თამაშები</a><a href="#forum" data-v="forum">ფორუმი</a><a href="#church" data-v="church">საეკლესიო</a><a href="javascript:void(0)" id="chbtn" style="--c:#ff4d8d">💬 ჩატი</a></nav><button class="adm" id="adm">⚙ საადმინო</button><div class="ownver">ვერსია v160</div></aside>
+<nav><a href="#home" data-v="home">მთავარი</a><a href="#music" data-v="music">მუსიკა</a><a href="#poetry" data-v="poetry">პოეზია</a><a href="#movies" data-v="movies">ფილმები</a><a href="#games" data-v="games">თამაშები</a><a href="#forum" data-v="forum">ფორუმი</a><a href="#church" data-v="church">საეკლესიო</a><a href="javascript:void(0)" id="chbtn" style="--c:#ff4d8d">💬 ჩატი</a></nav><button class="adm" id="adm">⚙ საადმინო</button><div class="ownver">ვერსია v161</div></aside>
 <main>
 <div class="gtop"><input id="gs" type="search" placeholder="ძებნა..." aria-label="ძებნა"><button class="sfxb" id="adm2" aria-label="პანელი" title="პანელი">⚙</button>
 <select id="lsel" class="lsel" aria-label="ენა / Language"></select><button id="sfxb" class="sfxb" aria-label="ხმოვანი ეფექტები">🔔</button><button id="rgbtn" class="sfxb" aria-label="შესვლა / რეგისტრაცია" title="შესვლა / რეგისტრაცია">🔑</button><div class="pr"><button id="pbtn" aria-expanded="false"><span class="av" id="pav">ს</span><span class="nm"><span id="pnm">სტუმარი</span><small><span id="rk">ახალბედა</span>, <span id="pt">0</span> ქულა</small></span></button>
@@ -966,7 +966,7 @@ function modApprove(id,yes){const q=MQ(),i=q.findIndex(x=>x.id===id);if(i<0)retu
 function drawMod(){const e=$("modq");if(!e)return;const q=MQ();e.innerHTML=q.length?q.map(x=>`<div class="modi"><b>${esc(x.nick)}</b><small>${esc(x.email||"")} · ${new Date(x.ts).toLocaleString("ka-GE")}</small><button type="button" data-ma="${x.id}" data-y="1">✔ დადასტურება</button><button type="button" data-ma="${x.id}" data-y="0">✕ უარყოფა</button></div>`).join(""):'<small>ახალი ნიკები არ არის.</small>';
  e.querySelectorAll("[data-ma]").forEach(b=>b.onclick=()=>modApprove(+b.dataset.ma,b.dataset.y==="1"))}
 /* account */
-const CTRY=[["GE","საქართველო","ka"],["US","აშშ","en"],["GB","ბრიტანეთი","en"],["RU","რუსეთი","ru"],["DE","გერმანია","de"],["TR","თურქეთი","tr"],["UA","უკრაინა","uk"],["FR","საფრანგეთი","en"],["IT","იტალია","en"],["ES","ესპანეთი","en"],["PL","პოლონეთი","en"],["GR","საბერძნეთი","en"],["IL","ისრაელი","en"],["--","სხვა","en"]];
+const CTRY=[["GE","საქართველო","ka"],["US","აშშ","en"],["RU","რუსეთი","ru"],["DE","გერმანია","de"],["TR","თურქეთი","tr"],["UA","უკრაინა","uk"],["FR","საფრანგეთი","en"],["IT","იტალია","en"],["ES","ესპანეთი","en"],["PL","პოლონეთი","en"],["GR","საბერძნეთი","en"],["--","სხვა","en"]];
 const flag=c=>/^[A-Z]{2}$/.test(c)?String.fromCodePoint(...[...c].map(x=>127397+x.charCodeAt(0))):"🌍";
 const ctrOpts=sel=>`<option value="">— ქვეყანა —</option>`+CTRY.map(c=>`<option value="${c[0]}"${c[0]===sel?" selected":""}>${flag(c[0])} ${c[1]}</option>`).join("");
 let ACC=null;try{ACC=JSON.parse(localStorage.getItem("acc")||"null")}catch(e){}
